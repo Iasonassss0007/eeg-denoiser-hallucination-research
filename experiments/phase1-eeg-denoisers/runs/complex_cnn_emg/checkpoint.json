@@ -1,0 +1,1 @@
+{"model": "complex_cnn_emg", "task": "EMG", "seed": 20261129, "epoch": 6, "val_mse": 0.1207977927754484, "selection": "best_val_mse"}

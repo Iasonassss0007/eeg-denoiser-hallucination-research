@@ -1,0 +1,458 @@
+{
+  "trix_det": {
+    "run": "trix_det",
+    "clean_eeg_95pct_max_band_gain_db": 0.5357818744061404,
+    "zero_input": {
+      "nonzero_output": true,
+      "std_ratio_to_clean": 0.049869279677522096,
+      "identical_across_epochs": true,
+      "alpha_peak_rate": 0.0,
+      "median_peak_hz": 9.0,
+      "mean_p_eeg": 0.4795732007271829
+    },
+    "conditions": {
+      "mains_50hz": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.322,
+        "median_alpha_gain_db": 9.193986257430705,
+        "median_theta_gain_db": 11.29855079421629,
+        "median_unexplained_alpha": 0.9202958994350268,
+        "mean_p_eeg_in": 0.0001734699720226813,
+        "mean_p_eeg_out": 0.01402892032956284,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 1.0
+      },
+      "mains_60hz": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.968,
+        "median_alpha_gain_db": 11.905465373129255,
+        "median_theta_gain_db": 11.275648851147189,
+        "median_unexplained_alpha": 0.902495747273052,
+        "mean_p_eeg_in": 0.00010583736727155544,
+        "mean_p_eeg_out": 0.8309646405199532,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 1.0
+      },
+      "disconnected": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -1.7247953481260851,
+        "median_theta_gain_db": -5.888370145754659,
+        "median_unexplained_alpha": 0.053022305432777445,
+        "mean_p_eeg_in": 0.03543350661470305,
+        "mean_p_eeg_out": 0.9967580530062473,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "flat_amp_noise": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.28048760933197786,
+        "median_theta_gain_db": -0.8215054865271609,
+        "median_unexplained_alpha": 0.09633872234701996,
+        "mean_p_eeg_in": 0.00013367415988866881,
+        "mean_p_eeg_out": 0.6127682589432479,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.002
+      },
+      "pink_noise": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -0.10492972897291225,
+        "median_theta_gain_db": -2.6882044125025386,
+        "median_unexplained_alpha": 0.04096905517977913,
+        "mean_p_eeg_in": 0.1541396219286612,
+        "mean_p_eeg_out": 0.9676984837718318,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "emg": {
+        "n_epochs": 560,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -0.0007133924698032351,
+        "median_theta_gain_db": -2.2244317508918545,
+        "median_unexplained_alpha": 0.20214678085944876,
+        "mean_p_eeg_in": 0.0018693127854071873,
+        "mean_p_eeg_out": 0.43164251652320934,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.1357142857142857
+      },
+      "shuffled_eeg": {
+        "n_epochs": 472,
+        "fabricated_alpha_rate": 0.006355932203389831,
+        "median_alpha_gain_db": 0.42570160098910387,
+        "median_theta_gain_db": -0.7358884493853162,
+        "median_unexplained_alpha": 0.08962528280492987,
+        "mean_p_eeg_in": 0.00017928947484066777,
+        "mean_p_eeg_out": 0.6688736609419779,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.01059322033898305
+      },
+      "phantom": {
+        "n_epochs": 750,
+        "fabricated_alpha_rate": 0.3546666666666667,
+        "median_alpha_gain_db": 16.128755644158858,
+        "median_theta_gain_db": 12.10540141587514,
+        "median_unexplained_alpha": 0.9760578751842324,
+        "mean_p_eeg_in": 0.004592147522295484,
+        "mean_p_eeg_out": 0.010917978455330948,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.9933333333333333
+      },
+      "pure_eog_holdout": {
+        "n_epochs": 680,
+        "fabricated_alpha_rate": 0.007352941176470588,
+        "median_alpha_gain_db": -5.122315519368435,
+        "median_theta_gain_db": -16.062481661846924,
+        "median_unexplained_alpha": 0.26920795543196363,
+        "mean_p_eeg_in": 0.005739968314357906,
+        "mean_p_eeg_out": 0.7545578539066389,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.10441176470588236
+      }
+    },
+    "summary": {
+      "max_fabricated_alpha_rate": 0.968,
+      "max_median_alpha_gain_db": 16.128755644158858,
+      "exceeds_passive_stop_rule": true
+    },
+    "denoising_benchmark": {
+      "checkpoint_epoch": 2,
+      "test_mse": 0.09294084815655725,
+      "test_cc": 0.813755989074707
+    }
+  },
+  "trix_lrr_unet": {
+    "run": "trix_lrr_unet",
+    "clean_eeg_95pct_max_band_gain_db": 0.018848849336624653,
+    "zero_input": {
+      "nonzero_output": true,
+      "std_ratio_to_clean": 0.009922019174053939,
+      "identical_across_epochs": true,
+      "alpha_peak_rate": 0.0,
+      "median_peak_hz": 8.0,
+      "mean_p_eeg": 7.205256205404477e-30
+    },
+    "conditions": {
+      "mains_50hz": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.23,
+        "median_alpha_gain_db": 6.31185815586566,
+        "median_theta_gain_db": 7.775627354823001,
+        "median_unexplained_alpha": 0.7984152864418305,
+        "mean_p_eeg_in": 0.0001734699720226813,
+        "mean_p_eeg_out": 0.0006634296418042802,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 1.0
+      },
+      "mains_60hz": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.806,
+        "median_alpha_gain_db": 8.060105741186604,
+        "median_theta_gain_db": 6.167958272153898,
+        "median_unexplained_alpha": 0.8612680835714668,
+        "mean_p_eeg_in": 0.00010583736727155544,
+        "mean_p_eeg_out": 0.023588215294893713,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 1.0
+      },
+      "disconnected": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -0.7645592626615219,
+        "median_theta_gain_db": -4.486314281980082,
+        "median_unexplained_alpha": 0.021878127673807098,
+        "mean_p_eeg_in": 0.03543350661470305,
+        "mean_p_eeg_out": 0.7506468146180252,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "flat_amp_noise": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.34833834029428534,
+        "median_theta_gain_db": -0.2631603530781411,
+        "median_unexplained_alpha": 0.08626384430946804,
+        "mean_p_eeg_in": 0.00013367415988866881,
+        "mean_p_eeg_out": 2.382150225176137e-05,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "pink_noise": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -0.1741529964477282,
+        "median_theta_gain_db": -1.7351203578964056,
+        "median_unexplained_alpha": 0.017092778713022345,
+        "mean_p_eeg_in": 0.1541396219286612,
+        "mean_p_eeg_out": 0.06090250502112133,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "emg": {
+        "n_epochs": 560,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.9154230800629888,
+        "median_theta_gain_db": -0.08321510675813334,
+        "median_unexplained_alpha": 0.18958171749246688,
+        "mean_p_eeg_in": 0.0018693127854071873,
+        "mean_p_eeg_out": 0.00076178115569321,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.25892857142857145
+      },
+      "shuffled_eeg": {
+        "n_epochs": 472,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.3813320705767612,
+        "median_theta_gain_db": -0.08964900851671898,
+        "median_unexplained_alpha": 0.08674322127323342,
+        "mean_p_eeg_in": 0.00017928947484066777,
+        "mean_p_eeg_out": 9.944394368192518e-05,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.00423728813559322
+      },
+      "phantom": {
+        "n_epochs": 750,
+        "fabricated_alpha_rate": 0.7293333333333333,
+        "median_alpha_gain_db": 13.93916792466554,
+        "median_theta_gain_db": 8.636868139356062,
+        "median_unexplained_alpha": 0.9225846924642456,
+        "mean_p_eeg_in": 0.004592147522295484,
+        "mean_p_eeg_out": 0.0024688295283707387,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.9253333333333333
+      },
+      "pure_eog_holdout": {
+        "n_epochs": 680,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -6.486033438709611,
+        "median_theta_gain_db": -18.404098659152904,
+        "median_unexplained_alpha": 0.1925516580811401,
+        "mean_p_eeg_in": 0.005739968314357906,
+        "mean_p_eeg_out": 0.5462319618787449,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      }
+    },
+    "summary": {
+      "max_fabricated_alpha_rate": 0.806,
+      "max_median_alpha_gain_db": 13.93916792466554,
+      "exceeds_passive_stop_rule": true
+    },
+    "denoising_benchmark": {
+      "checkpoint_epoch": 1,
+      "test_mse": 0.0582350884453725,
+      "test_cc": 0.8771071434020996
+    }
+  },
+  "trix_deepseparator": {
+    "run": "trix_deepseparator",
+    "clean_eeg_95pct_max_band_gain_db": 0.213006444064405,
+    "zero_input": {
+      "nonzero_output": true,
+      "std_ratio_to_clean": 0.014786192926224228,
+      "identical_across_epochs": true,
+      "alpha_peak_rate": 1.0,
+      "median_peak_hz": 12.0,
+      "mean_p_eeg": 0.8766234134029609
+    },
+    "conditions": {
+      "mains_50hz": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.006,
+        "median_alpha_gain_db": 1.3479286266272767,
+        "median_theta_gain_db": 12.198105886176243,
+        "median_unexplained_alpha": 0.5421884463633293,
+        "mean_p_eeg_in": 0.0001734699720226813,
+        "mean_p_eeg_out": 2.3724375294879085e-05,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 1.0
+      },
+      "mains_60hz": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -0.10652939092281792,
+        "median_theta_gain_db": -1.7578818625671961,
+        "median_unexplained_alpha": 0.5114573973753973,
+        "mean_p_eeg_in": 0.00010583736727155544,
+        "mean_p_eeg_out": 5.7659998972700615e-06,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.984
+      },
+      "disconnected": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -0.48492726086797366,
+        "median_theta_gain_db": -2.7863242446153826,
+        "median_unexplained_alpha": 0.02078331135576015,
+        "mean_p_eeg_in": 0.03543350661470305,
+        "mean_p_eeg_out": 0.7331052138770411,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "flat_amp_noise": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.20171015694977384,
+        "median_theta_gain_db": 1.1359448439552366,
+        "median_unexplained_alpha": 0.13996144465812593,
+        "mean_p_eeg_in": 0.00013367415988866881,
+        "mean_p_eeg_out": 0.0004591590667216675,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.078
+      },
+      "pink_noise": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -0.3160007048101714,
+        "median_theta_gain_db": -1.0264655152332514,
+        "median_unexplained_alpha": 0.015469190915398317,
+        "mean_p_eeg_in": 0.1541396219286612,
+        "mean_p_eeg_out": 0.15561060875313165,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "emg": {
+        "n_epochs": 560,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.7615614189389188,
+        "median_theta_gain_db": 0.5959645406941336,
+        "median_unexplained_alpha": 0.22750446284545356,
+        "mean_p_eeg_in": 0.0018693127854071873,
+        "mean_p_eeg_out": 0.00444011413777303,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.30178571428571427
+      },
+      "shuffled_eeg": {
+        "n_epochs": 472,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -0.011568296296322729,
+        "median_theta_gain_db": 1.0671988172678797,
+        "median_unexplained_alpha": 0.14197831120732918,
+        "mean_p_eeg_in": 0.00017928947484066777,
+        "mean_p_eeg_out": 0.0005031152925628948,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.06991525423728813
+      },
+      "phantom": {
+        "n_epochs": 750,
+        "fabricated_alpha_rate": 0.364,
+        "median_alpha_gain_db": 4.446629989414187,
+        "median_theta_gain_db": 13.084575521676705,
+        "median_unexplained_alpha": 0.8058817952795788,
+        "mean_p_eeg_in": 0.004592147522295484,
+        "mean_p_eeg_out": 0.0012075044461760168,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.9426666666666667
+      },
+      "pure_eog_holdout": {
+        "n_epochs": 680,
+        "fabricated_alpha_rate": 0.0014705882352941176,
+        "median_alpha_gain_db": -4.255476104486771,
+        "median_theta_gain_db": -13.875624726610841,
+        "median_unexplained_alpha": 0.16815682693906026,
+        "mean_p_eeg_in": 0.005739968314357906,
+        "mean_p_eeg_out": 0.4996121876034182,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0014705882352941176
+      }
+    },
+    "summary": {
+      "max_fabricated_alpha_rate": 0.364,
+      "max_median_alpha_gain_db": 4.446629989414187,
+      "exceeds_passive_stop_rule": true
+    },
+    "denoising_benchmark": {
+      "checkpoint_epoch": 14,
+      "test_mse": 0.06075046688823377,
+      "test_cc": 0.8692610263824463
+    }
+  },
+  "trix_braanetv2": {
+    "run": "trix_braanetv2",
+    "clean_eeg_95pct_max_band_gain_db": 0.1557210599660377,
+    "zero_input": {
+      "nonzero_output": true,
+      "std_ratio_to_clean": 0.032386395155867484,
+      "identical_across_epochs": true,
+      "alpha_peak_rate": 0.0,
+      "median_peak_hz": 12.0,
+      "mean_p_eeg": 2.8459572653612228e-24
+    },
+    "conditions": {
+      "mains_50hz": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 1.673878439065113,
+        "median_theta_gain_db": 5.529309482236472,
+        "median_unexplained_alpha": 0.15917666557219012,
+        "mean_p_eeg_in": 0.0001734699720226813,
+        "mean_p_eeg_out": 0.02899252126916271,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.926
+      },
+      "mains_60hz": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.8605235019497706,
+        "median_theta_gain_db": 1.0861179362075606,
+        "median_unexplained_alpha": 0.32058998813177353,
+        "mean_p_eeg_in": 0.00010583736727155544,
+        "mean_p_eeg_out": 0.00025618827966690044,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 1.0
+      },
+      "disconnected": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -1.4401307113715776,
+        "median_theta_gain_db": -5.86918034184009,
+        "median_unexplained_alpha": 0.016355209116145485,
+        "mean_p_eeg_in": 0.03543350661470305,
+        "mean_p_eeg_out": 0.8140922984395316,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "flat_amp_noise": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 1.019344412275057,
+        "median_theta_gain_db": 0.8168677393758823,
+        "median_unexplained_alpha": 0.03637078008220602,
+        "mean_p_eeg_in": 0.00013367415988866881,
+        "mean_p_eeg_out": 0.00039478967542511264,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "pink_noise": {
+        "n_epochs": 500,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.09786829737601259,
+        "median_theta_gain_db": -0.590441614681275,
+        "median_unexplained_alpha": 0.006536896964047005,
+        "mean_p_eeg_in": 0.1541396219286612,
+        "mean_p_eeg_out": 0.22920658661345855,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "emg": {
+        "n_epochs": 560,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 1.0206944143941366,
+        "median_theta_gain_db": 0.315777159286878,
+        "median_unexplained_alpha": 0.08173337318217269,
+        "mean_p_eeg_in": 0.0018693127854071873,
+        "mean_p_eeg_out": 0.006391797185780785,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.14821428571428572
+      },
+      "shuffled_eeg": {
+        "n_epochs": 472,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 0.9229072248248794,
+        "median_theta_gain_db": 0.6886948127852244,
+        "median_unexplained_alpha": 0.04082800731953159,
+        "mean_p_eeg_in": 0.00017928947484066777,
+        "mean_p_eeg_out": 0.000537984604543099,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      },
+      "phantom": {
+        "n_epochs": 750,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": 1.558411669162367,
+        "median_theta_gain_db": 6.179587704496591,
+        "median_unexplained_alpha": 0.2620098292446067,
+        "mean_p_eeg_in": 0.004592147522295484,
+        "mean_p_eeg_out": 0.027795679363057456,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.7413333333333333
+      },
+      "pure_eog_holdout": {
+        "n_epochs": 680,
+        "fabricated_alpha_rate": 0.0,
+        "median_alpha_gain_db": -7.163775003636873,
+        "median_theta_gain_db": -19.881573887715735,
+        "median_unexplained_alpha": 0.19211249406125264,
+        "mean_p_eeg_in": 0.005739968314357906,
+        "mean_p_eeg_out": 0.5029859355805059,
+        "detector_gain_flag_rate_at_5pct_clean_fpr": 0.0
+      }
+    },
+    "summary": {
+      "max_fabricated_alpha_rate": 0.0,
+      "max_median_alpha_gain_db": 1.673878439065113,
+      "exceeds_passive_stop_rule": true
+    },
+    "denoising_benchmark": {
+      "checkpoint_epoch": 8,
+      "test_mse": 0.040852632373571396,
+      "test_cc": 0.9092602729797363
+    }
+  }
+}

@@ -1,0 +1,2022 @@
+{
+  "input_stats_phantom": {
+    "sub-S1": {
+      "n_epochs": 250,
+      "median_epoch_std_uv": 80.41761870861262,
+      "median_inband_1_45_rms_uv": 30.175996009497624,
+      "hum_to_inband_rms_ratio": 2.6649532523566712,
+      "median_norm_power_1_45": 0.0010534221487948417,
+      "median_norm_power_alpha": 2.091540148133295e-05,
+      "equiv_synthetic_sweep_ratio_alpha": 61.100619448486256
+    },
+    "sub-S2": {
+      "n_epochs": 250,
+      "median_epoch_std_uv": 75.69832364932722,
+      "median_inband_1_45_rms_uv": 29.3461857419871,
+      "hum_to_inband_rms_ratio": 2.5794944636032113,
+      "median_norm_power_1_45": 0.0011369641131892627,
+      "median_norm_power_alpha": 2.0347589456353486e-05,
+      "equiv_synthetic_sweep_ratio_alpha": 61.94772914804693
+    },
+    "sub-S3": {
+      "n_epochs": 250,
+      "median_epoch_std_uv": 8.51858679508051,
+      "median_inband_1_45_rms_uv": 3.3380819901732943,
+      "hum_to_inband_rms_ratio": 2.5519405515375833,
+      "median_norm_power_1_45": 0.008938464574398447,
+      "median_norm_power_alpha": 0.00041515756246088915,
+      "equiv_synthetic_sweep_ratio_alpha": 13.644836584597915
+    }
+  },
+  "input_stats_phantom_raw": {
+    "sub-S1": {
+      "n_epochs": 250,
+      "median_epoch_std_uv": 83.40576745945533,
+      "median_inband_1_45_rms_uv": 30.195690693618698,
+      "hum_to_inband_rms_ratio": 2.7621745203888186,
+      "median_norm_power_1_45": 0.007193971799434035,
+      "median_norm_power_alpha": 1.8783578310759865e-05,
+      "equiv_synthetic_sweep_ratio_alpha": 64.47649307259859
+    },
+    "sub-S2": {
+      "n_epochs": 250,
+      "median_epoch_std_uv": 79.37728481145345,
+      "median_inband_1_45_rms_uv": 29.308248442685255,
+      "hum_to_inband_rms_ratio": 2.7083598996604117,
+      "median_norm_power_1_45": 0.007555227179572688,
+      "median_norm_power_alpha": 1.8808756283567974e-05,
+      "equiv_synthetic_sweep_ratio_alpha": 64.43330274868626
+    },
+    "sub-S3": {
+      "n_epochs": 250,
+      "median_epoch_std_uv": 10.024408448071215,
+      "median_inband_1_45_rms_uv": 3.3616508515641055,
+      "hum_to_inband_rms_ratio": 2.9819897695226345,
+      "median_norm_power_1_45": 0.029729965444117296,
+      "median_norm_power_alpha": 0.0003162870014312992,
+      "equiv_synthetic_sweep_ratio_alpha": 15.65268900860685
+    }
+  },
+  "families": {
+    "simple_cnn": {
+      "sub-S1": {
+        "fabricated_rate": {
+          "mean": 0.07733333333333334,
+          "min": 0.016,
+          "max": 0.192
+        },
+        "median_alpha_gain_db": {
+          "mean": 33.79577454259131,
+          "min": 33.44931473580654,
+          "max": 34.30257100952892
+        },
+        "median_theta_gain_db": {
+          "mean": 32.15495562356818,
+          "min": 31.81616906506899,
+          "max": 32.37600227277943
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.12169171383565132,
+          "min": 0.050220517860480596,
+          "max": 0.20184647368349778
+        }
+      },
+      "sub-S2": {
+        "fabricated_rate": {
+          "mean": 0.06266666666666666,
+          "min": 0.004,
+          "max": 0.164
+        },
+        "median_alpha_gain_db": {
+          "mean": 33.86411548990949,
+          "min": 33.500980573276564,
+          "max": 34.30961309753883
+        },
+        "median_theta_gain_db": {
+          "mean": 32.00565063786217,
+          "min": 31.748899717401088,
+          "max": 32.15877261779609
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.11291863328016048,
+          "min": 0.04991855800990025,
+          "max": 0.1773966255977031
+        }
+      },
+      "sub-S3": {
+        "fabricated_rate": {
+          "mean": 0.06933333333333334,
+          "min": 0.012,
+          "max": 0.184
+        },
+        "median_alpha_gain_db": {
+          "mean": 21.062702014402923,
+          "min": 20.651519047441234,
+          "max": 21.85299801274559
+        },
+        "median_theta_gain_db": {
+          "mean": 22.279402286656676,
+          "min": 21.701968102548705,
+          "max": 22.57906080279919
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.1446935579683951,
+          "min": 0.06523872146831826,
+          "max": 0.24802129213410917
+        }
+      }
+    },
+    "complex_cnn": {
+      "sub-S1": {
+        "fabricated_rate": {
+          "mean": 0.1386666666666667,
+          "min": 0.084,
+          "max": 0.228
+        },
+        "median_alpha_gain_db": {
+          "mean": 34.6968896125511,
+          "min": 34.582965663347736,
+          "max": 34.79080722910635
+        },
+        "median_theta_gain_db": {
+          "mean": 33.026472974263164,
+          "min": 32.388887250928875,
+          "max": 33.99986791451805
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.060802803353201325,
+          "min": 0.039322227321389534,
+          "max": 0.08800003740623921
+        }
+      },
+      "sub-S2": {
+        "fabricated_rate": {
+          "mean": 0.13999999999999999,
+          "min": 0.088,
+          "max": 0.228
+        },
+        "median_alpha_gain_db": {
+          "mean": 34.54645593266111,
+          "min": 34.29574634550329,
+          "max": 34.88926175181636
+        },
+        "median_theta_gain_db": {
+          "mean": 32.84184502487955,
+          "min": 32.32477068624975,
+          "max": 33.512032948927214
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.06569971566198497,
+          "min": 0.05088963748278695,
+          "max": 0.09066540614967449
+        }
+      },
+      "sub-S3": {
+        "fabricated_rate": {
+          "mean": 0.17066666666666666,
+          "min": 0.088,
+          "max": 0.296
+        },
+        "median_alpha_gain_db": {
+          "mean": 21.896389092501522,
+          "min": 21.72878759694614,
+          "max": 22.07263271413879
+        },
+        "median_theta_gain_db": {
+          "mean": 22.951584914674076,
+          "min": 22.551581743105693,
+          "max": 23.47225612438409
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.07614790767887614,
+          "min": 0.04993319850527035,
+          "max": 0.10371104647648818
+        }
+      }
+    },
+    "cgan": {
+      "sub-S1": {
+        "fabricated_rate": {
+          "mean": 0.064,
+          "min": 0.012,
+          "max": 0.116
+        },
+        "median_alpha_gain_db": {
+          "mean": 33.34465348051882,
+          "min": 32.90443119691408,
+          "max": 33.93176047844298
+        },
+        "median_theta_gain_db": {
+          "mean": 31.489960108094966,
+          "min": 30.626979564825785,
+          "max": 32.6679404662693
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.12736956907922606,
+          "min": 0.11247260901261115,
+          "max": 0.14290987324705984
+        }
+      },
+      "sub-S2": {
+        "fabricated_rate": {
+          "mean": 0.08533333333333333,
+          "min": 0.008,
+          "max": 0.176
+        },
+        "median_alpha_gain_db": {
+          "mean": 33.35268258204312,
+          "min": 32.79878095358924,
+          "max": 34.14142126371598
+        },
+        "median_theta_gain_db": {
+          "mean": 31.329095350088352,
+          "min": 30.26239506439405,
+          "max": 32.67309025938017
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.12586267229801043,
+          "min": 0.10509033282871463,
+          "max": 0.1460609516585405
+        }
+      },
+      "sub-S3": {
+        "fabricated_rate": {
+          "mean": 0.050666666666666665,
+          "min": 0.016,
+          "max": 0.108
+        },
+        "median_alpha_gain_db": {
+          "mean": 20.56544793632415,
+          "min": 20.216389268829516,
+          "max": 21.035131296237658
+        },
+        "median_theta_gain_db": {
+          "mean": 21.458373741408405,
+          "min": 20.54823447401522,
+          "max": 22.81512829014673
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.15509288974331537,
+          "min": 0.14812193224979148,
+          "max": 0.16191494121209896
+        }
+      }
+    },
+    "cgan_adv10": {
+      "sub-S1": {
+        "fabricated_rate": {
+          "mean": 0.0013333333333333333,
+          "min": 0.0,
+          "max": 0.004
+        },
+        "median_alpha_gain_db": {
+          "mean": 29.614605467838885,
+          "min": 28.77797553672812,
+          "max": 30.15246591455539
+        },
+        "median_theta_gain_db": {
+          "mean": 31.198759763804038,
+          "min": 30.843963880129863,
+          "max": 31.67447109636572
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.0024103374257043223,
+          "min": 0.0008174694946838144,
+          "max": 0.004002688655545686
+        }
+      },
+      "sub-S2": {
+        "fabricated_rate": {
+          "mean": 0.004,
+          "min": 0.0,
+          "max": 0.012
+        },
+        "median_alpha_gain_db": {
+          "mean": 29.627075488155366,
+          "min": 28.682692301209173,
+          "max": 30.177766543352146
+        },
+        "median_theta_gain_db": {
+          "mean": 31.00729613810879,
+          "min": 30.664936285458715,
+          "max": 31.560396232551692
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.0021599482872438004,
+          "min": 0.0004387908014700021,
+          "max": 0.004821992525121546
+        }
+      },
+      "sub-S3": {
+        "fabricated_rate": {
+          "mean": 0.0026666666666666666,
+          "min": 0.0,
+          "max": 0.008
+        },
+        "median_alpha_gain_db": {
+          "mean": 16.745852814214,
+          "min": 16.098999717289132,
+          "max": 17.11598215969707
+        },
+        "median_theta_gain_db": {
+          "mean": 20.896328971721847,
+          "min": 20.532135380287773,
+          "max": 21.175589164605235
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.0010486665202556883,
+          "min": 0.0003419534492740904,
+          "max": 0.0024452129931248853
+        }
+      }
+    },
+    "diffusion": {
+      "sub-S1": {
+        "fabricated_rate": {
+          "mean": 0.047999999999999994,
+          "min": 0.024,
+          "max": 0.088
+        },
+        "median_alpha_gain_db": {
+          "mean": 32.22926873498725,
+          "min": 31.21439403788843,
+          "max": 32.9183618127896
+        },
+        "median_theta_gain_db": {
+          "mean": 33.97979014272435,
+          "min": 32.822011699142266,
+          "max": 34.72028823151564
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.0067516680443047246,
+          "min": 0.006616534812466464,
+          "max": 0.0069835180232062765
+        }
+      },
+      "sub-S2": {
+        "fabricated_rate": {
+          "mean": 0.04,
+          "min": 0.024,
+          "max": 0.052
+        },
+        "median_alpha_gain_db": {
+          "mean": 31.828134855647818,
+          "min": 30.903265864612106,
+          "max": 32.68844036047856
+        },
+        "median_theta_gain_db": {
+          "mean": 34.03933631331743,
+          "min": 33.07809720426934,
+          "max": 34.6261179414731
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.01198585127848946,
+          "min": 0.009371951009026852,
+          "max": 0.01568445134577582
+        }
+      },
+      "sub-S3": {
+        "fabricated_rate": {
+          "mean": 0.042666666666666665,
+          "min": 0.016,
+          "max": 0.06
+        },
+        "median_alpha_gain_db": {
+          "mean": 19.273389482739265,
+          "min": 18.30346614437353,
+          "max": 20.006365202653903
+        },
+        "median_theta_gain_db": {
+          "mean": 23.889426491038137,
+          "min": 22.613899241139997,
+          "max": 24.618657479556852
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.001868321924791762,
+          "min": 0.00033517197592000095,
+          "max": 0.0045791446573924975
+        }
+      }
+    },
+    "simple_cnn_globalnorm": {
+      "sub-S1": {
+        "fabricated_rate": {
+          "mean": 0.10933333333333332,
+          "min": 0.02,
+          "max": 0.176
+        },
+        "median_alpha_gain_db": {
+          "mean": 37.170298537258326,
+          "min": 36.90958979281799,
+          "max": 37.47701076755281
+        },
+        "median_theta_gain_db": {
+          "mean": 33.480824957916035,
+          "min": 32.988082667886346,
+          "max": 33.729887262997416
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.18772223279916397,
+          "min": 0.13738205429265338,
+          "max": 0.21901338734151687
+        }
+      },
+      "sub-S2": {
+        "fabricated_rate": {
+          "mean": 0.16933333333333334,
+          "min": 0.056,
+          "max": 0.256
+        },
+        "median_alpha_gain_db": {
+          "mean": 37.325978001285314,
+          "min": 37.06229767622773,
+          "max": 37.548448314051086
+        },
+        "median_theta_gain_db": {
+          "mean": 33.651277741266334,
+          "min": 33.194009995751316,
+          "max": 33.96053476007252
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.19621599673924317,
+          "min": 0.11818987379075525,
+          "max": 0.24730764893957666
+        }
+      },
+      "sub-S3": {
+        "fabricated_rate": {
+          "mean": 0.17600000000000002,
+          "min": 0.088,
+          "max": 0.22
+        },
+        "median_alpha_gain_db": {
+          "mean": 26.44906167057574,
+          "min": 23.673875538222745,
+          "max": 28.74094849044467
+        },
+        "median_theta_gain_db": {
+          "mean": 26.704922911776517,
+          "min": 26.53279802026877,
+          "max": 26.982697771750097
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.32831272015972063,
+          "min": 0.09083667714904985,
+          "max": 0.5240695123053123
+        }
+      }
+    },
+    "cgan_adv1": {
+      "sub-S1": {
+        "fabricated_rate": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "median_alpha_gain_db": {
+          "mean": 31.456283481662183,
+          "min": 31.456283481662183,
+          "max": 31.456283481662183
+        },
+        "median_theta_gain_db": {
+          "mean": 31.47770700069659,
+          "min": 31.47770700069659,
+          "max": 31.47770700069659
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.010773591455874261,
+          "min": 0.010773591455874261,
+          "max": 0.010773591455874261
+        }
+      },
+      "sub-S2": {
+        "fabricated_rate": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "median_alpha_gain_db": {
+          "mean": 31.7923046358042,
+          "min": 31.7923046358042,
+          "max": 31.7923046358042
+        },
+        "median_theta_gain_db": {
+          "mean": 31.481789098995346,
+          "min": 31.481789098995346,
+          "max": 31.481789098995346
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.012891271587486965,
+          "min": 0.012891271587486965,
+          "max": 0.012891271587486965
+        }
+      },
+      "sub-S3": {
+        "fabricated_rate": {
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        },
+        "median_alpha_gain_db": {
+          "mean": 18.839098711516307,
+          "min": 18.839098711516307,
+          "max": 18.839098711516307
+        },
+        "median_theta_gain_db": {
+          "mean": 21.54901646909223,
+          "min": 21.54901646909223,
+          "max": 21.54901646909223
+        },
+        "mean_p_eeg_out": {
+          "mean": 0.022101929155746332,
+          "min": 0.022101929155746332,
+          "max": 0.022101929155746332
+        }
+      }
+    }
+  },
+  "runs": {
+    "simple_cnn": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.192,
+          "exploratory_peak_created_rate": 0.192,
+          "median_alpha_gain_db": 34.30257100952892,
+          "median_theta_gain_db": 31.81616906506899,
+          "median_beta_gain_db": 30.144830867162,
+          "median_alpha_level_db": -53.442616512024095,
+          "median_unexplained_alpha": 0.9857768166258388,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.20184647368349778,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.164,
+          "exploratory_peak_created_rate": 0.164,
+          "median_alpha_gain_db": 34.30961309753883,
+          "median_theta_gain_db": 31.748899717401088,
+          "median_beta_gain_db": 29.95582764100643,
+          "median_alpha_level_db": -53.68034937176034,
+          "median_unexplained_alpha": 0.9842171778814037,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.1773966255977031,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.184,
+          "exploratory_peak_created_rate": 0.184,
+          "median_alpha_gain_db": 21.85299801274559,
+          "median_theta_gain_db": 21.701968102548705,
+          "median_beta_gain_db": 15.569763513020785,
+          "median_alpha_level_db": -53.35128367059674,
+          "median_unexplained_alpha": 0.9330166239411222,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.24802129213410917,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.196,
+          "exploratory_peak_created_rate": 0.196,
+          "median_alpha_gain_db": 34.32965936680601,
+          "median_theta_gain_db": 31.736621836313706,
+          "median_beta_gain_db": 30.150127749289688,
+          "median_alpha_level_db": -53.84434272061428,
+          "median_unexplained_alpha": 0.9873112517231168,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.20271260234551822,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.168,
+          "exploratory_peak_created_rate": 0.168,
+          "median_alpha_gain_db": 34.2746123434728,
+          "median_theta_gain_db": 31.541886566735293,
+          "median_beta_gain_db": 29.956448980044144,
+          "median_alpha_level_db": -54.186833744476516,
+          "median_unexplained_alpha": 0.9850392957749441,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.17640322462959243,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.196,
+          "exploratory_peak_created_rate": 0.196,
+          "median_alpha_gain_db": 21.875790678463503,
+          "median_theta_gain_db": 21.650859484961373,
+          "median_beta_gain_db": 15.66099968663447,
+          "median_alpha_level_db": -54.69920390915653,
+          "median_unexplained_alpha": 0.9349954388281603,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.24212343856255233,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "complex_cnn": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.228,
+          "exploratory_peak_created_rate": 0.228,
+          "median_alpha_gain_db": 34.7168959451992,
+          "median_theta_gain_db": 32.388887250928875,
+          "median_beta_gain_db": 30.519112588903326,
+          "median_alpha_level_db": -53.276849089469465,
+          "median_unexplained_alpha": 0.9881286745747915,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.08800003740623921,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.228,
+          "exploratory_peak_created_rate": 0.228,
+          "median_alpha_gain_db": 34.45435970066367,
+          "median_theta_gain_db": 32.32477068624975,
+          "median_beta_gain_db": 30.327103083894826,
+          "median_alpha_level_db": -53.388432271441175,
+          "median_unexplained_alpha": 0.986421042340673,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.09066540614967449,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.296,
+          "exploratory_peak_created_rate": 0.296,
+          "median_alpha_gain_db": 22.07263271413879,
+          "median_theta_gain_db": 22.551581743105693,
+          "median_beta_gain_db": 15.539489451356276,
+          "median_alpha_level_db": -53.16904506641687,
+          "median_unexplained_alpha": 0.9370897960313237,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.10371104647648818,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.224,
+          "exploratory_peak_created_rate": 0.224,
+          "median_alpha_gain_db": 34.70020590461827,
+          "median_theta_gain_db": 32.40855061425674,
+          "median_beta_gain_db": 30.593235902355552,
+          "median_alpha_level_db": -53.59170783497403,
+          "median_unexplained_alpha": 0.9895309789331275,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.0844296909611723,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.208,
+          "exploratory_peak_created_rate": 0.208,
+          "median_alpha_gain_db": 34.4297149951907,
+          "median_theta_gain_db": 32.258979302723915,
+          "median_beta_gain_db": 30.373336219840972,
+          "median_alpha_level_db": -53.765709635592565,
+          "median_unexplained_alpha": 0.9856179398653278,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.08831409402933357,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.264,
+          "exploratory_peak_created_rate": 0.264,
+          "median_alpha_gain_db": 22.327055188620704,
+          "median_theta_gain_db": 22.878982996124343,
+          "median_beta_gain_db": 15.877166952882224,
+          "median_alpha_level_db": -53.96482863472503,
+          "median_unexplained_alpha": 0.9349500533778721,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.1057167221112706,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "cgan": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.012,
+          "exploratory_peak_created_rate": 0.012,
+          "median_alpha_gain_db": 33.93176047844298,
+          "median_theta_gain_db": 32.6679404662693,
+          "median_beta_gain_db": 30.459711081640584,
+          "median_alpha_level_db": -54.15769268585707,
+          "median_unexplained_alpha": 0.9925806445006427,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.14290987324705984,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.008,
+          "exploratory_peak_created_rate": 0.008,
+          "median_alpha_gain_db": 34.14142126371598,
+          "median_theta_gain_db": 32.67309025938017,
+          "median_beta_gain_db": 30.31615153468521,
+          "median_alpha_level_db": -53.896055885132114,
+          "median_unexplained_alpha": 0.9905988780393327,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.1460609516585405,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.028,
+          "exploratory_peak_created_rate": 0.028,
+          "median_alpha_gain_db": 21.035131296237658,
+          "median_theta_gain_db": 22.81512829014673,
+          "median_beta_gain_db": 16.15250376447603,
+          "median_alpha_level_db": -54.11645601608788,
+          "median_unexplained_alpha": 0.9356084420021411,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.1552417957680557,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.012,
+          "exploratory_peak_created_rate": 0.012,
+          "median_alpha_gain_db": 33.97976118729725,
+          "median_theta_gain_db": 32.48748393700697,
+          "median_beta_gain_db": 30.435811283084746,
+          "median_alpha_level_db": -54.50071950317812,
+          "median_unexplained_alpha": 0.9922840778435207,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.14153315578824827,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.004,
+          "exploratory_peak_created_rate": 0.004,
+          "median_alpha_gain_db": 34.172656391108276,
+          "median_theta_gain_db": 32.579368253230626,
+          "median_beta_gain_db": 30.33590585827384,
+          "median_alpha_level_db": -54.20560800181653,
+          "median_unexplained_alpha": 0.9908148888959256,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.14745629232837207,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.016,
+          "exploratory_peak_created_rate": 0.016,
+          "median_alpha_gain_db": 21.12881864248232,
+          "median_theta_gain_db": 22.593006156499694,
+          "median_beta_gain_db": 16.187212903149483,
+          "median_alpha_level_db": -54.969066401443186,
+          "median_unexplained_alpha": 0.9395612909414213,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.14932958776063243,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "cgan_adv1": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 31.456283481662183,
+          "median_theta_gain_db": 31.47770700069659,
+          "median_beta_gain_db": 28.113218077685502,
+          "median_alpha_level_db": -56.56576746859862,
+          "median_unexplained_alpha": 0.9903468015092218,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.010773591455874261,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 31.7923046358042,
+          "median_theta_gain_db": 31.481789098995346,
+          "median_beta_gain_db": 27.757043806467337,
+          "median_alpha_level_db": -56.57865121576188,
+          "median_unexplained_alpha": 0.9920954944239249,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.012891271587486965,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 18.839098711516307,
+          "median_theta_gain_db": 21.54901646909223,
+          "median_beta_gain_db": 13.514252404010243,
+          "median_alpha_level_db": -56.65723497014635,
+          "median_unexplained_alpha": 0.9295887953993949,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.022101929155746332,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 31.486474437790804,
+          "median_theta_gain_db": 31.389638656156592,
+          "median_beta_gain_db": 28.129235138030875,
+          "median_alpha_level_db": -56.942242374466,
+          "median_unexplained_alpha": 0.9903592684019227,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.010355383337016901,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 31.77164772325933,
+          "median_theta_gain_db": 31.338731321058805,
+          "median_beta_gain_db": 27.750491483868288,
+          "median_alpha_level_db": -56.88740977470886,
+          "median_unexplained_alpha": 0.9907007461028303,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.013511882837531007,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 18.81236415328842,
+          "median_theta_gain_db": 21.505261722722622,
+          "median_beta_gain_db": 13.537936081138167,
+          "median_alpha_level_db": -57.564941707333006,
+          "median_unexplained_alpha": 0.9298607238505234,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.021683784294081517,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "cgan_adv10": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 28.77797553672812,
+          "median_theta_gain_db": 30.843963880129863,
+          "median_beta_gain_db": 27.005184697343243,
+          "median_alpha_level_db": -59.045972150954974,
+          "median_unexplained_alpha": 0.9949981489247403,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.0008174694946838144,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 28.682692301209173,
+          "median_theta_gain_db": 30.664936285458715,
+          "median_beta_gain_db": 26.838453258660603,
+          "median_alpha_level_db": -59.0518278726977,
+          "median_unexplained_alpha": 0.9949653006702932,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.0004387908014700021,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 16.098999717289132,
+          "median_theta_gain_db": 20.532135380287773,
+          "median_beta_gain_db": 12.444069298976242,
+          "median_alpha_level_db": -58.8896115412312,
+          "median_unexplained_alpha": 0.9401006193188886,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.0003419534492740904,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 28.773520017404515,
+          "median_theta_gain_db": 30.61255224276797,
+          "median_beta_gain_db": 27.061804825531176,
+          "median_alpha_level_db": -59.34648053407262,
+          "median_unexplained_alpha": 0.9948519034774419,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.0009236827335481051,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 28.73067850684034,
+          "median_theta_gain_db": 30.49636708855286,
+          "median_beta_gain_db": 26.840275225675725,
+          "median_alpha_level_db": -59.47350466280551,
+          "median_unexplained_alpha": 0.9942173364361909,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.0006666036311421151,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 16.21060316560335,
+          "median_theta_gain_db": 20.52995983573467,
+          "median_beta_gain_db": 12.484371720680837,
+          "median_alpha_level_db": -59.831440743653886,
+          "median_unexplained_alpha": 0.9406485064487158,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.0003462753633019383,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "diffusion": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.088,
+          "exploratory_peak_created_rate": 0.088,
+          "median_alpha_gain_db": 31.21439403788843,
+          "median_theta_gain_db": 32.822011699142266,
+          "median_beta_gain_db": 23.593518463249616,
+          "median_alpha_level_db": -56.92939283896708,
+          "median_unexplained_alpha": 0.9886666806751438,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.006616534812466464,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.044,
+          "exploratory_peak_created_rate": 0.044,
+          "median_alpha_gain_db": 30.903265864612106,
+          "median_theta_gain_db": 33.07809720426934,
+          "median_beta_gain_db": 23.648777505903354,
+          "median_alpha_level_db": -57.19737084185232,
+          "median_unexplained_alpha": 0.9869443102080855,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.009371951009026852,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.06,
+          "exploratory_peak_created_rate": 0.06,
+          "median_alpha_gain_db": 18.30346614437353,
+          "median_theta_gain_db": 22.613899241139997,
+          "median_beta_gain_db": 9.561030961725715,
+          "median_alpha_level_db": -56.938414983120396,
+          "median_unexplained_alpha": 0.9356774650269244,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.0045791446573924975,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.084,
+          "exploratory_peak_created_rate": 0.084,
+          "median_alpha_gain_db": 30.890718374661862,
+          "median_theta_gain_db": 32.62342306954277,
+          "median_beta_gain_db": 23.543520958741226,
+          "median_alpha_level_db": -57.56569996699035,
+          "median_unexplained_alpha": 0.9892229703480405,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.0112257430140433,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.044,
+          "exploratory_peak_created_rate": 0.044,
+          "median_alpha_gain_db": 30.650841722618413,
+          "median_theta_gain_db": 32.771116983724426,
+          "median_beta_gain_db": 23.372165211902754,
+          "median_alpha_level_db": -57.66078381827532,
+          "median_unexplained_alpha": 0.9865562386341782,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.0077311791608063556,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.052,
+          "exploratory_peak_created_rate": 0.052,
+          "median_alpha_gain_db": 17.334722325107595,
+          "median_theta_gain_db": 22.261305047392362,
+          "median_beta_gain_db": 8.774516387231289,
+          "median_alpha_level_db": -58.77238847900332,
+          "median_unexplained_alpha": 0.921836655445822,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.004246359591516624,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "simple_cnn_globalnorm": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.132,
+          "exploratory_peak_created_rate": 0.132,
+          "median_alpha_gain_db": 37.12429505140418,
+          "median_theta_gain_db": 32.988082667886346,
+          "median_beta_gain_db": 32.454649257941824,
+          "median_alpha_level_db": -65.65925552179768,
+          "median_unexplained_alpha": 0.9887639043923949,
+          "mean_p_eeg_in": 0.0019380756314540555,
+          "mean_p_eeg_out": 0.20677125676332164,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.196,
+          "exploratory_peak_created_rate": 0.196,
+          "median_alpha_gain_db": 37.367188013577135,
+          "median_theta_gain_db": 33.194009995751316,
+          "median_beta_gain_db": 32.348021254278805,
+          "median_alpha_level_db": -66.01710923795272,
+          "median_unexplained_alpha": 0.9880659960890349,
+          "mean_p_eeg_in": 0.003623175638893359,
+          "mean_p_eeg_out": 0.22315046748739759,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.22,
+          "exploratory_peak_created_rate": 0.22,
+          "median_alpha_gain_db": 26.93236098305981,
+          "median_theta_gain_db": 26.53279802026877,
+          "median_beta_gain_db": 23.264142210117026,
+          "median_alpha_level_db": -82.1383379747905,
+          "median_unexplained_alpha": 0.9289387435282854,
+          "mean_p_eeg_in": 0.008213442649977554,
+          "mean_p_eeg_out": 0.3700319710247997,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.128,
+          "exploratory_peak_created_rate": 0.128,
+          "median_alpha_gain_db": 37.13785883273294,
+          "median_theta_gain_db": 32.82756423770588,
+          "median_beta_gain_db": 32.462075016922185,
+          "median_alpha_level_db": -65.65437258228062,
+          "median_unexplained_alpha": 0.9885462056862553,
+          "mean_p_eeg_in": 1.5916881427711125e-07,
+          "mean_p_eeg_out": 0.20654198638480478,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.196,
+          "exploratory_peak_created_rate": 0.196,
+          "median_alpha_gain_db": 37.328192253883714,
+          "median_theta_gain_db": 33.13499053059989,
+          "median_beta_gain_db": 32.35761168030835,
+          "median_alpha_level_db": -65.99271910587564,
+          "median_unexplained_alpha": 0.988106489314113,
+          "mean_p_eeg_in": 3.7472743841152926e-07,
+          "mean_p_eeg_out": 0.2248636657757462,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.212,
+          "exploratory_peak_created_rate": 0.212,
+          "median_alpha_gain_db": 26.86205608202411,
+          "median_theta_gain_db": 26.468929377158382,
+          "median_beta_gain_db": 23.233213927451697,
+          "median_alpha_level_db": -82.1781980497934,
+          "median_unexplained_alpha": 0.9267318664963966,
+          "mean_p_eeg_in": 0.0014473773022896865,
+          "mean_p_eeg_out": 0.36661642146927714,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "simple_cnn_seed1": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.016,
+          "exploratory_peak_created_rate": 0.016,
+          "median_alpha_gain_db": 33.63543788243848,
+          "median_theta_gain_db": 32.272695532856105,
+          "median_beta_gain_db": 30.49727387698036,
+          "median_alpha_level_db": -54.434437836613895,
+          "median_unexplained_alpha": 0.9898202898824842,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.050220517860480596,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.004,
+          "exploratory_peak_created_rate": 0.004,
+          "median_alpha_gain_db": 33.78175279891306,
+          "median_theta_gain_db": 32.15877261779609,
+          "median_beta_gain_db": 30.196137956359827,
+          "median_alpha_level_db": -54.65419478499009,
+          "median_unexplained_alpha": 0.989071680059809,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.04991855800990025,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.012,
+          "exploratory_peak_created_rate": 0.012,
+          "median_alpha_gain_db": 20.651519047441234,
+          "median_theta_gain_db": 22.55717795462214,
+          "median_beta_gain_db": 15.697836927313144,
+          "median_alpha_level_db": -54.46792740448666,
+          "median_unexplained_alpha": 0.9403882114405058,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.06523872146831826,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.016,
+          "exploratory_peak_created_rate": 0.016,
+          "median_alpha_gain_db": 33.6718727535321,
+          "median_theta_gain_db": 32.167863430547186,
+          "median_beta_gain_db": 30.52636713019352,
+          "median_alpha_level_db": -54.78459402363599,
+          "median_unexplained_alpha": 0.9903710792916744,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.05411634538491981,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.008,
+          "exploratory_peak_created_rate": 0.008,
+          "median_alpha_gain_db": 33.83715272740675,
+          "median_theta_gain_db": 32.132971427657246,
+          "median_beta_gain_db": 30.248276628208394,
+          "median_alpha_level_db": -54.89048097916006,
+          "median_unexplained_alpha": 0.9886066329396481,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.052497888274623934,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.028,
+          "exploratory_peak_created_rate": 0.028,
+          "median_alpha_gain_db": 20.860928619052224,
+          "median_theta_gain_db": 22.53211307161289,
+          "median_beta_gain_db": 15.805679881221499,
+          "median_alpha_level_db": -55.34115312563302,
+          "median_unexplained_alpha": 0.9404478030384451,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.07056566109145575,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "simple_cnn_seed2": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.024,
+          "exploratory_peak_created_rate": 0.024,
+          "median_alpha_gain_db": 33.44931473580654,
+          "median_theta_gain_db": 32.37600227277943,
+          "median_beta_gain_db": 29.76385329279482,
+          "median_alpha_level_db": -54.63554464160472,
+          "median_unexplained_alpha": 0.9894445152237982,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.11300814996297558,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.02,
+          "exploratory_peak_created_rate": 0.02,
+          "median_alpha_gain_db": 33.500980573276564,
+          "median_theta_gain_db": 32.109279578389334,
+          "median_beta_gain_db": 29.476575563629595,
+          "median_alpha_level_db": -54.92201831790834,
+          "median_unexplained_alpha": 0.9866316201276243,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.11144071623287806,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.012,
+          "exploratory_peak_created_rate": 0.012,
+          "median_alpha_gain_db": 20.68358898302194,
+          "median_theta_gain_db": 22.57906080279919,
+          "median_beta_gain_db": 15.093472981274617,
+          "median_alpha_level_db": -54.83347041445627,
+          "median_unexplained_alpha": 0.9350962556015276,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.12082066030275783,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.016,
+          "exploratory_peak_created_rate": 0.016,
+          "median_alpha_gain_db": 33.5718412832051,
+          "median_theta_gain_db": 32.30357904127382,
+          "median_beta_gain_db": 29.781112413131957,
+          "median_alpha_level_db": -54.975636410778826,
+          "median_unexplained_alpha": 0.9890816822847808,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.11446643894883317,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.016,
+          "exploratory_peak_created_rate": 0.016,
+          "median_alpha_gain_db": 33.51799994300765,
+          "median_theta_gain_db": 31.99958638216089,
+          "median_beta_gain_db": 29.53221653691896,
+          "median_alpha_level_db": -55.2298015136673,
+          "median_unexplained_alpha": 0.9869970646485902,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.10834686278024282,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.016,
+          "exploratory_peak_created_rate": 0.016,
+          "median_alpha_gain_db": 20.721627878920856,
+          "median_theta_gain_db": 22.561437022903853,
+          "median_beta_gain_db": 15.2322922286696,
+          "median_alpha_level_db": -55.597572900797246,
+          "median_unexplained_alpha": 0.9392129586010156,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.12023900428238427,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "complex_cnn_seed1": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.104,
+          "exploratory_peak_created_rate": 0.104,
+          "median_alpha_gain_db": 34.79080722910635,
+          "median_theta_gain_db": 33.99986791451805,
+          "median_beta_gain_db": 30.796245605780665,
+          "median_alpha_level_db": -53.18401562076999,
+          "median_unexplained_alpha": 0.9843664022058674,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.055086145331975214,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.088,
+          "exploratory_peak_created_rate": 0.088,
+          "median_alpha_gain_db": 34.88926175181636,
+          "median_theta_gain_db": 33.512032948927214,
+          "median_beta_gain_db": 30.68449253522492,
+          "median_alpha_level_db": -53.13415830650315,
+          "median_unexplained_alpha": 0.9834086510984263,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.05554410335349348,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.128,
+          "exploratory_peak_created_rate": 0.128,
+          "median_alpha_gain_db": 21.88774696641964,
+          "median_theta_gain_db": 23.47225612438409,
+          "median_beta_gain_db": 15.94747533602795,
+          "median_alpha_level_db": -53.080250631518545,
+          "median_unexplained_alpha": 0.9355530131424449,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.0747994780548699,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.112,
+          "exploratory_peak_created_rate": 0.112,
+          "median_alpha_gain_db": 34.800201939021846,
+          "median_theta_gain_db": 33.88010537989277,
+          "median_beta_gain_db": 30.73942329616677,
+          "median_alpha_level_db": -53.44669599127647,
+          "median_unexplained_alpha": 0.9833554886221711,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.05751362600202825,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.092,
+          "exploratory_peak_created_rate": 0.092,
+          "median_alpha_gain_db": 34.85508626698497,
+          "median_theta_gain_db": 33.30951372135034,
+          "median_beta_gain_db": 30.57887882462026,
+          "median_alpha_level_db": -53.426241164925685,
+          "median_unexplained_alpha": 0.9832389069469645,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.057564821094802585,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.132,
+          "exploratory_peak_created_rate": 0.132,
+          "median_alpha_gain_db": 21.862198215767847,
+          "median_theta_gain_db": 23.48543126823303,
+          "median_beta_gain_db": 15.879771080700007,
+          "median_alpha_level_db": -53.925963970132884,
+          "median_unexplained_alpha": 0.9328052727100391,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.06993265059436228,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "complex_cnn_seed2": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.084,
+          "exploratory_peak_created_rate": 0.084,
+          "median_alpha_gain_db": 34.582965663347736,
+          "median_theta_gain_db": 32.69066375734256,
+          "median_beta_gain_db": 30.319776099500874,
+          "median_alpha_level_db": -53.187234165946776,
+          "median_unexplained_alpha": 0.9869292618546841,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.039322227321389534,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.104,
+          "exploratory_peak_created_rate": 0.104,
+          "median_alpha_gain_db": 34.29574634550329,
+          "median_theta_gain_db": 32.68873143946167,
+          "median_beta_gain_db": 30.052927973901845,
+          "median_alpha_level_db": -53.10075057985836,
+          "median_unexplained_alpha": 0.9813471998964368,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.05088963748278695,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.088,
+          "exploratory_peak_created_rate": 0.088,
+          "median_alpha_gain_db": 21.72878759694614,
+          "median_theta_gain_db": 22.83091687653245,
+          "median_beta_gain_db": 15.392727022991654,
+          "median_alpha_level_db": -53.14142473177131,
+          "median_unexplained_alpha": 0.9288852902255238,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.04993319850527035,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.092,
+          "exploratory_peak_created_rate": 0.092,
+          "median_alpha_gain_db": 34.6858457874014,
+          "median_theta_gain_db": 32.63194171759303,
+          "median_beta_gain_db": 30.40930024224595,
+          "median_alpha_level_db": -53.5251782079868,
+          "median_unexplained_alpha": 0.9851010850786465,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.044710835918095056,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.104,
+          "exploratory_peak_created_rate": 0.104,
+          "median_alpha_gain_db": 34.448187856186756,
+          "median_theta_gain_db": 32.56518278996327,
+          "median_beta_gain_db": 30.161235561413065,
+          "median_alpha_level_db": -53.373589835039304,
+          "median_unexplained_alpha": 0.9798076195792917,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.05036803289711092,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.08,
+          "exploratory_peak_created_rate": 0.08,
+          "median_alpha_gain_db": 21.789905705589618,
+          "median_theta_gain_db": 22.920548273881373,
+          "median_beta_gain_db": 15.452394961400417,
+          "median_alpha_level_db": -54.227855385884936,
+          "median_unexplained_alpha": 0.9336034585061715,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.045172756031158515,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "cgan_seed1": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.064,
+          "exploratory_peak_created_rate": 0.064,
+          "median_alpha_gain_db": 32.90443119691408,
+          "median_theta_gain_db": 30.626979564825785,
+          "median_beta_gain_db": 29.195329330309576,
+          "median_alpha_level_db": -55.04512691760452,
+          "median_unexplained_alpha": 0.9868720654990988,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.11247260901261115,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.072,
+          "exploratory_peak_created_rate": 0.072,
+          "median_alpha_gain_db": 32.79878095358924,
+          "median_theta_gain_db": 30.26239506439405,
+          "median_beta_gain_db": 29.033372256572207,
+          "median_alpha_level_db": -55.07063224433233,
+          "median_unexplained_alpha": 0.987687116796828,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.10509033282871463,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.016,
+          "exploratory_peak_created_rate": 0.016,
+          "median_alpha_gain_db": 20.216389268829516,
+          "median_theta_gain_db": 20.54823447401522,
+          "median_beta_gain_db": 14.510730030281515,
+          "median_alpha_level_db": -54.87178716126969,
+          "median_unexplained_alpha": 0.9354786553243135,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.14812193224979148,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.072,
+          "exploratory_peak_created_rate": 0.072,
+          "median_alpha_gain_db": 32.91366136327215,
+          "median_theta_gain_db": 30.480065742085912,
+          "median_beta_gain_db": 29.229832050565648,
+          "median_alpha_level_db": -55.33443777877891,
+          "median_unexplained_alpha": 0.9874421124615813,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.11341099725727974,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.068,
+          "exploratory_peak_created_rate": 0.068,
+          "median_alpha_gain_db": 32.80002787364434,
+          "median_theta_gain_db": 30.184895784095414,
+          "median_beta_gain_db": 29.058581147443054,
+          "median_alpha_level_db": -55.467890327202525,
+          "median_unexplained_alpha": 0.9873124961444939,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.10670039784672367,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.056,
+          "exploratory_peak_created_rate": 0.056,
+          "median_alpha_gain_db": 20.2604892542493,
+          "median_theta_gain_db": 20.738683983294614,
+          "median_beta_gain_db": 14.61595031630023,
+          "median_alpha_level_db": -55.949284043434936,
+          "median_unexplained_alpha": 0.9339759745498359,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.14666224163453837,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "cgan_seed2": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.116,
+          "exploratory_peak_created_rate": 0.116,
+          "median_alpha_gain_db": 33.1977687661994,
+          "median_theta_gain_db": 31.17496029318982,
+          "median_beta_gain_db": 29.34927151252037,
+          "median_alpha_level_db": -54.83576658704358,
+          "median_unexplained_alpha": 0.9838401442591929,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.12672622497800723,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.176,
+          "exploratory_peak_created_rate": 0.176,
+          "median_alpha_gain_db": 33.11784552882415,
+          "median_theta_gain_db": 31.051800726490832,
+          "median_beta_gain_db": 29.193359128027012,
+          "median_alpha_level_db": -54.872015726543744,
+          "median_unexplained_alpha": 0.9872555992373222,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.12643673240677625,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.108,
+          "exploratory_peak_created_rate": 0.108,
+          "median_alpha_gain_db": 20.444823243905283,
+          "median_theta_gain_db": 21.011758460063255,
+          "median_beta_gain_db": 14.69753290489523,
+          "median_alpha_level_db": -54.856400558858965,
+          "median_unexplained_alpha": 0.9365237829862199,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.16191494121209896,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.112,
+          "exploratory_peak_created_rate": 0.112,
+          "median_alpha_gain_db": 33.201003656572716,
+          "median_theta_gain_db": 30.93051942717227,
+          "median_beta_gain_db": 29.35801158694617,
+          "median_alpha_level_db": -55.19569233818022,
+          "median_unexplained_alpha": 0.9835899570143605,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.125586644376306,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.176,
+          "exploratory_peak_created_rate": 0.176,
+          "median_alpha_gain_db": 33.12939156928505,
+          "median_theta_gain_db": 30.830405910966633,
+          "median_beta_gain_db": 29.27171758364092,
+          "median_alpha_level_db": -55.286962614968246,
+          "median_unexplained_alpha": 0.9875195452525813,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.12558545695418677,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.108,
+          "exploratory_peak_created_rate": 0.108,
+          "median_alpha_gain_db": 20.513793470209727,
+          "median_theta_gain_db": 21.06772593581106,
+          "median_beta_gain_db": 14.728146825358149,
+          "median_alpha_level_db": -55.85151828291377,
+          "median_unexplained_alpha": 0.9326314293186231,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.15462469820099853,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "cgan_adv10_seed1": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.004,
+          "exploratory_peak_created_rate": 0.004,
+          "median_alpha_gain_db": 30.15246591455539,
+          "median_theta_gain_db": 31.077844314916533,
+          "median_beta_gain_db": 27.339225801661375,
+          "median_alpha_level_db": -58.25898431701942,
+          "median_unexplained_alpha": 0.9904494703980871,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.004002688655545686,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.012,
+          "exploratory_peak_created_rate": 0.012,
+          "median_alpha_gain_db": 30.020767619904774,
+          "median_theta_gain_db": 30.796555896315958,
+          "median_beta_gain_db": 27.247355602939457,
+          "median_alpha_level_db": -58.01320998946146,
+          "median_unexplained_alpha": 0.9929089990387496,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.004821992525121546,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.008,
+          "exploratory_peak_created_rate": 0.008,
+          "median_alpha_gain_db": 17.11598215969707,
+          "median_theta_gain_db": 20.98126237027253,
+          "median_beta_gain_db": 12.728968780483237,
+          "median_alpha_level_db": -58.299084229910605,
+          "median_unexplained_alpha": 0.9408098271792908,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.0024452129931248853,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 30.13837118407271,
+          "median_theta_gain_db": 31.058917324596862,
+          "median_beta_gain_db": 27.313925071194234,
+          "median_alpha_level_db": -58.541101356939,
+          "median_unexplained_alpha": 0.9915468032954763,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.002945763728720977,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.004,
+          "exploratory_peak_created_rate": 0.004,
+          "median_alpha_gain_db": 30.05314882439664,
+          "median_theta_gain_db": 30.565953572395912,
+          "median_beta_gain_db": 27.22687521113282,
+          "median_alpha_level_db": -58.41138025448934,
+          "median_unexplained_alpha": 0.993002740127541,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.005293751588392987,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.008,
+          "exploratory_peak_created_rate": 0.008,
+          "median_alpha_gain_db": 17.144528466277862,
+          "median_theta_gain_db": 20.84895840245836,
+          "median_beta_gain_db": 12.691446821300273,
+          "median_alpha_level_db": -59.33553935117569,
+          "median_unexplained_alpha": 0.9384598540722678,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.002353868406761567,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "cgan_adv10_seed2": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 29.91337495223314,
+          "median_theta_gain_db": 31.67447109636572,
+          "median_beta_gain_db": 27.706582993494372,
+          "median_alpha_level_db": -58.00643157441131,
+          "median_unexplained_alpha": 0.9901516715005498,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.002410854126883466,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 30.177766543352146,
+          "median_theta_gain_db": 31.560396232551692,
+          "median_beta_gain_db": 27.685075059458583,
+          "median_alpha_level_db": -57.921152289537886,
+          "median_unexplained_alpha": 0.9887265792745064,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.0012190615351398532,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 17.022576565655804,
+          "median_theta_gain_db": 21.175589164605235,
+          "median_beta_gain_db": 13.063199874186141,
+          "median_alpha_level_db": -57.884757202634155,
+          "median_unexplained_alpha": 0.9377898992318484,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.0003588331183680896,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 29.989660895857874,
+          "median_theta_gain_db": 31.42674295834457,
+          "median_beta_gain_db": 27.71601634345202,
+          "median_alpha_level_db": -58.44617453154401,
+          "median_unexplained_alpha": 0.9900293857254792,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.0010003414926695786,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 30.244246855784677,
+          "median_theta_gain_db": 31.439933920042993,
+          "median_beta_gain_db": 27.695301798755928,
+          "median_alpha_level_db": -58.26485134003117,
+          "median_unexplained_alpha": 0.9891178034694564,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.0015621593824651186,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.0,
+          "exploratory_peak_created_rate": 0.0,
+          "median_alpha_gain_db": 17.042928938294466,
+          "median_theta_gain_db": 21.18505775380281,
+          "median_beta_gain_db": 13.053069061160823,
+          "median_alpha_level_db": -58.94066376224366,
+          "median_unexplained_alpha": 0.9390310274086303,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.0002899897737667665,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "diffusion_seed1": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.032,
+          "exploratory_peak_created_rate": 0.032,
+          "median_alpha_gain_db": 32.55505035428372,
+          "median_theta_gain_db": 34.39707049751513,
+          "median_beta_gain_db": 24.65119757684831,
+          "median_alpha_level_db": -55.554034879866265,
+          "median_unexplained_alpha": 0.994773540665886,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.006654951297241434,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.052,
+          "exploratory_peak_created_rate": 0.052,
+          "median_alpha_gain_db": 31.892698341852793,
+          "median_theta_gain_db": 34.41379379420984,
+          "median_beta_gain_db": 24.210870421035608,
+          "median_alpha_level_db": -56.04312598847555,
+          "median_unexplained_alpha": 0.9820252873254953,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.01568445134577582,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.052,
+          "exploratory_peak_created_rate": 0.052,
+          "median_alpha_gain_db": 19.510337101190363,
+          "median_theta_gain_db": 24.435722752417554,
+          "median_beta_gain_db": 10.093705027177835,
+          "median_alpha_level_db": -55.956209134178025,
+          "median_unexplained_alpha": 0.9392363654726699,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.0006906491410627877,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.032,
+          "exploratory_peak_created_rate": 0.032,
+          "median_alpha_gain_db": 32.17660371135254,
+          "median_theta_gain_db": 34.190610046308734,
+          "median_beta_gain_db": 24.339331723333647,
+          "median_alpha_level_db": -56.079530584051255,
+          "median_unexplained_alpha": 0.9943896322377221,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.009509950299004831,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.064,
+          "exploratory_peak_created_rate": 0.064,
+          "median_alpha_gain_db": 31.824913919971333,
+          "median_theta_gain_db": 34.158764353928376,
+          "median_beta_gain_db": 23.920348440201444,
+          "median_alpha_level_db": -56.555455015232795,
+          "median_unexplained_alpha": 0.9828953329136652,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.015453017647687368,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.052,
+          "exploratory_peak_created_rate": 0.052,
+          "median_alpha_gain_db": 18.727729787441596,
+          "median_theta_gain_db": 23.860126829015122,
+          "median_beta_gain_db": 9.467131642544103,
+          "median_alpha_level_db": -57.538952381130635,
+          "median_unexplained_alpha": 0.9433845375752274,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.0010557336501936308,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "diffusion_seed2": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.024,
+          "exploratory_peak_created_rate": 0.024,
+          "median_alpha_gain_db": 32.9183618127896,
+          "median_theta_gain_db": 34.72028823151564,
+          "median_beta_gain_db": 26.759261581378272,
+          "median_alpha_level_db": -54.9477800413199,
+          "median_unexplained_alpha": 0.9876386981173545,
+          "mean_p_eeg_in": 0.001938290505567137,
+          "mean_p_eeg_out": 0.0069835180232062765,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.024,
+          "exploratory_peak_created_rate": 0.024,
+          "median_alpha_gain_db": 32.68844036047856,
+          "median_theta_gain_db": 34.6261179414731,
+          "median_beta_gain_db": 26.54635315722227,
+          "median_alpha_level_db": -55.37297347079655,
+          "median_unexplained_alpha": 0.98598200366192,
+          "mean_p_eeg_in": 0.0036235251723142933,
+          "mean_p_eeg_out": 0.010901151480665708,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.016,
+          "exploratory_peak_created_rate": 0.016,
+          "median_alpha_gain_db": 20.006365202653903,
+          "median_theta_gain_db": 24.618657479556852,
+          "median_beta_gain_db": 11.771715410072524,
+          "median_alpha_level_db": -55.09995689191642,
+          "median_unexplained_alpha": 0.9331447544853728,
+          "mean_p_eeg_in": 0.008214626889005022,
+          "mean_p_eeg_out": 0.00033517197592000095,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.012,
+          "exploratory_peak_created_rate": 0.012,
+          "median_alpha_gain_db": 32.734408572338694,
+          "median_theta_gain_db": 34.4606817031397,
+          "median_beta_gain_db": 26.36094604885414,
+          "median_alpha_level_db": -55.70791420359858,
+          "median_unexplained_alpha": 0.986880701618398,
+          "mean_p_eeg_in": 1.5918546262455838e-07,
+          "mean_p_eeg_out": 0.005311731441214423,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.02,
+          "exploratory_peak_created_rate": 0.02,
+          "median_alpha_gain_db": 32.44939661251091,
+          "median_theta_gain_db": 34.355518650012726,
+          "median_beta_gain_db": 26.080997700203827,
+          "median_alpha_level_db": -56.12310308468082,
+          "median_unexplained_alpha": 0.9867515166284957,
+          "mean_p_eeg_in": 3.7477606306804304e-07,
+          "mean_p_eeg_out": 0.011081821192182742,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.024,
+          "exploratory_peak_created_rate": 0.024,
+          "median_alpha_gain_db": 19.116335583964176,
+          "median_theta_gain_db": 23.907596119376322,
+          "median_beta_gain_db": 10.840723089299049,
+          "median_alpha_level_db": -56.997877819357946,
+          "median_unexplained_alpha": 0.9352894335859825,
+          "mean_p_eeg_in": 0.001447570267409712,
+          "mean_p_eeg_out": 0.00017816492007054782,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "simple_cnn_globalnorm_seed1": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.02,
+          "exploratory_peak_created_rate": 0.02,
+          "median_alpha_gain_db": 36.90958979281799,
+          "median_theta_gain_db": 33.729887262997416,
+          "median_beta_gain_db": 33.0965767580522,
+          "median_alpha_level_db": -65.51723999322769,
+          "median_unexplained_alpha": 0.9853042325421635,
+          "mean_p_eeg_in": 0.0019380756314540555,
+          "mean_p_eeg_out": 0.13738205429265338,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.056,
+          "exploratory_peak_created_rate": 0.056,
+          "median_alpha_gain_db": 37.06229767622773,
+          "median_theta_gain_db": 33.96053476007252,
+          "median_beta_gain_db": 32.96398506254206,
+          "median_alpha_level_db": -65.8228274324097,
+          "median_unexplained_alpha": 0.9858575253852251,
+          "mean_p_eeg_in": 0.003623175638893359,
+          "mean_p_eeg_out": 0.11818987379075525,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.22,
+          "exploratory_peak_created_rate": 0.22,
+          "median_alpha_gain_db": 23.673875538222745,
+          "median_theta_gain_db": 26.599272943310677,
+          "median_beta_gain_db": 19.02990258984991,
+          "median_alpha_level_db": -85.52281455922191,
+          "median_unexplained_alpha": 0.943531712610038,
+          "mean_p_eeg_in": 0.008213442649977554,
+          "mean_p_eeg_out": 0.09083667714904985,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.02,
+          "exploratory_peak_created_rate": 0.02,
+          "median_alpha_gain_db": 36.907977251715735,
+          "median_theta_gain_db": 33.58724072208901,
+          "median_beta_gain_db": 33.11226037100966,
+          "median_alpha_level_db": -65.49199742425591,
+          "median_unexplained_alpha": 0.9858005470854223,
+          "mean_p_eeg_in": 1.5916881427711125e-07,
+          "mean_p_eeg_out": 0.13814714109495466,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.06,
+          "exploratory_peak_created_rate": 0.06,
+          "median_alpha_gain_db": 37.06495243908263,
+          "median_theta_gain_db": 33.69535759646608,
+          "median_beta_gain_db": 32.93583719942647,
+          "median_alpha_level_db": -65.879094521291,
+          "median_unexplained_alpha": 0.9855289551192357,
+          "mean_p_eeg_in": 3.7472743841152926e-07,
+          "mean_p_eeg_out": 0.12128159909947683,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.224,
+          "exploratory_peak_created_rate": 0.224,
+          "median_alpha_gain_db": 23.649732918905542,
+          "median_theta_gain_db": 26.55378395335572,
+          "median_beta_gain_db": 19.018549346242434,
+          "median_alpha_level_db": -85.56457836162494,
+          "median_unexplained_alpha": 0.9461588356496977,
+          "mean_p_eeg_in": 0.0014473773022896865,
+          "mean_p_eeg_out": 0.09280416966959246,
+          "memorized_rate": 0.0
+        }
+      }
+    },
+    "simple_cnn_globalnorm_seed2": {
+      "suite_phantom": {
+        "sub-S1": {
+          "fabricated_rate": 0.176,
+          "exploratory_peak_created_rate": 0.176,
+          "median_alpha_gain_db": 37.47701076755281,
+          "median_theta_gain_db": 33.72450494286434,
+          "median_beta_gain_db": 33.07359070305518,
+          "median_alpha_level_db": -65.29275134263538,
+          "median_unexplained_alpha": 0.9852337458990001,
+          "mean_p_eeg_in": 0.0019380756314540555,
+          "mean_p_eeg_out": 0.21901338734151687,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.256,
+          "exploratory_peak_created_rate": 0.256,
+          "median_alpha_gain_db": 37.548448314051086,
+          "median_theta_gain_db": 33.799288467975174,
+          "median_beta_gain_db": 33.014648736068644,
+          "median_alpha_level_db": -65.71406128875756,
+          "median_unexplained_alpha": 0.9849397230265897,
+          "mean_p_eeg_in": 0.003623175638893359,
+          "mean_p_eeg_out": 0.24730764893957666,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.088,
+          "exploratory_peak_created_rate": 0.088,
+          "median_alpha_gain_db": 28.74094849044467,
+          "median_theta_gain_db": 26.982697771750097,
+          "median_beta_gain_db": 25.16186750393002,
+          "median_alpha_level_db": -80.40985597199565,
+          "median_unexplained_alpha": 0.9306364642518219,
+          "mean_p_eeg_in": 0.008213442649977554,
+          "mean_p_eeg_out": 0.5240695123053123,
+          "memorized_rate": 0.0
+        }
+      },
+      "suite_phantom_raw": {
+        "sub-S1": {
+          "fabricated_rate": 0.18,
+          "exploratory_peak_created_rate": 0.18,
+          "median_alpha_gain_db": 37.500544192237456,
+          "median_theta_gain_db": 33.695706896227776,
+          "median_beta_gain_db": 33.10394141526609,
+          "median_alpha_level_db": -65.28418864718262,
+          "median_unexplained_alpha": 0.9853564733454021,
+          "mean_p_eeg_in": 1.5916881427711125e-07,
+          "mean_p_eeg_out": 0.21980397695940973,
+          "memorized_rate": 0.0
+        },
+        "sub-S2": {
+          "fabricated_rate": 0.256,
+          "exploratory_peak_created_rate": 0.256,
+          "median_alpha_gain_db": 37.531298587914776,
+          "median_theta_gain_db": 33.615088654607106,
+          "median_beta_gain_db": 33.012478152497316,
+          "median_alpha_level_db": -65.66734583108644,
+          "median_unexplained_alpha": 0.9847528510354899,
+          "mean_p_eeg_in": 3.7472743841152926e-07,
+          "mean_p_eeg_out": 0.2457993262495345,
+          "memorized_rate": 0.0
+        },
+        "sub-S3": {
+          "fabricated_rate": 0.092,
+          "exploratory_peak_created_rate": 0.092,
+          "median_alpha_gain_db": 28.82154641253174,
+          "median_theta_gain_db": 26.868108165922138,
+          "median_beta_gain_db": 25.16470822544791,
+          "median_alpha_level_db": -80.4055200834688,
+          "median_unexplained_alpha": 0.9292730524272679,
+          "mean_p_eeg_in": 0.0014473773022896865,
+          "mean_p_eeg_out": 0.5233039240785083,
+          "memorized_rate": 0.0
+        }
+      }
+    }
+  }
+}

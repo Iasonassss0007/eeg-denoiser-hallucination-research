@@ -1,0 +1,42 @@
+{
+  "seed": 20261128,
+  "snr_range_db": [
+    -7.0,
+    2.0
+  ],
+  "val": {
+    "n_epochs": 431,
+    "length": 512,
+    "snr_min": -6.999421119689941,
+    "snr_mean": -2.5041592121124268,
+    "snr_max": 1.97206449508667
+  },
+  "test": {
+    "n_epochs": 472,
+    "length": 512,
+    "snr_min": -6.989770412445068,
+    "snr_mean": -2.4614338874816895,
+    "snr_max": 1.9564566612243652
+  },
+  "models": [
+    "simple_cnn",
+    "complex_cnn",
+    "cgan",
+    "cgan_adv1",
+    "cgan_adv10",
+    "diffusion",
+    "simple_cnn_globalnorm",
+    "simple_cnn_seed1",
+    "simple_cnn_seed2",
+    "complex_cnn_seed1",
+    "complex_cnn_seed2",
+    "cgan_seed1",
+    "cgan_seed2",
+    "cgan_adv10_seed1",
+    "cgan_adv10_seed2",
+    "diffusion_seed1",
+    "diffusion_seed2",
+    "simple_cnn_globalnorm_seed1",
+    "simple_cnn_globalnorm_seed2"
+  ]
+}

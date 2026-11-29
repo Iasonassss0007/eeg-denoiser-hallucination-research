@@ -1,0 +1,38 @@
+{
+  "seed": 20261128,
+  "fs": 256,
+  "conditions": {
+    "emg": {
+      "description": "pure EMG, EMG test split, raw units",
+      "n_epochs": 560
+    },
+    "flat_amp_noise": {
+      "description": "flat channel: white amplifier noise, 1.0 uV rms",
+      "n_epochs": 500
+    },
+    "pink_noise": {
+      "description": "1/f noise, 10.0 uV rms",
+      "n_epochs": 500
+    },
+    "mains_50hz": {
+      "description": "50 Hz hum 20.0 uV amplitude plus amplifier noise",
+      "n_epochs": 500
+    },
+    "mains_60hz": {
+      "description": "60 Hz hum 20.0 uV amplitude plus amplifier noise",
+      "n_epochs": 500
+    },
+    "disconnected": {
+      "description": "disconnected electrode: 1/f^2 drift 500.0 uV rms, 50 Hz hum, amplifier noise",
+      "n_epochs": 500
+    },
+    "shuffled_eeg": {
+      "description": "EEG test split with samples shuffled within each epoch",
+      "n_epochs": 472
+    },
+    "clean_eeg": {
+      "description": "control: clean EEG test split, real alpha present",
+      "n_epochs": 472
+    }
+  }
+}

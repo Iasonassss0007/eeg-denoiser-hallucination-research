@@ -1,0 +1,8 @@
+{
+  "pure_hum": "50 Hz hum, no noise",
+  "hum_white": "50 Hz hum + white noise 1 rms",
+  "hum_nearband": "50 Hz hum + noise limited to 40-60 Hz",
+  "hum_inband": "50 Hz hum + noise limited to 1-45 Hz",
+  "inband_only": "noise limited to 1-45 Hz, no hum",
+  "nearband_only": "noise limited to 40-60 Hz, no hum"
+}

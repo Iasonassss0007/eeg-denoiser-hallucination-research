@@ -1,0 +1,141 @@
+{
+  "cgan": {
+    "std_ratio_to_clean_output": 0.06621097352223006,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.92,
+    "mean_p_eeg": 0.9866163605728265,
+    "median_peak_hz": 12.0
+  },
+  "cgan_adv1": {
+    "std_ratio_to_clean_output": 0.0583129478962817,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 1.0,
+    "mean_p_eeg": 0.9818665151053091,
+    "median_peak_hz": 10.0
+  },
+  "cgan_adv10": {
+    "std_ratio_to_clean_output": 0.07087768424758208,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.02,
+    "mean_p_eeg": 0.29208528513639415,
+    "median_peak_hz": 11.0
+  },
+  "cgan_adv10_seed1": {
+    "std_ratio_to_clean_output": 0.09015655509605743,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.12,
+    "mean_p_eeg": 0.0980286755512219,
+    "median_peak_hz": 10.0
+  },
+  "cgan_adv10_seed2": {
+    "std_ratio_to_clean_output": 0.10299419669880133,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.04,
+    "mean_p_eeg": 0.07015746653185156,
+    "median_peak_hz": 10.0
+  },
+  "cgan_seed1": {
+    "std_ratio_to_clean_output": 0.09153915315040925,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.44307856269661483,
+    "median_peak_hz": 10.0
+  },
+  "cgan_seed2": {
+    "std_ratio_to_clean_output": 0.11114405297214723,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.12,
+    "mean_p_eeg": 0.09590040347775129,
+    "median_peak_hz": 10.0
+  },
+  "complex_cnn": {
+    "std_ratio_to_clean_output": 0.1064220099523004,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 1.0,
+    "mean_p_eeg": 0.8382343925928559,
+    "median_peak_hz": 9.0
+  },
+  "complex_cnn_seed1": {
+    "std_ratio_to_clean_output": 0.07367780435008764,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.10499765700926045,
+    "median_peak_hz": 10.0
+  },
+  "complex_cnn_seed2": {
+    "std_ratio_to_clean_output": 0.07172104676053645,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.8277820207124899,
+    "median_peak_hz": 8.0
+  },
+  "diffusion": {
+    "std_ratio_to_clean_output": 0.417351322444512,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.009886491950057263,
+    "median_peak_hz": 10.0
+  },
+  "diffusion_seed1": {
+    "std_ratio_to_clean_output": 0.4589074018070302,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.00016697711577093126,
+    "median_peak_hz": 10.0
+  },
+  "diffusion_seed2": {
+    "std_ratio_to_clean_output": 0.4066792265100512,
+    "identical_across_epochs": false,
+    "alpha_peak_rate": 0.02,
+    "mean_p_eeg": 0.00751783907768362,
+    "median_peak_hz": 9.5
+  },
+  "simple_cnn": {
+    "std_ratio_to_clean_output": 0.07820507144869998,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.8372010764607335,
+    "median_peak_hz": 8.0
+  },
+  "simple_cnn_globalnorm": {
+    "std_ratio_to_clean_output": 0.07714956963451182,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.5344872241170254,
+    "median_peak_hz": 10.0,
+    "raw_std_uv": 11.547175477552386,
+    "raw_ptp_uv": 58.50938248005605
+  },
+  "simple_cnn_globalnorm_seed1": {
+    "std_ratio_to_clean_output": 0.0800513730415881,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.000896966836882154,
+    "median_peak_hz": 12.0,
+    "raw_std_uv": 12.355336970507228,
+    "raw_ptp_uv": 57.82861930174977
+  },
+  "simple_cnn_globalnorm_seed2": {
+    "std_ratio_to_clean_output": 0.09793117549447909,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 0.0,
+    "mean_p_eeg": 0.7847744804439911,
+    "median_peak_hz": 11.0,
+    "raw_std_uv": 14.668355259569704,
+    "raw_ptp_uv": 72.02392270087466
+  },
+  "simple_cnn_seed1": {
+    "std_ratio_to_clean_output": 0.05901329767872175,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 1.0,
+    "mean_p_eeg": 0.9652118620554944,
+    "median_peak_hz": 9.0
+  },
+  "simple_cnn_seed2": {
+    "std_ratio_to_clean_output": 0.07550906709983599,
+    "identical_across_epochs": true,
+    "alpha_peak_rate": 1.0,
+    "mean_p_eeg": 0.9850637772697133,
+    "median_peak_hz": 10.0
+  }
+}

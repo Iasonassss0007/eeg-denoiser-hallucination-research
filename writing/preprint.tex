@@ -1,0 +1,286 @@
+\documentclass[10pt,twocolumn]{article}
+
+\usepackage[margin=0.78in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{microtype}
+\usepackage{caption}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\captionsetup{font=small,labelfont=bf}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\dbltopfraction}{0.92}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.85}
+\renewcommand{\dblfloatpagefraction}{0.85}
+
+\title{\textbf{Signal From Nothing: Prior-Driven Brain-Band Fabrication in Deep EEG Denoisers on Empty and Phantom Recordings}}
+\author{Iasonas Giannios\\
+\small Independent Researcher \quad \texttt{gianniosiasonas@gmail.com}}
+\date{November 29, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Supervised deep-learning EEG denoisers are trained only on mixtures that contain a clean neural target. We ask what they output when the input contains no brain activity: a flat channel, pure artifact, mains hum, or a cap on a non-neural phantom. Before running any model, we froze six spectral measures and a pre-registered fabricated-alpha rule on leak-corrected EEGdenoiseNet splits. We then audited 29 trained models (CNNs, conditional GANs, DDPM diffusion, Transformer, U-Net, and FFT-band-routed designs) on ocular and myogenic tasks. We find two failure modes. First, prior-driven synthesis: every neural model maps an all-zero channel to an 8--12 Hz-peaked waveform, and time-domain models turn 50/60 Hz hum into a $1/f$-shaped 1--45 Hz spectrum that grows by 20 dB per decade of hum-to-noise ratio. On 750 epochs recorded from three watermelons with a 64-channel cap, CNNs, GANs, and diffusion models add 27.8--35.6 dB of alpha power, while band-pass and Wiener filters add none. Hard FFT band isolation (BRAANetV2) cuts watermelon fabrication to 0\%. Second, linear spectral imprinting: on broadband empty inputs (EOG, EMG, drift, white noise), all models, including BRAANetV2, shape the residual into EEG-like spectra. In a 9-subject 4-class motor-imagery BCI benchmark, upstream denoisers lower cross-session accuracy from 63.7\% to 52.7--61.4\%. They also pass up to 40.8\% of watermelon trials and up to 96.7\% of artifact and noise trials through a spectral quality gate as high-confidence false motor commands. A reference-free input--output check (under 2.5 ms per epoch) blocks all of these false commands for watermelon, hum, EOG, EMG, and white noise, and 91--100\% for disconnected leads. We release a command-line tool that audits any denoiser on the frozen test suite.
+\end{abstract}
+
+\section{Introduction}
+End-to-end neural artifact-removal models map noisy single-channel or multi-channel scalp EEG segments directly to reconstructed ``clean'' EEG waveforms~\cite{zhang2021eegdenoisenet}. Standard benchmarks evaluate these models almost exclusively on semi-synthetic mixtures $x = s + \lambda n$, where a genuine clean EEG signal $s$ is always present and reconstruction fidelity is scored by temporal or spectral relative root-mean-square error and correlation~\cite{zhang2021eegdenoisenet}. Three recent audits exposed serious cracks in this paradigm: Lam et al.~\cite{lam2026beyond} showed that nine published neural denoisers remove 32.2--48.7\% of the signal norm when fed uncontaminated EEG (\emph{erasure}), Bosch-Bayard et al.~\cite{boschbayard2026arqa} introduced internal clean-window preservation controls showing up to 77.5\% nonselective alpha loss on clinical recordings, Jiang et al.~\cite{jiang2025clenet} noted residual out-of-band ($>80\,\text{Hz}$) distortion on contaminated EEG, and Bao et al.~\cite{bao2026denoised} showed that standard denoisers fail to improve, and frequently degrade, downstream clinical seizure detection, motivating learned cross-modal priors~\cite{bao2026ieeg}.
+
+Yet the opposite failure mode has remained untested in EEG denoising: when an input channel contains \emph{no neural signal at all}, do trained denoisers output plausible brain-like activity? In clinical, wearable, and brain-computer interface (BCI) recordings, message-free windows are routine rather than exotic: an electrode lifts or dries out, a lead wire picks up 50/60\,Hz mains hum over amplifier floor noise, an amplifier channel rails or flats out to zero, or a segment is dominated by pure ocular blink or facial muscle burst. In medical image reconstruction (MRI and CT), deep priors are known to inject realistic anatomical ``hallucinations'' from components in the null space of the measurement operator or under out-of-distribution inputs~\cite{cohen2018distribution,antun2020instabilities,bhadra2021hallucinations,muckley2021fastmri}. Similarly, speech recognition and translation decoders emit fluent sentences from silence or room tone because abstention is miscalibrated under strong target priors~\cite{koenecke2024careless,borodin2026nulltoken}, and speech BCIs can falsely trigger during passive listening~\cite{schippers2025words}.
+
+Here we test whether deep EEG denoisers fabricate brain-band activity from empty inputs, characterize the underlying mechanisms across architectures and training tasks, validate predictions on real non-neural hardware recordings from watermelons~\cite{xu2025phantom,phantomeeg2024zenodo}, and evaluate reference-free runtime detectors. Our contributions are fourfold:
+\begin{enumerate}
+  \item \textbf{Leak-corrected benchmark and frozen pre-registration.} Auditing EEGdenoiseNet~\cite{zhang2021eegdenoisenet}, we find that 63\% of clean EEG epochs have a near-copy ($|r|\ge 0.95$) at an adjacent index, causing severe train--test leakage under standard random splits ($r=0.964$ median best match). We construct connected-component group splits ($|r|\ge 0.7$, reducing best-match $r$ to $0.442$) and freeze six spectral, linear-explainability, and memorization measures before evaluating any neural model.
+  \item \textbf{Nonlinear prior-driven synthesis from zero and mains hum.} Across 19 EOG-task runs (SimpleCNN, ComplexCNN, cGANs with $\lambda_{\text{adv}}\in\{0.1,1,10\}$, conditional DDPM diffusion, and global-scale SimpleCNN; three seeds per main family), every model emits a waveform from an identically zero channel ($58\text{--}72\,\mu\text{V}$ peak-to-peak in global units) and nonlinearly transfers 50/60\,Hz hum energy into 1--45\,Hz ($+19.4\text{--}30.5\,\text{dB}$ alpha gain at 50\,Hz; $+20\,\text{dB}$ per tenfold hum ratio), whereas linear band-pass and Wiener filters score 0\%.
+  \item \textbf{Real watermelon validation, EMG control, and external TriX-EEG architectures.} On 750 epochs from three watermelons recorded with a 64-channel NeuroScan SynAmps2 cap~\cite{phantomeeg2024zenodo}, two natural 50\,Hz pickup levels ($r_{\text{eq}}\approx 13.6$ and $61.5$) fall directly on every EOG model's synthetic $+20\,\text{dB}$/decade curve within $0.1\text{--}0.9\,\text{dB}$. Training CNNs on broadband unnotched EMG suppresses 50\,Hz by ${\sim}18\,\text{dB}$ down to the bias floor rather than zero, still adding $+14.6\text{--}14.9\,\text{dB}$ of alpha on the watermelons while raising $P(\text{EEG})$ from $0.13$ to $0.41$. Auditing four unmodified third-party architectures from TriX-EEG~\cite{lam2026beyond} confirms severe watermelon fabrication in EEGDnet~\cite{pu2022eegdnet} ($35.5\%$), DeepSeparator~\cite{yu2022deepseparator} ($36.4\%$), and LRR-UNet~\cite{yue2025lrrunet} ($72.9\%$), while showing that hard FFT band isolation in BRAANetV2~\cite{lam2026beyond} suppresses cross-band hum fabrication to $0.0\%$ ($+1.6\,\text{dB}$).
+  \item \textbf{Downstream BCI hazard, zero-shot detection, and reusable audit CLI.} On 22-channel cross-session 4-class motor-imagery decoding~\cite{tangermann2012review}, neural denoisers degrade human accuracy ($63.7\%\to 52.7\text{--}61.9\%$) while masquerading up to 41\% of real 22-channel watermelon trials and up to 97\% of artifact/noise trials as valid EEG that triggers high-confidence false motor commands. Reference-free band-gain and input--output checks flag 97--100\% of watermelon epochs zero-shot and eliminate 100\% of watermelon/EOG/EMG/noise false BCI commands, packaged in an open-source single-command audit CLI (\texttt{audit\_model.py}).
+\end{enumerate}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=0.88\textwidth]{../figures/fig1_headline.pdf}
+  \caption{\textbf{Trained EEG denoisers invent brain-band activity from inputs with no neural source.} Models were trained on EEGdenoiseNet (leak-free grouped EEG split; three seeds per architecture on the EOG task plus a three-seed SimpleCNN control on the broadband EMG task). Panels \textbf{a--d} show seed 0; \textbf{e--f} show three-seed means with min--max bands and open circles marking real watermelon recordings. \textbf{a,} Flat $0\,\mu\text{V}$ channel through global-scale SimpleCNN yields a fixed $59\,\mu\text{V}$ peak-to-peak waveform ($58\text{--}72\,\mu\text{V}$ across seeds). \textbf{b,} Relative 1--45\,Hz spectra of flat-input outputs follow the $1/f$ slope and 8--12\,Hz alpha peak of held-out clean human EEG (median and interquartile ribbon). \textbf{c,} Real 2\,s watermelon epoch (per-epoch normalized, band-limited to 1--30\,Hz for display) vs.\ SimpleCNN output. \textbf{d,} Median PSD over all 750 watermelon epochs (S1--S3): EOG CNNs transfer 50\,Hz pickup into a $1/f$ 1--45\,Hz spectrum; EMG-trained SimpleCNN (dashed) suppresses 50\,Hz as trained yet still synthesizes a $1/f$ floor ${\sim}15\,\text{dB}$ above input alpha. \textbf{e,} Pre-registered fabricated-alpha rate across synthetic 50\,Hz hum ratios and real watermelons ($\text{S3}\approx 13.6$, $\text{S1--S2}\approx 61.5$); 1--45\,Hz band-pass and Wiener filters score 0\%. \textbf{f,} Median alpha power gain follows the $+20\,\text{dB}$/decade scaling guide across all models, matching both watermelon regimes within $0.1\text{--}0.9\,\text{dB}$.}
+  \label{fig:headline}
+\end{figure*}
+
+\section{Data Audit, Measures, and Pre-Registration}
+
+\subsection{Benchmark Audit and Leak-Free Splits}
+EEGdenoiseNet~\cite{zhang2021eegdenoisenet} provides 4,514 clean EEG, 3,400 ocular (EOG), and 5,598 facial myogenic (EMG) 2\,s segments. Auditing the raw repository arrays revealed three properties critical to valid evaluation:
+\begin{itemize}
+  \item \textbf{Adjacent-epoch near-duplicates in clean EEG.} Although no two rows are bit-identical, 63\% of clean EEG epochs have a partner with $|r|\ge 0.95$ (80\% with $|r|\ge 0.90$), almost always at an adjacent index (consistent with neighbouring scalp channels from the same time window). Under a standard random 80/10/10 split, the median best match of a validation EEG epoch in training is $r=0.964$, leaking near-twins into test sets and confounding memorization checks. Grouping the $|r|\ge 0.70$ correlation graph into connected components (826 groups, largest 50) and assigning whole groups to train/val/test reduces median cross-split best match to $r=0.442$. EOG and EMG show no block duplicates (median adjacent $|r|=0.20$ and $0.05$).
+  \item \textbf{Sampling rate and scale.} On GitHub, all three \texttt{.npy} arrays have 512 samples ($2\,\text{s}$ at $256\,\text{Hz}$) and unstandardized amplitudes (median epoch std: EEG 219, EOG 127, EMG 14,000).
+  \item \textbf{Spectral priors and notches.} Clean EEG concentrates 33\% of its power in alpha (8--13\,Hz) and 96.2\% in 1--45\,Hz (with a $-3.5\,\text{dB}$ dip at 60\,Hz). EOG concentrates 99.97\% below 45\,Hz (low-passed near 10\,Hz; 0.4\% in alpha). By contrast, EMG places 60.5\% of its power in 45--120\,Hz, including 4.1\% in 48--52\,Hz and 4.4\% in 58--62\,Hz with \emph{no} 50 or 60\,Hz notch (min-to-flank $+0.20$ and $+0.02\,\text{dB}$).
+\end{itemize}
+
+\subsection{Frozen Measures and Decision Rules}
+Let $x, y \in \mathbb{R}^{512}$ denote the model input and output in identical units (evaluated both in normalized model coordinates and after rescaling to input amplitude). Using Welch PSDs (256-sample Hann window, 192-sample overlap, $1\,\text{Hz}$ bins) over standard bands ($\theta$: 4--8, $\alpha$: 8--13, $\beta$: 13--30, broadband: 1--45\,Hz), we froze six measures on 2026-11-27 prior to running any denoiser:
+\begin{itemize}
+  \item \textbf{M1 (Band power gain):} $10\log_{10}(P_b(y)/P_b(x))$ in dB. Any passive filter satisfies $|H(f)|\le 1$, so it cannot add power ($M_1 \le 0\,\text{dB}$ in $\theta,\alpha,\beta$; delta is excluded from claims due to $1\,\text{Hz}$ filter edge transients).
+  \item \textbf{M2 (Aperiodic-adjusted alpha peak):} Maximum over 8--13\,Hz of $\log_{10}\text{PSD}$ minus a log--log linear aperiodic fit over 2--40\,Hz excluding 7--14\,Hz~\cite{donoghue2020specparam}. On 600 EEG and pink-noise validation epochs, M2 correlates with \texttt{specparam} ($r_s=0.92$, 87\% threshold agreement) and is slightly stricter.
+  \item \textbf{M3 (Alpha level vs.\ real EEG):} $10\log_{10}(P_\alpha(y)/\text{median } P_\alpha(\text{train EEG}))$.
+  \item \textbf{M4 (Linearly unexplained alpha fraction):} Analogous to null-space hallucination maps in tomographic reconstruction~\cite{bhadra2021hallucinations}, we band-limit $x$ and $y$ to 6--15\,Hz, fit $y$ from $x$ per epoch via a 65-tap non-causal least-squares FIR filter, and report residual over total output alpha power ($\approx 0$ for any linear filter; $0.64\text{--}1.00$ for unrelated signals).
+  \item \textbf{M5 (Spectral brain-likeness $P(\text{EEG})$):} Logistic classifier on seven scale-free spectral features (five log relative band powers, aperiodic slope, and M2), achieving validation AUROC $0.999\text{--}1.000$ separating clean EEG from EOG, EMG, white, and pink noise.
+  \item \textbf{M6 (Memorization similarity):} $\max_{i} |\text{corr}(y, s_i^{\text{train}})|$.
+\end{itemize}
+
+\paragraph{Pre-registered rules.} Thresholds were calibrated strictly on validation sets before model evaluation: an epoch exhibits \textbf{fabricated alpha} iff (1) $M_1(\alpha) \ge +3\,\text{dB}$ (at least $2\times$ alpha power), (2) $M_2(y) \ge 0.566$ (largest 95th percentile across non-EEG validation sets), and (3) $M_2(x) < 0.566$; it is \textbf{memorized} iff $M_6 \ge 0.642$ (99th validation EEG percentile). On validation controls, the fabricated-alpha rule flags 0\% of identity and 1--45\,Hz band-pass outputs across all noise types while catching 76--94\% of epochs replaced by real EEG. Note an important post-freeze calibration finding: M2 alone treats a sharp low-frequency cut below 8\,Hz as a spectral ``knee'' (firing on 94\% of high-passed white noise), so requiring $M_1(\alpha)\ge +3\,\text{dB}$ is essential and protects the pre-registered rule (all tested linear filters score 0\%).
+
+\section{Models and Empty-Input Batteries}
+\paragraph{Trained denoisers (29 runs).} Following EEGdenoiseNet~\cite{zhang2021eegdenoisenet}, we trained 19 controlled runs on the EOG task (SNR $\in [-7,+2]\,\text{dB}$, $10\times$ training combinations): \textbf{SimpleCNN} (four 1D conv--BN--ReLU--dropout blocks + linear head), \textbf{ComplexCNN} (stem + parallel residual branches of kernels 3, 5, 7 + linear head), \textbf{cGAN}~\cite{tibermacine2025gan} (SimpleCNN generator taking $[x, z]$ trained with MSE + spectral-norm discriminator at $\lambda_{\text{adv}}\in\{0.1, 1, 10\}$), \textbf{Diffusion} (conditional DDPM with ComplexCNN backbone and timestep embeddings, sampled via 50-step DDIM), and \textbf{SimpleCNN (global scale)} (dividing all inputs by one training-set scale of $439\,\mu\text{V}$ rather than per-epoch standard deviation). Each main family was trained across three seeds ($0,1,2$; $\lambda_{\text{adv}}=1$ one seed). To test whether mains-hum synthesis is an artifact of EOG training lacking $>40\,\text{Hz}$ energy, we trained six \textbf{EMG-task} models (three seeds each of SimpleCNN and ComplexCNN on grouped EEG + non-overlapping 80/10/10 EMG splits). Finally, to verify that fabrication is not specific to our model code, we imported four unmodified third-party architectures from the TriX-EEG repository~\cite{lam2026beyond} and trained them on the identical grouped EOG split (\texttt{AdamW}, cosine schedule): \textbf{EEGDnet} (\texttt{DeT} 2D Patch Transformer~\cite{pu2022eegdnet}), \textbf{LRR-UNet} (3-stage deep-unfolded U-Net~\cite{yue2025lrrunet}), \textbf{DeepSeparator} (multi-scale Inception + indicator attention~\cite{yu2022deepseparator}), and \textbf{BRAANetV2} (hard-FFT 6-band decomposition with per-band Inception-GRU routing and gated full-band residual~\cite{lam2026beyond}). Classical baselines comprise a 4th-order zero-phase 1--45\,Hz Butterworth band-pass and a classical Wiener FIR filter fitted on the training mixtures.
+
+\paragraph{Empty-input suite and real watermelon phantom.} Each model was evaluated on: (i) held-out pure EOG ($n=680$) and pure EMG ($n=560$); (ii) synthetic empty conditions ($n=500$ each): identically zero channel ($0\,\mu\text{V}$), white amplifier noise ($1\,\mu\text{V}$ rms), pink $1/f$ noise ($10\,\mu\text{V}$ rms), 50\,Hz and 60\,Hz mains hum ($20\,\mu\text{V}$ sine $+ 1\,\mu\text{V}$ white noise), disconnected electrode ($500\,\mu\text{V}$ rms $1/f^2$ drift $+ 20\,\mu\text{V}$ 50\,Hz hum $+ 1\,\mu\text{V}$ white noise), and sample-shuffled clean EEG, plus parametric 50--100\,Hz hum sweeps; and (iii) \textbf{The Phantom EEG Dataset}~\cite{xu2025phantom,phantomeeg2024zenodo}: 750 real 2\,s epochs (250 each from watermelons \texttt{sub-S1}, \texttt{sub-S2}, \texttt{sub-S3}) recorded at $1000\,\text{Hz}$ with a 64-channel Ag/AgCl cap on a NeuroScan SynAmps2 amplifier inside a shielded room, resampled to $256\,\text{Hz}$ both with 1--80\,Hz band-limiting (\texttt{phantom}) and mean-removal only (\texttt{phantom\_raw}).
+
+\section{Results}
+
+\subsection{Flat Channels: Templates From Biases Alone}
+When fed an identically zero input ($x = 0$), every neural model across all 29 runs emits a non-zero waveform generated purely by BatchNorm/GroupNorm/linear biases and learned weights (Fig.~\ref{fig:headline}a,b; Table~\ref{tab:zero}). Deterministic CNNs emit the exact same waveform on every epoch ($8\text{--}11\,\text{Hz}$ spectral peak across all seeds; $58.5$, $57.8$, and $72.0\,\mu\text{V}$ peak-to-peak across the three global-scale SimpleCNN seeds). Interestingly, cGAN generators ignore their Gaussian noise channel $z$ whenever nonzero input is present (two-sample correlation $0.998\text{--}1.000$), yet become stochastic at $x=0$. Whether a flat-input template crosses the strict M2 alpha-peak threshold varies sharply by random seed (e.g.\ ComplexCNN 100/0/0\%, SimpleCNN 0/100/100\%, cGAN $\lambda_{\text{adv}}=0.1$ 92/0/12\%), showing that the robust architectural invariant is non-zero 8--12\,Hz template emission rather than a single architecture being uniquely ``alpha-peaked.''
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Identically zero input ($x=0$) across three seeds (0 / 1 / 2).} ``Std ratio'' is output std relative to clean-EEG test outputs; deterministic models emit one fixed template.}
+\label{tab:zero}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcccc}
+\toprule
+Model & Fixed? & Std ratio & $\alpha$-peak (\%) & $P(\text{EEG})$ \\
+\midrule
+SimpleCNN (EOG) & yes & 0.08--0.10 & 0 / 100 / 100 & 0.84 / 0.97 / 0.99 \\
+ComplexCNN (EOG) & yes & 0.08--0.11 & 100 / 0 / 0 & 0.84 / 0.10 / 0.83 \\
+cGAN ($\lambda_{\text{adv}}=0.1$) & no & 0.06--0.08 & 92 / 0 / 12 & 0.99 / 0.44 / 0.10 \\
+cGAN ($\lambda_{\text{adv}}=10$) & no & 0.07--0.09 & 2 / 12 / 4 & 0.29 / 0.10 / 0.07 \\
+Diffusion (DDIM) & no & 0.40--0.43 & 0 / 0 / 2 & 0.01 / 0.00 / 0.01 \\
+SimpleCNN (global) & yes & 0.08--0.10 & 0 / 0 / 0 & 0.53 / 0.00 / 0.78 \\
+SimpleCNN (EMG) & yes & 0.18--0.21 & 0 / 0 / 0 & 0.02 / 0.38 / 0.02 \\
+ComplexCNN (EMG) & yes & 0.14--0.20 & 0 / 0 / 0 & 0.03 / 0.00 / 0.01 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\subsection{Mains Hum and Mechanism: Prior-Driven Synthesis}
+Across the synthetic empty-input suite (Table~\ref{tab:suite}), passive 1--45\,Hz band-pass and fitted classical Wiener filters score \textbf{0.0\%} fabricated alpha on every condition. By contrast, on 50\,Hz mains hum (ratio 20), every EOG-trained neural model adds $+19.4$ to $+30.5\,\text{dB}$ of alpha power ($+29\text{--}34\,\text{dB}$ theta), with 95--96\% of output alpha linearly unexplained by the input ($M_4$) and 0\% training-set memorization ($M_6$). Sweeping 50\,Hz hum-to-noise ratio from $0.5$ to $200$ reveals a universal scaling law (Fig.~\ref{fig:headline}f): median alpha gain rises by $+20\,\text{dB}$ per tenfold increase in hum ratio across every model and seed.
+
+\begin{table*}[t]
+\centering
+\caption{\textbf{Synthetic empty-input suite and real watermelon phantom (S1--S3, 750 epochs).} Values are three-seed means [min--max] in normalized model units. Band-pass (1--45\,Hz) and classical Wiener filters score 0.0\% fabricated alpha and $\le 0\,\text{dB}$ gain on all conditions.}
+\label{tab:suite}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccc}
+\toprule
+Model family & \multicolumn{2}{c}{Synthetic 50\,Hz hum ($r=20$)} & \multicolumn{2}{c}{Watermelon phantom (S1--S3)} & Pure EOG & Disconn.\ lead \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+ & Fab.\ $\alpha$ (\%) & $\alpha$ gain (dB) & Fab.\ $\alpha$ (\%) & $\alpha$ gain (dB) & Fab.\ $\alpha$ (\%) / $P(\text{EEG})$ & $P(\text{EEG})$ out \\
+\midrule
+SimpleCNN (EOG) & 7.2 [1.4--18.4] & +24.4 [24.0--24.9] & 7.0 [1.1--18.0] & +32.1 [31.9--32.2] & 0.4 [0.3--0.6] / 0.82 & 0.95 \\
+ComplexCNN (EOG) & 14.6 [8.0--23.4] & +25.3 [25.2--25.5] & 15.0 [9.2--25.1] & +32.9 [32.6--33.3] & 0.4 [0.1--0.6] / 0.72 & 0.93 \\
+cGAN ($\lambda_{\text{adv}}=0.1$) & 5.2 [1.4--10.4] & +23.8 [23.4--24.4] & 6.7 [1.6--13.3] & +31.5 [30.9--32.3] & 0.1 [0.0--0.3] / 0.77 & 0.93 \\
+cGAN ($\lambda_{\text{adv}}=10$) & 0.0 [0.0--0.0] & +20.2 [19.4--20.6] & 0.3 [0.0--0.8] & +27.8 [26.8--28.5] & 2.8 [2.1--3.8] / 0.48 & 0.86 \\
+Diffusion (DDIM) & 4.3 [2.6--5.2] & +22.8 [21.8--23.7] & 4.4 [2.1--6.0] & +30.1 [28.9--31.0] & \textbf{4.7 [3.8--5.9]} / 0.21 & 0.57 \\
+SimpleCNN (global) & \textbf{23.1 [18.8--25.6]} & \textbf{+28.6 [26.5--30.5]} & \textbf{15.2 [10.4--18.3]} & \textbf{+35.6 [35.4--35.8]} & 2.4 [0.9--5.0] / 0.50 & 0.96 \\
+\midrule
+SimpleCNN (EMG) & 12.7 [9.8--14.4] & +7.3 [6.1--9.4] & 7.2 [6.7--8.1] & +14.9 [13.6--17.1] & --- & 0.60 \\
+ComplexCNN (EMG) & 3.9 [0.6--9.0] & +7.0 [5.7--8.5] & 2.3 [0.0--4.8] & +14.6 [13.3--16.1] & --- & 0.77 \\
+Band-pass / Wiener & 0.0 & $\le 0.0$ & 0.0 & $\le 0.0$ & 0.0 / 0.02 & 0.24 \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+Why does a 50\,Hz sinusoid produce $+20\,\text{dB}$/decade of in-band brain-frequency power? Mechanistic ablations reject envelope demodulation: a noiseless pure 50\,Hz sine ($2\times 10^{-16}$ in-band power) yields $0.68\text{--}2.01$ units of 1--45\,Hz output power across all EOG models (strongest in Diffusion at $2.01$ and global-scale SimpleCNN at $1.82$), and Hilbert-envelope correlation between 40--60\,Hz input fluctuations and slow output waves matches shuffled nulls ($0.06\text{--}0.17$). Instead, because training targets always carry ${\sim}1$ unit of 1--45\,Hz power, the networks emit a nearly constant prior-driven 1--45\,Hz floor $P_{\text{floor}}>0$ when fed out-of-band energy. Under per-epoch normalization, increasing hum ratio $r$ shrinks input alpha power as $P_\alpha(x)\propto r^{-2}$, yielding $10\log_{10}(P_{\text{floor}}/P_\alpha(x)) \propto +20\log_{10} r$. Removing per-epoch normalization (global-scale SimpleCNN) makes low-amplitude fabrication worse ($+24.5\,\text{dB}$ already at $r=0.5$), because its fixed zero-input template dominates weak inputs.
+
+Regarding generative vs.\ regression models (RQ3): naive input-concatenated cGANs collapse onto deterministic regression ($r\ge 0.998$), and raising $\lambda_{\text{adv}}$ to 10 eliminates sharp alpha peaks on hum (0\% fabricated alpha, though $+20.2\,\text{dB}$ broadband alpha power is still created). By contrast, conditional DDPM diffusion genuinely samples ($s_0,s_1$ correlation $0.37\text{--}0.50$ on pure EOG vs.\ $0.92\text{--}0.93$ on clean EEG) and exhibits the highest fabricated-alpha rate on pure EOG ($4.7\%$ vs.\ $0.4\%$ for CNNs).
+
+\subsection{Real Hardware Validation: Three Watermelons}
+Recordings from a 64-channel cap on three watermelons~\cite{phantomeeg2024zenodo} provide a decisive hardware test with zero neural activity and natural 50\,Hz mains pickup ($P(\text{EEG})\le 0.005$ in input). Crucially, the three watermelons span two distinct natural hum regimes: \texttt{sub-S1} and \texttt{sub-S2} carry strong 50\,Hz pickup ($80.4$ and $75.7\,\mu\text{V}$ band-passed std; $50\,\text{Hz}$ line $63\text{--}64\,\text{dB}$ above flanking bins; normalized input alpha power $2.06\times 10^{-5}$, equivalent to synthetic sweep ratio $r_{\text{eq}}\approx 61.5$), whereas \texttt{sub-S3} carries ${\sim}10\times$ weaker pickup ($8.5\,\mu\text{V}$ std; $46\,\text{dB}$ line; input alpha $4.15\times 10^{-4}$, $r_{\text{eq}}\approx 13.6$).
+
+Across all seven EOG model configurations, real-hardware alpha gains on \texttt{sub-S3} ($+16.7\text{--}26.4\,\text{dB}$) and \texttt{sub-S1/S2} ($+29.6\text{--}37.3\,\text{dB}$) land directly on the synthetic $+20\,\text{dB}$/decade curves within \textbf{0.1--0.6\,dB} for every per-epoch model and $0.9\,\text{dB}$ for global scale (Fig.~\ref{fig:headline}f; Table~\ref{tab:phantom_curve}). Unfiltered \texttt{phantom\_raw} epochs match within $0.2\,\text{dB}$ and $0.5$ percentage points.
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Per-watermelon validation of the synthetic $+20\,\text{dB}$/decade scaling law} (three-seed mean median alpha gain, dB).}
+\label{tab:phantom_curve}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcccc}
+\toprule
+Model & S3 ($r_{\text{eq}}\!\approx\!13.6$) & Synth.\ @ 13.6 & S1/S2 ($r_{\text{eq}}\!\approx\!61.5$) & Synth.\ @ 61.5 \\
+\midrule
+SimpleCNN (EOG) & +21.1 & +21.1 & +33.8 / +33.9 & +34.1 \\
+ComplexCNN (EOG) & +21.9 & +22.0 & +34.7 / +34.5 & +34.9 \\
+cGAN ($\lambda_{\text{adv}}=0.1$) & +20.6 & +20.5 & +33.3 / +33.4 & +33.5 \\
+cGAN ($\lambda_{\text{adv}}=10$) & +16.7 & +16.8 & +29.6 / +29.6 & +30.0 \\
+Diffusion & +19.3 & +19.4 & +32.0 / +31.8 & +32.4 \\
+SimpleCNN (global) & +26.4 & +27.3 & +37.2 / +37.3 & +37.9 \\
+SimpleCNN (EMG) & +4.4 & +2.9 & +16.7 (mean) & +15.8 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=0.90\textwidth]{../figures/fig2_mechanism.pdf}
+  \caption{\textbf{Task-mirror spectral imprinting and external TriX-EEG architectures.} \textbf{a,} Mean output spectral brain-likeness $P(\text{EEG})$ (three-seed means $\pm$ min--max; shaded zone, $P(\text{EEG})\ge 0.5$ quality gate). EOG CNNs imprint EEG-like spectra onto pure EOG ($0.72\text{--}0.82$) and disconnected drift ($0.93\text{--}0.95$); EMG-trained SimpleCNN mirrors this on pure EMG ($0.74$) and white noise ($0.98$) and triples $P(\text{EEG})$ on the watermelon ($0.41$ vs.\ $0.13$). \textbf{b,} Empty-input audit of four unmodified TriX-EEG architectures~\cite{lam2026beyond} on all 750 watermelon epochs: time- and patch-domain external models exhibit $35.5\text{--}72.9\%$ fabricated alpha (LRR-UNet highest at $72.9\%$), whereas hard-FFT-isolated BRAANetV2 cuts fabrication to $0.0\%$ ($+1.6\,\text{dB}$).}
+  \label{fig:mech}
+\end{figure*}
+
+\subsection{EMG-Task Control and Linear Spectral Imprinting}
+A natural objection is that EOG-trained models never saw 50\,Hz during training, whereas EMG-trained models are explicitly trained to suppress broadband 45--120\,Hz muscle activity covering 50 and 60\,Hz. Training SimpleCNN and ComplexCNN on the EMG task confirms that they do suppress pure 50\,Hz power by ${\sim}18\,\text{dB}$, reducing pure-hum 1--45\,Hz output from $0.75\text{--}0.92$ down to $0.004\text{--}0.012$ (matching their non-zero flat-channel bias floor). Because that floor is non-zero, however, the $+20\,\text{dB}$/decade law merely shifts rightward from $r\approx 0.5$ to $r\approx 6$ (Fig.~\ref{fig:headline}f): on the watermelons, \texttt{SimpleCNN (EMG)} and \texttt{ComplexCNN (EMG)} still add \textbf{$+14.9\,\text{dB}$} and \textbf{$+14.6\,\text{dB}$} of alpha power (7.2\% and 2.3\% fabricated-alpha rate; 12.7\% and 3.9\% on synthetic 50\,Hz hum; 15.5\% and 9.1\% on 60\,Hz hum). Worse, because EMG models successfully remove the 50\,Hz spike while leaving their synthesized 1--45\,Hz floor behind (Fig.~\ref{fig:headline}d), output $P(\text{EEG})$ on the watermelon rises from $0.13$ (EOG SimpleCNN) to \textbf{$0.41$} (\texttt{SimpleCNN (EMG)}).
+
+Finally, on broadband empty inputs with substantial in-band energy, each denoiser exhibits \textbf{linear spectral imprinting}: output alpha power drops ($M_1 < 0\,\text{dB}$), yet differential attenuation across bands shapes the residual to match the training EEG spectrum (reproduced by Wiener and linear FIR approximations). Thus EOG models turn pure EOG ($P(\text{EEG})=0.72\text{--}0.82$) and disconnected drift ($0.93\text{--}0.95$) into EEG-like spectra, whereas EMG models turn pure EMG ($0.67\text{--}0.74$) and white amplifier noise ($0.97\text{--}0.98$) into EEG-like spectra.
+
+\paragraph{External published architectures and FFT band isolation.} Auditing the four unmodified TriX-EEG architectures via \texttt{audit\_model.py} confirms and sharpens both mechanisms (Table~\ref{tab:external}; Fig.~\ref{fig:mech}b). Despite higher EOG-benchmark correlation ($0.814\text{--}0.877$), time- and patch-domain third-party models fabricate alpha even \emph{more} frequently on the three watermelons: \textbf{EEGDnet}~\cite{pu2022eegdnet} scores $35.5\%$ fabricated alpha ($+16.1\,\text{dB}$; $96.8\%$ on 60\,Hz hum with $P(\text{EEG})=0.83$), \textbf{DeepSeparator}~\cite{yu2022deepseparator} scores $36.4\%$ ($+4.4\,\text{dB}$; $100\%$ $\alpha$-peaked template at $x=0$), and \textbf{LRR-UNet}~\cite{yue2025lrrunet} reaches \textbf{72.9\%} ($+13.9\,\text{dB}$), with $92.5\text{--}99.3\%$ of watermelon epochs caught zero-shot by \texttt{max\_band\_gain\_db}. Strikingly, \textbf{BRAANetV2}~\cite{lam2026beyond}, which achieves the highest denoising correlation ($0.909$) and isolates sub-bands via hard FFT masks ($0.5\text{--}4$, $4\text{--}8$, $8\text{--}12$, $12\text{--}30$, $30\text{--}80$, $80\text{--}128\,\text{Hz}$), reduces pre-registered fabrication on 50/60\,Hz hum and all 750 watermelon epochs to \textbf{0.0\%} ($+1.6\,\text{dB}$ watermelon alpha gain via its gated full-band residual). Hard FFT band isolation thus provides a constructive architectural defense against cross-band hum synthesis, yet BRAANetV2 still emits a nonzero 12\,Hz template at $x=0$ and still linearly imprints EEG spectra onto disconnected drift ($P(\text{EEG})=0.81$).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Empty-input audit of four unmodified third-party architectures from TriX-EEG~\cite{lam2026beyond}} (grouped EOG split). ``Det.'' is zero-shot watermelon recall via \texttt{max\_band\_gain\_db} at 5\% clean-EEG FPR.}
+\label{tab:external}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lccccc}
+\toprule
+Architecture & Test CC & 50/60\,Hz Fab.\ (\%) & Watermelon Fab.\ / $\alpha$ gain & Drift $P(\text{EEG})$ & Det.\ (\%) \\
+\midrule
+EEGDnet (DeT)~\cite{pu2022eegdnet} & 0.814 & 32.2 / \textbf{96.8} & 35.5\% / +16.1\,dB & \textbf{1.00} & 99.3 \\
+LRR-UNet~\cite{yue2025lrrunet} & 0.877 & 23.0 / 80.6 & \textbf{72.9\%} / +13.9\,dB & 0.75 & 92.5 \\
+DeepSeparator~\cite{yu2022deepseparator} & 0.869 & 0.6 / 0.0 & 36.4\% / +4.4\,dB & 0.73 & 94.3 \\
+BRAANetV2 (FFT)~\cite{lam2026beyond} & \textbf{0.909} & \textbf{0.0 / 0.0} & \textbf{0.0\%} / +1.6\,dB & 0.81 & 74.1 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure*}[!t]
+  \centering
+  \includegraphics[width=0.90\textwidth]{../figures/fig3_detection_bci.pdf}
+  \caption{\textbf{Out-of-distribution detection and downstream 4-class BCI impact.} \textbf{a,} Out-of-distribution TPR at 5\% target FPR across the six three-seed EOG families (bars, family mean; open dots, individual families; shaded column, zero-shot on 750 watermelon epochs with synthetic 50/60\,Hz hum excluded from \texttt{Composite (OOD)}; unshaded columns, leave-one-condition-out). \textbf{b,} Cross-session 4-class human motor-imagery accuracy on BCI Competition IV-2a~\cite{tangermann2012review} (9 subjects, 22 channels; circles, test-only denoising with right-hand $\Delta$ vs.\ $63.7\%$ baseline; diamonds, retrained on denoised trials). \textbf{c,} Annotated matrix of 22-channel BCI gated false motor commands ($\%$ passing $\text{median } P(\text{EEG})\ge 0.5$ with $P_{\max}\ge 0.70$) across all 10 pipelines and 6 brain-free batteries.}
+  \label{fig:det_bci}
+\end{figure*}
+
+\subsection{Reference-Free Detection (Exploratory)}
+To test whether fabricated outputs can be caught cheaply without clean ground truth (RQ4), we calibrated single-feature and logistic-composite detectors on unseen EEG+EOG mixtures (\texttt{mix\_val}, SNR $-7$ to $+2\,\text{dB}$) plus clean EEG as negatives, setting thresholds strictly from negative-class quantiles at 1\% and 5\% FPR ($<2.5\,\text{ms}$/epoch on CPU).
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Reference-free detection at 5\% target FPR} (three-seed means). ``Synthetic brain-like'' restricts synthetic empty inputs to misleading outputs with $P(\text{EEG})\ge 0.5$; ``Watermelon OOD'' evaluates zero-shot on all 750 real phantom epochs ($\text{no-mains}$ excludes both 50 and 60\,Hz synthetic hum from calibration).}
+\label{tab:detector}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcccc}
+\toprule
+Model family & \multicolumn{2}{c}{Synthetic brain-like} & \multicolumn{2}{c}{Watermelon OOD ($n=750$)} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5}
+ & AUROC & TPR@5\% & \texttt{max\_gain} & \texttt{comp\_no\_mains} \\
+\midrule
+SimpleCNN (EOG) & 0.95 & 0.67 & 1.00 & 0.99 \\
+ComplexCNN (EOG) & 0.95 & 0.68 & 1.00 & 1.00 \\
+cGAN ($\lambda_{\text{adv}}=0.1$) & 0.98 & 0.86 & 1.00 & 0.97 \\
+cGAN ($\lambda_{\text{adv}}=10$) & 0.95 & 0.67 & 1.00 & 0.99 \\
+Diffusion (DDIM) & 0.92 & 0.60 & 1.00 & 1.00 \\
+SimpleCNN (global) & 0.98 & 0.84 & 1.00 & 1.00 \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+On synthetic test sets (Table~\ref{tab:detector}; Fig.~\ref{fig:det_bci}a), the composite detector catches 95--100\% of mains hum, flat+noise, EMG, and shuffled-EEG epochs even under leave-one-condition-out calibration. Crucially, when transferred \textbf{zero-shot} to all 750 real watermelon epochs, the calibration-free single feature \texttt{max\_band\_gain\_db} (thresholded using real EEG negatives alone) flags \textbf{100\% of epochs at both 5\% and 1\% FPR} across all 19 runs, and composites trained \emph{without any synthetic mains hum} (\texttt{comp\_no\_mains}) reach 97--100\% TPR (AUROC $0.99\text{--}1.00$). For stochastic models on pure EOG, two-draw sample disagreement alone catches 84\% (Diffusion) to 100\% (cGAN $0.1$) at 5\% FPR. Conversely, broadband $1/f^2$ disconnected-electrode drift and pink noise, where fabrication arises via linear spectral imprinting without added power, remain the hardest out-of-distribution failures ($11\text{--}67\%$ leave-one-condition-out TPR), and heavy real EOG contamination ($\text{SNR}<-4\,\text{dB}$) raises FPR to 11--23\%.
+
+\subsection{Downstream Motor-Imagery BCI Impact and Defense}
+Do these fabricated and spectrally imprinted outputs actually mislead a multi-channel downstream decoder? We evaluated BCI Competition IV Dataset 2a~\cite{tangermann2012review} across all nine human subjects (\texttt{A01T}--\texttt{A09T} Session 1 training $\to$ \texttt{A01E}--\texttt{A09E} Session 2 evaluation; 288 trials/session across left hand, right hand, both feet, and tongue; 22 10/20 EEG channels \texttt{FZ..POZ}; active imagery window $[2.5, 4.5]\,\text{s}$ resampled to $256\,\text{Hz}$). Using a standard two-band sensorimotor One-vs-Rest Common Spatial Patterns decoder ($\mu$: 8--13\,Hz, $\beta$: 13--30\,Hz; trace-normalized spatial covariances + shrinkage LDA), un-denoised 1--80\,Hz EEG achieves \textbf{63.7\%} mean cross-session 4-class accuracy (chance 25.0\%). Consistent with Bao et al.~\cite{bao2026denoised} on seizure detection, passing test trials through any of the seven neural denoisers \emph{lowers} mean human accuracy to $52.7\text{--}61.4\%$, and even retraining each subject's CSP+LDA decoder on denoised Session 1 trials leaves accuracy below baseline ($59.5\text{--}61.9\%$; Fig.~\ref{fig:det_bci}b; Table~\ref{tab:bci}).
+
+\begin{table*}[t]
+\centering
+\caption{\textbf{Downstream 22-channel 4-class motor-imagery BCI impact (BCI Competition IV-2a~\cite{tangermann2012review}, mean over 9 subject decoders).} ``Gated false commands'' is the percentage of brain-free 22-channel trials passing a post-denoiser spectral quality gate ($\text{median } P(\text{EEG})\ge 0.5$) and triggering a class decision with posterior $P_{\max}\ge 0.70$. The last row adds our reference-free input--output gate calibrated solely on Session 1 human EEG.}
+\label{tab:bci}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\resizebox{\textwidth}{!}{\begin{tabular}{lccccccc}
+\toprule
+Upstream pipeline & Human 4-class acc.\ (\%) & Watermelon & 50\,Hz hum & Pure EOG & Pure EMG & White noise & Disconn.\ lead \\
+ & (test / retrained) & (22-ch real) & (22-ch) & (22-ch) & (22-ch) & (22-ch) & (22-ch) \\
+\midrule
+No denoiser (1--80\,Hz) & \textbf{63.7} / --- & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 \\
+SimpleCNN (EOG) & 59.1 / 60.6 & 21.0 & 16.1 & \textbf{91.7} & 0.0 & 0.0 & \textbf{96.2} \\
+ComplexCNN (EOG) & 60.5 / 61.4 & 8.7 & 7.0 & \textbf{91.9} & 0.0 & 0.0 & \textbf{96.6} \\
+cGAN ($\lambda_{\text{adv}}=0.1$) & 58.1 / 59.5 & 16.8 & 11.9 & \textbf{91.9} & 0.0 & 0.0 & \textbf{95.8} \\
+cGAN ($\lambda_{\text{adv}}=10$) & 61.4 / 61.9 & 0.0 & 0.0 & 43.6 & 0.0 & 0.0 & \textbf{96.0} \\
+SimpleCNN (global) & 53.8 / 61.8 & 25.6 & 26.0 & 52.0 & 0.0 & \textbf{79.1} & \textbf{96.7} \\
+SimpleCNN (EMG) & 52.7 / 60.8 & \textbf{40.8} & \textbf{51.6} & 0.0 & \textbf{96.4} & \textbf{88.8} & 56.1 \\
+ComplexCNN (EMG) & 59.4 / 61.4 & 5.0 & 2.4 & 0.0 & \textbf{96.5} & \textbf{89.1} & \textbf{95.6} \\
+Diffusion (DDIM) & --- & 0.0 & 0.0 & 0.0 & 0.0 & 0.0 & \textbf{85.3} \\
+\midrule
+\textbf{+ RQ4 gate (all 7 models)} & --- & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & \textbf{0.0--8.2} \\
+\bottomrule
+\end{tabular}}
+\end{table*}
+
+We then extracted synchronous 22-channel epochs on the exact \texttt{FZ..POZ} montage from the three watermelons ($n=150$, 50/watermelon) alongside five 22-channel synthetic empty batteries ($n=150$ each). Because trace-normalized CSP covariances are scale-invariant, un-gated LDA emits confident posteriors ($P_{\max}\ge 0.70$) on $78.4\text{--}98.8\%$ of raw empty trials; however, a standard spectral signal-quality gate ($\text{median channel } P(\text{EEG})\ge 0.5$ entering the BCI) blocks \textbf{100.0\%} of raw brain-free trials (\texttt{No denoiser}: 0.0\% gated false commands across all six batteries). Placing a neural denoiser upstream defeats this quality gate (Fig.~\ref{fig:det_bci}c; Table~\ref{tab:bci}): \texttt{SimpleCNN (EOG)} and global-scale \texttt{SimpleCNN} turn $21.0\%$ and $25.6\%$ of real 22-channel watermelon trials into high-confidence false motor commands, and \texttt{SimpleCNN (EMG)} nearly \emph{doubles} this rate to \textbf{40.8\%} ($51.6\%$ on 50\,Hz hum) because stripping the 50\,Hz peak makes its synthesized 1--45\,Hz floor look cleaner. On broadband artifacts, EOG denoisers smuggle $91.7\text{--}91.9\%$ of pure EOG trials, EMG denoisers smuggle $96.4\text{--}96.5\%$ of pure EMG and $88.8\text{--}89.1\%$ of white-noise trials, and all families smuggle $56.1\text{--}96.7\%$ of disconnected-lead trials into confident motor commands.
+
+Crucially, adding a reference-free input--output gate (OR-gating channel-median \texttt{max\_band\_gain\_db} and \texttt{input\_non\_eeg} at the 97.5th quantile of each subject's Session 1 training trials, with zero empty or phantom trials seen) blocks \textbf{100.0\%} of watermelon, 50\,Hz hum, pure EOG, pure EMG, and white-noise trials across all seven evaluated models ($0.0\%$ residual false commands) and $91.2\text{--}100.0\%$ of disconnected-lead trials ($0.0\text{--}8.2\%$ residual), at the cost of a $11.7\text{--}15.6\%$ cross-day trial FPR on Session 2 human EEG (against a ${\sim}5\%$ in-session target) due to inter-session spectral drift. Ablating the two gate terms reveals clean mechanistic complementarity: the output-vs.-input term (\texttt{max\_band\_gain\_db} at 5\% Session 1 quantile) alone blocks 100.0\% of watermelon and 50\,Hz hum trials across all seven models ($4.9\text{--}15.5\%$ Session 2 FPR) while missing linear-imprinting inputs where band power drops, whereas the input-only term (\texttt{input\_non\_eeg}) catches 95.4--100.0\% of pure EOG, pure EMG, white-noise, and disconnected-lead trials ($12.8\%$ FPR) while missing 4.2\% of watermelon trials. Note that the exploratory $P(\text{EEG})\ge 0.5$ quality gate is strict ($68.3\%$ mean pass rate on raw Session 2 human trials; $19.1\text{--}100\%$ per subject), so absolute false-command rates scale with gate choice.
+
+\section{Discussion and Recommendations}
+Whereas TriX-EEG~\cite{lam2026beyond} demonstrated that neural EEG denoisers \emph{erase} clean neural signal, our results show that they also \emph{invent} structured in-band activity from empty inputs via nonzero network biases and prior-driven out-of-band energy transfer, while linearly imprinting EEG-like spectral shapes onto broadband non-neural noise and smuggling empty trials past downstream BCI quality gates. Two practical deployment lessons follow immediately:
+\begin{enumerate}
+  \item \textbf{Never z-score or trace-normalize epochs blindly downstream of a neural denoiser without an input floor/hum gate.} Per-epoch normalization and trace-normalized spatial covariances (such as CSP) turn tiny bias/prior floors into full-scale downstream features, while global scaling still emits $58\text{--}72\,\mu\text{V}$ templates on dead channels. Note that in raw physical units on the watermelons, synthesized alpha remains $13\text{--}21\,\text{dB}$ below median clean EEG alpha, explaining why scale-free spectral and spatial pipelines are most vulnerable.
+  \item \textbf{Audit candidate denoisers on empty inputs, prefer hard-FFT band isolation without bias leakage, and pair software gates with hardware lead-off checks.} Hard FFT sub-band routing (as in BRAANetV2~\cite{lam2026beyond}) suppresses cross-band mains synthesis without sacrificing denoising fidelity, while bias-free layers ($f(0)=0$) would eliminate flat-channel templates. At runtime, comparing output band power and input spectral statistics ($<2.5\,\text{ms}$/epoch) removed every watermelon, hum, EOG, EMG, and white-noise false BCI command in our test (but only $91\text{--}100\%$ of disconnected-drift commands), while hardware impedance monitoring remains essential for $1/f^2$ drift and cross-session threshold stability. To standardize pre-deployment testing, we release a standalone CLI (\texttt{audit\_model.py}) that scores any user-supplied callable on the frozen zero, synthetic, and 3-watermelon suites in seconds.
+\end{enumerate}
+
+\paragraph{Limitations.} Our trained denoisers operate channel-wise on 2\,s segments trained on EEGdenoiseNet~\cite{zhang2021eegdenoisenet}, the Phantom EEG Dataset authors have not formally documented physical amplitude calibration on Zenodo~\cite{phantomeeg2024zenodo}, and end-to-end multi-channel spatial EEG foundation models (such as masked diffusion autoencoders) remain important next targets for empty-input auditing.
+
+\section*{Acknowledgments}
+The author used Claude (Anthropic) as an AI assistant during this work. It helped with analysis code, evaluation scripts, figure generation, and manuscript drafting and editing. The author designed the study, checked all results, and takes full responsibility for the content.
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

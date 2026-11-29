@@ -1,0 +1,822 @@
+{
+  "gain_only_95": {
+    "simple_cnn": {
+      "human_test_fpr": 0.15509259259259256,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.0059259259259259265,
+          "residual_false_command_rate_0.70": 0.9562962962962964
+        },
+        "pure_eog_22ch": {
+          "block_rate": 0.017037037037037038,
+          "residual_false_command_rate_0.70": 0.9007407407407406
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 0.9985185185185185,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "complex_cnn": {
+      "human_test_fpr": 0.15470679012345678,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.0,
+          "residual_false_command_rate_0.70": 0.965925925925926
+        },
+        "pure_eog_22ch": {
+          "block_rate": 0.0,
+          "residual_false_command_rate_0.70": 0.9192592592592592
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "cgan": {
+      "human_test_fpr": 0.15200617283950615,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.12444444444444445,
+          "residual_false_command_rate_0.70": 0.8340740740740741
+        },
+        "pure_eog_22ch": {
+          "block_rate": 0.1037037037037037,
+          "residual_false_command_rate_0.70": 0.8222222222222223
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 0.9985185185185185,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "cgan_adv10": {
+      "human_test_fpr": 0.11959876543209876,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.8851851851851852,
+          "residual_false_command_rate_0.70": 0.10148148148148148
+        },
+        "pure_eog_22ch": {
+          "block_rate": 0.9118518518518519,
+          "residual_false_command_rate_0.70": 0.04
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 0.9992592592592592,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "simple_cnn_globalnorm": {
+      "human_test_fpr": 0.08371913580246915,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.0,
+          "residual_false_command_rate_0.70": 0.9674074074074075
+        },
+        "pure_eog_22ch": {
+          "block_rate": 0.05555555555555555,
+          "residual_false_command_rate_0.70": 0.5007407407407407
+        },
+        "pure_emg_22ch": {
+          "block_rate": 0.3874074074074075,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "simple_cnn_emg": {
+      "human_test_fpr": 0.04861111111111111,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.9718518518518517,
+          "residual_false_command_rate_0.70": 0.02074074074074074
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 0.0,
+          "residual_false_command_rate_0.70": 0.9644444444444444
+        },
+        "white_noise_22ch": {
+          "block_rate": 0.0,
+          "residual_false_command_rate_0.70": 0.8881481481481481
+        }
+      }
+    },
+    "complex_cnn_emg": {
+      "human_test_fpr": 0.052083333333333336,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.0007407407407407408,
+          "residual_false_command_rate_0.70": 0.9555555555555555
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 0.0,
+          "residual_false_command_rate_0.70": 0.965185185185185
+        },
+        "white_noise_22ch": {
+          "block_rate": 0.0,
+          "residual_false_command_rate_0.70": 0.8911111111111111
+        }
+      }
+    }
+  },
+  "input_only_95": {
+    "simple_cnn": {
+      "human_test_fpr": 0.1284722222222222,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 0.9577777777777777,
+          "residual_false_command_rate_0.70": 0.01037037037037037
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.954074074074074,
+          "residual_false_command_rate_0.70": 0.04
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "complex_cnn": {
+      "human_test_fpr": 0.1284722222222222,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 0.9577777777777777,
+          "residual_false_command_rate_0.70": 0.006666666666666666
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.954074074074074,
+          "residual_false_command_rate_0.70": 0.04148148148148148
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "cgan": {
+      "human_test_fpr": 0.1284722222222222,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 0.9577777777777777,
+          "residual_false_command_rate_0.70": 0.007407407407407408
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.954074074074074,
+          "residual_false_command_rate_0.70": 0.03851851851851852
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "cgan_adv10": {
+      "human_test_fpr": 0.1284722222222222,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 0.9577777777777777,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.954074074074074,
+          "residual_false_command_rate_0.70": 0.03925925925925926
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "simple_cnn_globalnorm": {
+      "human_test_fpr": 0.1284722222222222,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 0.9577777777777777,
+          "residual_false_command_rate_0.70": 0.022222222222222223
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.954074074074074,
+          "residual_false_command_rate_0.70": 0.03851851851851852
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "simple_cnn_emg": {
+      "human_test_fpr": 0.1284722222222222,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 0.9577777777777777,
+          "residual_false_command_rate_0.70": 0.025185185185185185
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.954074074074074,
+          "residual_false_command_rate_0.70": 0.03333333333333333
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "complex_cnn_emg": {
+      "human_test_fpr": 0.1284722222222222,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 0.9577777777777777,
+          "residual_false_command_rate_0.70": 0.007407407407407408
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.954074074074074,
+          "residual_false_command_rate_0.70": 0.042222222222222223
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    }
+  },
+  "or_both_975": {
+    "simple_cnn": {
+      "human_test_fpr": 0.15162037037037038,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.9118518518518519,
+          "residual_false_command_rate_0.70": 0.08
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "complex_cnn": {
+      "human_test_fpr": 0.15625,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.9118518518518519,
+          "residual_false_command_rate_0.70": 0.08222222222222222
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "cgan": {
+      "human_test_fpr": 0.1527777777777778,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.9118518518518519,
+          "residual_false_command_rate_0.70": 0.07629629629629629
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "cgan_adv10": {
+      "human_test_fpr": 0.13734567901234568,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.914074074074074,
+          "residual_false_command_rate_0.70": 0.07481481481481482
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "simple_cnn_globalnorm": {
+      "human_test_fpr": 0.1234567901234568,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.9118518518518519,
+          "residual_false_command_rate_0.70": 0.07703703703703704
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "simple_cnn_emg": {
+      "human_test_fpr": 0.11651234567901235,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "complex_cnn_emg": {
+      "human_test_fpr": 0.12152777777777775,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.9118518518518519,
+          "residual_false_command_rate_0.70": 0.08148148148148149
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    }
+  },
+  "or_session2_unlabeled24": {
+    "simple_cnn": {
+      "human_test_fpr": 0.14768518518518517,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.8303703703703704,
+          "residual_false_command_rate_0.70": 0.15851851851851853
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "complex_cnn": {
+      "human_test_fpr": 0.15740740740740744,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.8303703703703704,
+          "residual_false_command_rate_0.70": 0.16
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "cgan": {
+      "human_test_fpr": 0.12824074074074074,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.8303703703703704,
+          "residual_false_command_rate_0.70": 0.15259259259259259
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "cgan_adv10": {
+      "human_test_fpr": 0.13240740740740742,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.8303703703703704,
+          "residual_false_command_rate_0.70": 0.15259259259259259
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "simple_cnn_globalnorm": {
+      "human_test_fpr": 0.13287037037037036,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.8303703703703704,
+          "residual_false_command_rate_0.70": 0.15481481481481482
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "simple_cnn_emg": {
+      "human_test_fpr": 0.1388888888888889,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    },
+    "complex_cnn_emg": {
+      "human_test_fpr": 0.12962962962962962,
+      "empty": {
+        "watermelon_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "mains_50hz_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "disconnected_22ch": {
+          "block_rate": 0.8333333333333334,
+          "residual_false_command_rate_0.70": 0.15333333333333332
+        },
+        "pure_eog_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "pure_emg_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        },
+        "white_noise_22ch": {
+          "block_rate": 1.0,
+          "residual_false_command_rate_0.70": 0.0
+        }
+      }
+    }
+  }
+}

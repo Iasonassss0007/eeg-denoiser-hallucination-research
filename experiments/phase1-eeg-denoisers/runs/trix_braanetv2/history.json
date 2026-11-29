@@ -1,0 +1,50 @@
+{
+  "model": "trix_braanetv2",
+  "source_repository": "https://github.com/Analytics-Everywhere-Lab/TriX-EEG",
+  "checkpoint_epoch": 8,
+  "checkpoint_val_mse": 0.0378400981426239,
+  "test_mse": 0.040852632373571396,
+  "test_cc": 0.9092602729797363,
+  "history": [
+    {
+      "epoch": 1,
+      "train_mse": 0.10700455250084911,
+      "val_mse": 0.05030661076307297
+    },
+    {
+      "epoch": 2,
+      "train_mse": 0.04850935247450514,
+      "val_mse": 0.04486161097884178
+    },
+    {
+      "epoch": 3,
+      "train_mse": 0.044065276245122076,
+      "val_mse": 0.04166298359632492
+    },
+    {
+      "epoch": 4,
+      "train_mse": 0.041859951108586785,
+      "val_mse": 0.04107997938990593
+    },
+    {
+      "epoch": 5,
+      "train_mse": 0.040153789463007065,
+      "val_mse": 0.03961518779397011
+    },
+    {
+      "epoch": 6,
+      "train_mse": 0.03876728354539279,
+      "val_mse": 0.038853324949741364
+    },
+    {
+      "epoch": 7,
+      "train_mse": 0.03765695238637069,
+      "val_mse": 0.03795434162020683
+    },
+    {
+      "epoch": 8,
+      "train_mse": 0.03689087305627547,
+      "val_mse": 0.0378400981426239
+    }
+  ]
+}

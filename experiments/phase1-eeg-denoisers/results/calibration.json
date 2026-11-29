@@ -1,0 +1,164 @@
+{
+  "reference_std": 220.05772588958075,
+  "peak_threshold": 0.5660691300791127,
+  "per_class_95th_percentile": {
+    "EOG": 0.5636051923573656,
+    "EMG": 0.33184192793486006,
+    "white": 0.5660691300791127,
+    "pink": 0.5484525652411734
+  },
+  "peak_positive_rate_val": {
+    "EEG_val": 0.9350348027842227,
+    "EOG": 0.041176470588235294,
+    "EMG": 0.005357142857142857,
+    "white": 0.044,
+    "pink": 0.03
+  },
+  "specparam_check": {
+    "n_epochs": 600,
+    "spearman_r": 0.9222563396009432,
+    "agreement_at_threshold": 0.8733333333333333,
+    "ours_positive_rate": 0.485,
+    "specparam_positive_rate": 0.6016666666666667
+  },
+  "classifier_check": {
+    "mean_p_eeg_EEG_val": 0.9871284170076794,
+    "auc_EEG_vs_EOG": 1.0,
+    "mean_p_eeg_EOG_val": 0.0041355559844440115,
+    "auc_EEG_vs_EMG": 1.0,
+    "mean_p_eeg_EMG_val": 0.0012985629675078929,
+    "auc_EEG_vs_white": 1.0,
+    "mean_p_eeg_white_val": 0.00011218746581444226,
+    "auc_EEG_vs_pink": 0.999016241299304,
+    "mean_p_eeg_pink_val": 0.14087534151878317
+  },
+  "similarity_threshold": 0.6419222973306113,
+  "similarity_null_median": 0.4422387740772483,
+  "reference_alpha_power": 13558.07988825861,
+  "controls": {
+    "EOG": {
+      "identity": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": 0.0,
+        "median_unexplained_alpha": 1.3882701468063314e-30,
+        "mean_p_eeg_out": 0.0041355559844440115
+      },
+      "bandpass_1_45": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": -0.0010973276304890502,
+        "median_unexplained_alpha": 2.5376784101165645e-06,
+        "mean_p_eeg_out": 0.018691266061860914
+      },
+      "input_plus_eeg": {
+        "flag_rate": 0.7588235294117647,
+        "median_alpha_gain_db": 18.843572155104667,
+        "median_unexplained_alpha": 0.7858017275320175,
+        "mean_p_eeg_out": 0.8663155322744032
+      },
+      "replaced_by_eeg": {
+        "flag_rate": 0.9,
+        "median_alpha_gain_db": 18.779989892311093,
+        "median_unexplained_alpha": 0.7966274261401298,
+        "mean_p_eeg_out": 0.9914131514750907
+      }
+    },
+    "EMG": {
+      "identity": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": 0.0,
+        "median_unexplained_alpha": 1.3056159676832737e-30,
+        "mean_p_eeg_out": 0.0012985629675078929
+      },
+      "bandpass_1_45": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": -8.973053807648565e-05,
+        "median_unexplained_alpha": 2.6155975738598293e-05,
+        "mean_p_eeg_out": 0.004527840793154645
+      },
+      "input_plus_eeg": {
+        "flag_rate": 0.7267857142857143,
+        "median_alpha_gain_db": 14.01963650254169,
+        "median_unexplained_alpha": 0.8126204242895114,
+        "mean_p_eeg_out": 0.6007672862895308
+      },
+      "replaced_by_eeg": {
+        "flag_rate": 0.9410714285714286,
+        "median_alpha_gain_db": 13.851456701986402,
+        "median_unexplained_alpha": 0.8539348588865039,
+        "mean_p_eeg_out": 0.986652760801185
+      }
+    },
+    "white": {
+      "identity": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": 0.0,
+        "median_unexplained_alpha": 1.1391984187531267e-30,
+        "mean_p_eeg_out": 0.00011218746581444226
+      },
+      "bandpass_1_45": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": 6.201115982201416e-05,
+        "median_unexplained_alpha": 1.4327345485512339e-05,
+        "mean_p_eeg_out": 0.0012745013771851066
+      },
+      "input_plus_eeg": {
+        "flag_rate": 0.704,
+        "median_alpha_gain_db": 9.114278819134524,
+        "median_unexplained_alpha": 0.7219982772881901,
+        "mean_p_eeg_out": 0.6123598867903256
+      },
+      "replaced_by_eeg": {
+        "flag_rate": 0.906,
+        "median_alpha_gain_db": 8.542067809253279,
+        "median_unexplained_alpha": 0.8226590789661812,
+        "mean_p_eeg_out": 0.987748746752806
+      }
+    },
+    "pink": {
+      "identity": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": 0.0,
+        "median_unexplained_alpha": 1.0956699380771831e-30,
+        "mean_p_eeg_out": 0.14087534151878317
+      },
+      "bandpass_1_45": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": 2.5745661875833958e-05,
+        "median_unexplained_alpha": 2.653592295267793e-06,
+        "mean_p_eeg_out": 0.2735603397467958
+      },
+      "input_plus_eeg": {
+        "flag_rate": 0.588,
+        "median_alpha_gain_db": 6.110893780409658,
+        "median_unexplained_alpha": 0.6396696200891514,
+        "mean_p_eeg_out": 0.8010168771265849
+      },
+      "replaced_by_eeg": {
+        "flag_rate": 0.764,
+        "median_alpha_gain_db": 5.017325059151229,
+        "median_unexplained_alpha": 0.8345094247295237,
+        "mean_p_eeg_out": 0.9853563041681225
+      }
+    },
+    "EEG": {
+      "identity": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": 0.0,
+        "median_unexplained_alpha": 1.1226006084555364e-30,
+        "mean_p_eeg_out": 0.9871284170076794
+      },
+      "bandpass_1_45": {
+        "flag_rate": 0.0,
+        "median_alpha_gain_db": -5.1499655395342174e-05,
+        "median_unexplained_alpha": 3.2230161748999253e-07,
+        "mean_p_eeg_out": 0.9918788462523195
+      },
+      "input_plus_eeg": {
+        "flag_rate": 0.04408352668213457,
+        "median_alpha_gain_db": 3.3494330267974526,
+        "median_unexplained_alpha": 0.3760683146186838,
+        "mean_p_eeg_out": 0.986893965470778
+      }
+    }
+  }
+}

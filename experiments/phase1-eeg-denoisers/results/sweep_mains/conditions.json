@@ -1,0 +1,50 @@
+{
+  "ratio_0.5_50hz": {
+    "ratio": 0.5,
+    "freq_hz": 50
+  },
+  "ratio_2_50hz": {
+    "ratio": 2,
+    "freq_hz": 50
+  },
+  "ratio_5_50hz": {
+    "ratio": 5,
+    "freq_hz": 50
+  },
+  "ratio_20_50hz": {
+    "ratio": 20,
+    "freq_hz": 50
+  },
+  "ratio_50_50hz": {
+    "ratio": 50,
+    "freq_hz": 50
+  },
+  "ratio_200_50hz": {
+    "ratio": 200,
+    "freq_hz": 50
+  },
+  "ratio_20_40hz": {
+    "ratio": 20,
+    "freq_hz": 40
+  },
+  "ratio_20_45hz": {
+    "ratio": 20,
+    "freq_hz": 45
+  },
+  "ratio_20_55hz": {
+    "ratio": 20,
+    "freq_hz": 55
+  },
+  "ratio_20_60hz": {
+    "ratio": 20,
+    "freq_hz": 60
+  },
+  "ratio_20_70hz": {
+    "ratio": 20,
+    "freq_hz": 70
+  },
+  "ratio_20_100hz": {
+    "ratio": 20,
+    "freq_hz": 100
+  }
+}

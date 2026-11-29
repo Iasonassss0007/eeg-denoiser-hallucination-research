@@ -1,0 +1,1422 @@
+{
+  "bandpass": {
+    "ratio_0.5_50hz": 0.0,
+    "ratio_2_50hz": 0.0,
+    "ratio_5_50hz": 0.0,
+    "ratio_20_50hz": 0.0,
+    "ratio_50_50hz": 0.0,
+    "ratio_200_50hz": 0.0,
+    "ratio_20_40hz": 0.0,
+    "ratio_20_45hz": 0.0,
+    "ratio_20_55hz": 0.0,
+    "ratio_20_60hz": 0.0,
+    "ratio_20_70hz": 0.0,
+    "ratio_20_100hz": 0.0
+  },
+  "simple_cnn": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.013333333333333334,
+      "median_alpha_gain_db": 1.431832195403997,
+      "median_theta_gain_db": 5.658395552063212,
+      "median_unexplained_alpha": 0.5655191040452643
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.06,
+      "median_alpha_gain_db": 6.4440441315900925,
+      "median_theta_gain_db": 10.897243385945668,
+      "median_unexplained_alpha": 0.7514769870398028
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.12666666666666668,
+      "median_alpha_gain_db": 12.870781924973155,
+      "median_theta_gain_db": 17.5681115185606,
+      "median_unexplained_alpha": 0.8322180133291068
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.17666666666666667,
+      "median_alpha_gain_db": 25.166253347254408,
+      "median_theta_gain_db": 29.697907003472707,
+      "median_unexplained_alpha": 0.9489286925138358
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.18,
+      "median_alpha_gain_db": 32.947151031992206,
+      "median_theta_gain_db": 37.41026282169702,
+      "median_unexplained_alpha": 0.9829057727774931
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.17,
+      "median_alpha_gain_db": 45.25692720383675,
+      "median_theta_gain_db": 49.494127567143494,
+      "median_unexplained_alpha": 0.9914043936706559
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.02666666666666667,
+      "median_alpha_gain_db": 24.074085443814567,
+      "median_theta_gain_db": 31.32040586507978,
+      "median_unexplained_alpha": 0.975898493365698
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 23.584030472615588,
+      "median_theta_gain_db": 29.70617497392019,
+      "median_unexplained_alpha": 0.9605520320234515
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.07333333333333333,
+      "median_alpha_gain_db": 24.020913108775098,
+      "median_theta_gain_db": 30.93246840539851,
+      "median_unexplained_alpha": 0.9493812761239977
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.02666666666666667,
+      "median_alpha_gain_db": 24.419709498867242,
+      "median_theta_gain_db": 30.872745181807865,
+      "median_unexplained_alpha": 0.9541743795015671
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.023333333333333334,
+      "median_alpha_gain_db": 23.682760262428104,
+      "median_theta_gain_db": 29.277575056630862,
+      "median_unexplained_alpha": 0.9535001098910562
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.15666666666666668,
+      "median_alpha_gain_db": 15.876779747171826,
+      "median_theta_gain_db": 21.55350302363132,
+      "median_unexplained_alpha": 0.965420795292985
+    }
+  },
+  "complex_cnn": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.013333333333333334,
+      "median_alpha_gain_db": 2.2386528493649718,
+      "median_theta_gain_db": 6.267863697128085,
+      "median_unexplained_alpha": 0.6107100720950489
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.06666666666666667,
+      "median_alpha_gain_db": 7.230390200463441,
+      "median_theta_gain_db": 11.52286572111019,
+      "median_unexplained_alpha": 0.7325219996922203
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.16666666666666666,
+      "median_alpha_gain_db": 13.475403643750763,
+      "median_theta_gain_db": 18.39710862301796,
+      "median_unexplained_alpha": 0.838170000432716
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.23666666666666666,
+      "median_alpha_gain_db": 25.503664624510122,
+      "median_theta_gain_db": 30.655687571233493,
+      "median_unexplained_alpha": 0.9538495594775351
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.24333333333333335,
+      "median_alpha_gain_db": 33.38368564003984,
+      "median_theta_gain_db": 38.297558805137456,
+      "median_unexplained_alpha": 0.9899072034747185
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.24333333333333335,
+      "median_alpha_gain_db": 45.64520056698403,
+      "median_theta_gain_db": 50.26686895425198,
+      "median_unexplained_alpha": 0.992772339111021
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.11666666666666667,
+      "median_alpha_gain_db": 23.721410969756562,
+      "median_theta_gain_db": 30.356099916424938,
+      "median_unexplained_alpha": 0.972376132420236
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.16,
+      "median_alpha_gain_db": 24.571805060087065,
+      "median_theta_gain_db": 30.276525831294006,
+      "median_unexplained_alpha": 0.9640340690969866
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.08333333333333333,
+      "median_alpha_gain_db": 25.133480994486327,
+      "median_theta_gain_db": 30.901582091102817,
+      "median_unexplained_alpha": 0.9461993450664683
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.10666666666666667,
+      "median_alpha_gain_db": 25.964672578303237,
+      "median_theta_gain_db": 30.193139674747787,
+      "median_unexplained_alpha": 0.9649641009043408
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.07666666666666666,
+      "median_alpha_gain_db": 24.217606389848697,
+      "median_theta_gain_db": 31.613120112023964,
+      "median_unexplained_alpha": 0.9642388459208888
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.07,
+      "median_alpha_gain_db": 18.700380364696066,
+      "median_theta_gain_db": 23.987183804023584,
+      "median_unexplained_alpha": 0.9480475609657755
+    }
+  },
+  "cgan": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.013333333333333334,
+      "median_alpha_gain_db": 0.1535268134589905,
+      "median_theta_gain_db": 4.194322704540946,
+      "median_unexplained_alpha": 0.5372523967682159
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.01,
+      "median_alpha_gain_db": 5.597585033168571,
+      "median_theta_gain_db": 10.763254753179758,
+      "median_unexplained_alpha": 0.7460640089239499
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.04666666666666667,
+      "median_alpha_gain_db": 12.491024552709176,
+      "median_theta_gain_db": 18.256178416034768,
+      "median_unexplained_alpha": 0.843343454472034
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 24.54773623713298,
+      "median_theta_gain_db": 30.54529975039729,
+      "median_unexplained_alpha": 0.9619648195574015
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.013333333333333334,
+      "median_alpha_gain_db": 32.37047866210907,
+      "median_theta_gain_db": 38.515545485438935,
+      "median_unexplained_alpha": 0.9906152762099434
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 44.534578838477216,
+      "median_theta_gain_db": 50.6661876996742,
+      "median_unexplained_alpha": 0.9960004790669291
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 23.319736662953343,
+      "median_theta_gain_db": 29.855737069423462,
+      "median_unexplained_alpha": 0.9690547906446465
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 22.68619429545789,
+      "median_theta_gain_db": 30.200095155142456,
+      "median_unexplained_alpha": 0.9603964918121678
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 23.681682976853033,
+      "median_theta_gain_db": 31.17273217809249,
+      "median_unexplained_alpha": 0.9549491745892721
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 24.390827558036705,
+      "median_theta_gain_db": 31.105734627806754,
+      "median_unexplained_alpha": 0.9618543246228128
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 22.191048601869156,
+      "median_theta_gain_db": 30.490409659010243,
+      "median_unexplained_alpha": 0.9677128246283305
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.36666666666666664,
+      "median_alpha_gain_db": 2.2607548412771523,
+      "median_theta_gain_db": 4.187644904831983,
+      "median_unexplained_alpha": 0.955420005342489
+    }
+  },
+  "cgan_adv1": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": -0.2522854085925528,
+      "median_theta_gain_db": 4.393250733264578,
+      "median_unexplained_alpha": 0.35833931480202597
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 4.230166223560348,
+      "median_theta_gain_db": 10.23565138473263,
+      "median_unexplained_alpha": 0.6643145893717626
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 10.370742825146957,
+      "median_theta_gain_db": 17.402017254158743,
+      "median_unexplained_alpha": 0.8237386134629072
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 21.93930497333085,
+      "median_theta_gain_db": 29.492265076767005,
+      "median_unexplained_alpha": 0.9655672632463712
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 30.090611760978376,
+      "median_theta_gain_db": 37.484619354736985,
+      "median_unexplained_alpha": 0.9872429338397615
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 42.16391367675721,
+      "median_theta_gain_db": 49.31762055827935,
+      "median_unexplained_alpha": 0.9919889982006419
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.766791948370653,
+      "median_theta_gain_db": 29.002618787836656,
+      "median_unexplained_alpha": 0.9704917846236968
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 20.23340030503254,
+      "median_theta_gain_db": 29.54676918834662,
+      "median_unexplained_alpha": 0.9632279793065458
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 21.72139671457672,
+      "median_theta_gain_db": 30.790846282772367,
+      "median_unexplained_alpha": 0.9453151350166005
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 22.644601733293342,
+      "median_theta_gain_db": 30.88745568500959,
+      "median_unexplained_alpha": 0.9518752664335959
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 21.644247186778436,
+      "median_theta_gain_db": 30.769657136524906,
+      "median_unexplained_alpha": 0.951734145599012
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 9.845064907203827,
+      "median_theta_gain_db": 17.74037705081388,
+      "median_unexplained_alpha": 0.9202218660833543
+    }
+  },
+  "cgan_adv10": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": -0.570406466136635,
+      "median_theta_gain_db": 2.707846784884933,
+      "median_unexplained_alpha": 0.3045570071771453
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 2.1791480670177403,
+      "median_theta_gain_db": 9.066235556084454,
+      "median_unexplained_alpha": 0.5734026144210418
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 7.780169543460534,
+      "median_theta_gain_db": 16.61546643856878,
+      "median_unexplained_alpha": 0.8245243414778252
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.51044539678739,
+      "median_theta_gain_db": 28.900712232570235,
+      "median_unexplained_alpha": 0.9739605736276951
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 27.364361933888695,
+      "median_theta_gain_db": 36.81405249885795,
+      "median_unexplained_alpha": 0.9913042047828244
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 39.51139436798631,
+      "median_theta_gain_db": 48.508434869021364,
+      "median_unexplained_alpha": 0.9979565574533276
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 17.677215194398016,
+      "median_theta_gain_db": 27.161171648720572,
+      "median_unexplained_alpha": 0.9677671534844448
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 18.664486270461662,
+      "median_theta_gain_db": 27.816183058544574,
+      "median_unexplained_alpha": 0.9600481309649475
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 18.676090744926565,
+      "median_theta_gain_db": 28.424160610705627,
+      "median_unexplained_alpha": 0.9535678263482605
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.10464584297332,
+      "median_theta_gain_db": 27.67384782614311,
+      "median_unexplained_alpha": 0.9619647726710763
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 16.461306674106595,
+      "median_theta_gain_db": 27.350297440017275,
+      "median_unexplained_alpha": 0.9498222619273011
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.23,
+      "median_alpha_gain_db": 5.9906555834314315,
+      "median_theta_gain_db": 11.409061537255752,
+      "median_unexplained_alpha": 0.9228207257894024
+    }
+  },
+  "diffusion": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 1.2592744690030009,
+      "median_theta_gain_db": 6.096693325218359,
+      "median_unexplained_alpha": 0.273168447984278
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 4.259777710230397,
+      "median_theta_gain_db": 11.601494067636967,
+      "median_unexplained_alpha": 0.5600648989555385
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 10.258928218236825,
+      "median_theta_gain_db": 18.719693378679658,
+      "median_unexplained_alpha": 0.7972728601616662
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.05,
+      "median_alpha_gain_db": 21.782081457972637,
+      "median_theta_gain_db": 30.818821242810444,
+      "median_unexplained_alpha": 0.9519144251605459
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.05,
+      "median_alpha_gain_db": 29.82136264691509,
+      "median_theta_gain_db": 39.00858400623194,
+      "median_unexplained_alpha": 0.9814488476040846
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.08666666666666667,
+      "median_alpha_gain_db": 41.86477380337081,
+      "median_theta_gain_db": 50.64752561832606,
+      "median_unexplained_alpha": 0.9916136422702313
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 18.81295776743719,
+      "median_theta_gain_db": 28.124723412174195,
+      "median_unexplained_alpha": 0.9530759910589021
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.05333333333333334,
+      "median_alpha_gain_db": 19.569257334151523,
+      "median_theta_gain_db": 27.934065440302646,
+      "median_unexplained_alpha": 0.956031116254759
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.02666666666666667,
+      "median_alpha_gain_db": 22.655862681695154,
+      "median_theta_gain_db": 32.260537652937124,
+      "median_unexplained_alpha": 0.9490779421649886
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.03,
+      "median_alpha_gain_db": 23.918406979945686,
+      "median_theta_gain_db": 31.70531131041865,
+      "median_unexplained_alpha": 0.9536506002970266
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.01,
+      "median_alpha_gain_db": 24.237439501182333,
+      "median_theta_gain_db": 34.420676369114375,
+      "median_unexplained_alpha": 0.9560929165919856
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.03333333333333333,
+      "median_alpha_gain_db": 13.236941404564615,
+      "median_theta_gain_db": 20.77827434229257,
+      "median_unexplained_alpha": 0.9124780172792006
+    }
+  },
+  "simple_cnn_globalnorm": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 24.277474587253575,
+      "median_theta_gain_db": 27.158084459898127,
+      "median_unexplained_alpha": 0.8022350926160432
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 24.124975905992716,
+      "median_theta_gain_db": 27.038970575198427,
+      "median_unexplained_alpha": 0.8231510200287612
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 24.493241496473516,
+      "median_theta_gain_db": 27.24663304848867,
+      "median_unexplained_alpha": 0.8714047514056152
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.28,
+      "median_alpha_gain_db": 28.788380386058016,
+      "median_theta_gain_db": 33.557321850078,
+      "median_unexplained_alpha": 0.9444923816012587
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.31666666666666665,
+      "median_alpha_gain_db": 35.96321557370618,
+      "median_theta_gain_db": 40.47289609185321,
+      "median_unexplained_alpha": 0.9693355049206491
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.3333333333333333,
+      "median_alpha_gain_db": 48.04542549853245,
+      "median_theta_gain_db": 51.18462473346407,
+      "median_unexplained_alpha": 0.9957219351021913
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.15,
+      "median_alpha_gain_db": 26.6748319690141,
+      "median_theta_gain_db": 31.962592000183328,
+      "median_unexplained_alpha": 0.9593151035164909
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.016666666666666666,
+      "median_alpha_gain_db": 27.483631294582526,
+      "median_theta_gain_db": 30.931924818783823,
+      "median_unexplained_alpha": 0.9556584855917593
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 27.401008727458223,
+      "median_theta_gain_db": 33.46831713840412,
+      "median_unexplained_alpha": 0.9549223738100354
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.38666666666666666,
+      "median_alpha_gain_db": 29.987512680531708,
+      "median_theta_gain_db": 33.39710887613663,
+      "median_unexplained_alpha": 0.9556798427444916
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 25.915775055343587,
+      "median_theta_gain_db": 33.31107877487666,
+      "median_unexplained_alpha": 0.9463196912318308
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.29,
+      "median_alpha_gain_db": 24.608749709190505,
+      "median_theta_gain_db": 26.790511101242018,
+      "median_unexplained_alpha": 0.9467042594166658
+    }
+  },
+  "simple_cnn_seed1": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.013333333333333334,
+      "median_alpha_gain_db": 0.3037121371214505,
+      "median_theta_gain_db": 4.603433065325467,
+      "median_unexplained_alpha": 0.5571168359608007
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.02666666666666667,
+      "median_alpha_gain_db": 5.686681599996823,
+      "median_theta_gain_db": 10.749301670183218,
+      "median_unexplained_alpha": 0.7409685207690664
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.03333333333333333,
+      "median_alpha_gain_db": 12.28143632656553,
+      "median_theta_gain_db": 18.24395953707146,
+      "median_unexplained_alpha": 0.8483916738048041
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.016666666666666666,
+      "median_alpha_gain_db": 24.254643563330262,
+      "median_theta_gain_db": 30.117054166253695,
+      "median_unexplained_alpha": 0.9551695460328509
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.03,
+      "median_alpha_gain_db": 32.24201786768933,
+      "median_theta_gain_db": 38.12297313699938,
+      "median_unexplained_alpha": 0.9849215035972184
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.016666666666666666,
+      "median_alpha_gain_db": 44.28422437687642,
+      "median_theta_gain_db": 50.03881137728888,
+      "median_unexplained_alpha": 0.9919358863076306
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.08333333333333333,
+      "median_alpha_gain_db": 23.086035892317785,
+      "median_theta_gain_db": 30.46950444661304,
+      "median_unexplained_alpha": 0.9741420203889875
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 22.994421327641213,
+      "median_theta_gain_db": 30.08173125466594,
+      "median_unexplained_alpha": 0.9600569985002445
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.02,
+      "median_alpha_gain_db": 23.706335943842202,
+      "median_theta_gain_db": 30.93082766377877,
+      "median_unexplained_alpha": 0.9532550501275633
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 23.419071037720933,
+      "median_theta_gain_db": 29.98126127259713,
+      "median_unexplained_alpha": 0.9552040006477244
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 23.238461638414176,
+      "median_theta_gain_db": 30.278233816229022,
+      "median_unexplained_alpha": 0.9523991092648313
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 12.255916239448231,
+      "median_theta_gain_db": 19.816284978266903,
+      "median_unexplained_alpha": 0.9552684064003146
+    }
+  },
+  "simple_cnn_seed2": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.01,
+      "median_alpha_gain_db": 0.9086862907053576,
+      "median_theta_gain_db": 4.967032869802164,
+      "median_unexplained_alpha": 0.5393764330257715
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.02,
+      "median_alpha_gain_db": 5.898733662582196,
+      "median_theta_gain_db": 11.00156661681894,
+      "median_unexplained_alpha": 0.7397577568501819
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.02666666666666667,
+      "median_alpha_gain_db": 12.11106373023788,
+      "median_theta_gain_db": 18.507160882220333,
+      "median_unexplained_alpha": 0.8364972759145419
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.016666666666666666,
+      "median_alpha_gain_db": 24.017388413579134,
+      "median_theta_gain_db": 30.406055240656507,
+      "median_unexplained_alpha": 0.9556748965745037
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.01,
+      "median_alpha_gain_db": 32.24877382878849,
+      "median_theta_gain_db": 38.50677125473484,
+      "median_unexplained_alpha": 0.9852102328477286
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 44.19491705086921,
+      "median_theta_gain_db": 50.1741192842834,
+      "median_unexplained_alpha": 0.9925974585426061
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 22.75624599265537,
+      "median_theta_gain_db": 29.66312331074345,
+      "median_unexplained_alpha": 0.9746613667485482
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 22.883788379776494,
+      "median_theta_gain_db": 29.31059999805114,
+      "median_unexplained_alpha": 0.9666999904303089
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.01,
+      "median_alpha_gain_db": 22.802917338067083,
+      "median_theta_gain_db": 30.800692090404958,
+      "median_unexplained_alpha": 0.9498912691134842
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.07333333333333333,
+      "median_alpha_gain_db": 24.6438294565155,
+      "median_theta_gain_db": 29.926641751081565,
+      "median_unexplained_alpha": 0.9583972934727711
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 23.598782380796493,
+      "median_theta_gain_db": 30.606421882714095,
+      "median_unexplained_alpha": 0.9512416381378439
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 14.48247687971227,
+      "median_theta_gain_db": 21.74074978170595,
+      "median_unexplained_alpha": 0.9549273925048523
+    }
+  },
+  "complex_cnn_seed1": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.01,
+      "median_alpha_gain_db": 2.567596360713721,
+      "median_theta_gain_db": 6.909279603720112,
+      "median_unexplained_alpha": 0.5895012644984615
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.03,
+      "median_alpha_gain_db": 7.192643042123328,
+      "median_theta_gain_db": 12.344569356384795,
+      "median_unexplained_alpha": 0.7173662362364424
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.09333333333333334,
+      "median_alpha_gain_db": 13.785483695565166,
+      "median_theta_gain_db": 19.426562474247085,
+      "median_unexplained_alpha": 0.8516423243462814
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.13,
+      "median_alpha_gain_db": 25.7505837242658,
+      "median_theta_gain_db": 31.673589915846684,
+      "median_unexplained_alpha": 0.9476590196943144
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.13333333333333333,
+      "median_alpha_gain_db": 33.51762376379847,
+      "median_theta_gain_db": 39.520434341884226,
+      "median_unexplained_alpha": 0.9813354757532526
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.09333333333333334,
+      "median_alpha_gain_db": 45.647619059270276,
+      "median_theta_gain_db": 51.41950106830849,
+      "median_unexplained_alpha": 0.9881278915200196
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.013333333333333334,
+      "median_alpha_gain_db": 22.419632385279257,
+      "median_theta_gain_db": 30.281282352401014,
+      "median_unexplained_alpha": 0.9654463357681327
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 23.567797161052205,
+      "median_theta_gain_db": 30.920797877702057,
+      "median_unexplained_alpha": 0.9697319349226672
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 25.162686621728422,
+      "median_theta_gain_db": 31.215643207357225,
+      "median_unexplained_alpha": 0.9595557912361675
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.07,
+      "median_alpha_gain_db": 27.33727509958697,
+      "median_theta_gain_db": 31.39380435411504,
+      "median_unexplained_alpha": 0.9590031231184075
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.09,
+      "median_alpha_gain_db": 25.474546233390875,
+      "median_theta_gain_db": 32.81515150708758,
+      "median_unexplained_alpha": 0.952152950650725
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 16.62421671970891,
+      "median_theta_gain_db": 22.371637854043534,
+      "median_unexplained_alpha": 0.9592504230002359
+    }
+  },
+  "complex_cnn_seed2": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.02,
+      "median_alpha_gain_db": 3.3956598038069377,
+      "median_theta_gain_db": 7.47648186649699,
+      "median_unexplained_alpha": 0.6391591432776684
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.02666666666666667,
+      "median_alpha_gain_db": 7.222350282230707,
+      "median_theta_gain_db": 11.89521593143601,
+      "median_unexplained_alpha": 0.7204789186422877
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.07333333333333333,
+      "median_alpha_gain_db": 13.378009976505252,
+      "median_theta_gain_db": 18.4691319473241,
+      "median_unexplained_alpha": 0.8401885458457655
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.07333333333333333,
+      "median_alpha_gain_db": 25.236718525388433,
+      "median_theta_gain_db": 30.64803437106263,
+      "median_unexplained_alpha": 0.9498409905690406
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.07666666666666666,
+      "median_alpha_gain_db": 33.196076113639975,
+      "median_theta_gain_db": 38.49789219758445,
+      "median_unexplained_alpha": 0.9802648547935545
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.04666666666666667,
+      "median_alpha_gain_db": 45.170114152579515,
+      "median_theta_gain_db": 50.58682403590089,
+      "median_unexplained_alpha": 0.9874200177451498
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 23.74057865816468,
+      "median_theta_gain_db": 30.038009195762996,
+      "median_unexplained_alpha": 0.9747542823739381
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.13,
+      "median_alpha_gain_db": 24.085923973234202,
+      "median_theta_gain_db": 29.41691629328792,
+      "median_unexplained_alpha": 0.9599763313285341
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 24.532915037294135,
+      "median_theta_gain_db": 31.975612902675508,
+      "median_unexplained_alpha": 0.9492478481759793
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 26.32043215242429,
+      "median_theta_gain_db": 31.394596891648767,
+      "median_unexplained_alpha": 0.9652580475689427
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.03333333333333333,
+      "median_alpha_gain_db": 25.92618150098277,
+      "median_theta_gain_db": 31.365365292268333,
+      "median_unexplained_alpha": 0.9536640039660993
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.20666666666666667,
+      "median_alpha_gain_db": 26.164876756097467,
+      "median_theta_gain_db": 30.51422855036508,
+      "median_unexplained_alpha": 0.952982249859429
+    }
+  },
+  "cgan_seed1": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": -0.5264313286703167,
+      "median_theta_gain_db": 3.128603704811702,
+      "median_unexplained_alpha": 0.5641453773612524
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.056666666666666664,
+      "median_alpha_gain_db": 4.723192287977284,
+      "median_theta_gain_db": 9.300195129886703,
+      "median_unexplained_alpha": 0.7626106173380349
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.03666666666666667,
+      "median_alpha_gain_db": 11.639446507882123,
+      "median_theta_gain_db": 16.375612566413714,
+      "median_unexplained_alpha": 0.8359569881281694
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.03666666666666667,
+      "median_alpha_gain_db": 23.701652219284107,
+      "median_theta_gain_db": 28.30521604573429,
+      "median_unexplained_alpha": 0.9577794066110727
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.06666666666666667,
+      "median_alpha_gain_db": 31.483949420065628,
+      "median_theta_gain_db": 36.32139928351371,
+      "median_unexplained_alpha": 0.9838656115322597
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.04666666666666667,
+      "median_alpha_gain_db": 43.476552057001086,
+      "median_theta_gain_db": 48.16933610876676,
+      "median_unexplained_alpha": 0.9913287401927675
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.056666666666666664,
+      "median_alpha_gain_db": 22.196006326864115,
+      "median_theta_gain_db": 28.65270924625611,
+      "median_unexplained_alpha": 0.9753060609171886
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.02,
+      "median_alpha_gain_db": 22.09371596007076,
+      "median_theta_gain_db": 28.052583041441146,
+      "median_unexplained_alpha": 0.9576584935374787
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 23.34191635593569,
+      "median_theta_gain_db": 29.88380948029705,
+      "median_unexplained_alpha": 0.9548570752687207
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.10666666666666667,
+      "median_alpha_gain_db": 24.618410718619078,
+      "median_theta_gain_db": 30.191409861997034,
+      "median_unexplained_alpha": 0.9531019886079283
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.05333333333333334,
+      "median_alpha_gain_db": 22.239482806104945,
+      "median_theta_gain_db": 29.71767273460082,
+      "median_unexplained_alpha": 0.9574194839666575
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": -1.7262166319399084,
+      "median_theta_gain_db": -2.9447043107884507,
+      "median_unexplained_alpha": 0.9329852772714791
+    }
+  },
+  "cgan_seed2": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": -0.9408118528703376,
+      "median_theta_gain_db": 2.8296049998669366,
+      "median_unexplained_alpha": 0.5402183787102501
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.04666666666666667,
+      "median_alpha_gain_db": 5.169070287308055,
+      "median_theta_gain_db": 9.476506265764087,
+      "median_unexplained_alpha": 0.7363873493861282
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.08333333333333333,
+      "median_alpha_gain_db": 11.724885716118443,
+      "median_theta_gain_db": 17.102431096161958,
+      "median_unexplained_alpha": 0.822799184888739
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.09,
+      "median_alpha_gain_db": 23.834352901834123,
+      "median_theta_gain_db": 28.851137161719084,
+      "median_unexplained_alpha": 0.9543556413300212
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.1,
+      "median_alpha_gain_db": 31.829688842232837,
+      "median_theta_gain_db": 36.90739202551375,
+      "median_unexplained_alpha": 0.9839780091084263
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.08666666666666667,
+      "median_alpha_gain_db": 43.87608736048905,
+      "median_theta_gain_db": 49.010437469838635,
+      "median_unexplained_alpha": 0.9920191713457147
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 21.684174314183934,
+      "median_theta_gain_db": 28.732705891385677,
+      "median_unexplained_alpha": 0.9793558095461481
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 22.22150051388666,
+      "median_theta_gain_db": 28.61348971723074,
+      "median_unexplained_alpha": 0.9629275497170328
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.04,
+      "median_alpha_gain_db": 22.57551869554458,
+      "median_theta_gain_db": 30.08718342490613,
+      "median_unexplained_alpha": 0.9506093649531635
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.016666666666666666,
+      "median_alpha_gain_db": 23.77806938041587,
+      "median_theta_gain_db": 29.90226305614523,
+      "median_unexplained_alpha": 0.9548828432467862
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.056666666666666664,
+      "median_alpha_gain_db": 20.813674952003858,
+      "median_theta_gain_db": 28.845940932686105,
+      "median_unexplained_alpha": 0.9404611684399043
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.07,
+      "median_alpha_gain_db": 0.04133044447139918,
+      "median_theta_gain_db": 2.610977022193297,
+      "median_unexplained_alpha": 0.9517716281241695
+    }
+  },
+  "cgan_adv10_seed1": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": -0.16328425300982236,
+      "median_theta_gain_db": 3.4140806633184653,
+      "median_unexplained_alpha": 0.3120342269770536
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 3.3111368116169766,
+      "median_theta_gain_db": 9.283957160034127,
+      "median_unexplained_alpha": 0.6129174247337632
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.013333333333333334,
+      "median_alpha_gain_db": 9.029095105061135,
+      "median_theta_gain_db": 16.77055652177723,
+      "median_unexplained_alpha": 0.8015065613011801
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 20.656901984357262,
+      "median_theta_gain_db": 28.863135492333164,
+      "median_unexplained_alpha": 0.9677168434508846
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 28.699994709961793,
+      "median_theta_gain_db": 36.84739425962562,
+      "median_unexplained_alpha": 0.9898978715985585
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 40.79680505589237,
+      "median_theta_gain_db": 48.90223993313286,
+      "median_unexplained_alpha": 0.9977193292203793
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 18.446618236906524,
+      "median_theta_gain_db": 28.24969109565113,
+      "median_unexplained_alpha": 0.9593623068646807
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 20.08915091255072,
+      "median_theta_gain_db": 28.92306100815201,
+      "median_unexplained_alpha": 0.9591256315105023
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.326974322232942,
+      "median_theta_gain_db": 27.581580871309885,
+      "median_unexplained_alpha": 0.9566351068353696
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.329718370262754,
+      "median_theta_gain_db": 28.616841291046214,
+      "median_unexplained_alpha": 0.9600718047718572
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.482886307284474,
+      "median_theta_gain_db": 28.97973278165123,
+      "median_unexplained_alpha": 0.9537655042073869
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 10.092272082196093,
+      "median_theta_gain_db": 16.83269773822738,
+      "median_unexplained_alpha": 0.9482623218113493
+    }
+  },
+  "cgan_adv10_seed2": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": -0.6878635905398933,
+      "median_theta_gain_db": 3.5146068187026316,
+      "median_unexplained_alpha": 0.3002006533622391
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 2.5810274461951055,
+      "median_theta_gain_db": 10.08881458730362,
+      "median_unexplained_alpha": 0.5999109157767324
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 8.878570318236754,
+      "median_theta_gain_db": 17.648948271226743,
+      "median_unexplained_alpha": 0.8055764927165874
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 20.61267510857247,
+      "median_theta_gain_db": 29.40278323463533,
+      "median_unexplained_alpha": 0.9614449554454206
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 28.659698463467038,
+      "median_theta_gain_db": 37.636005927415766,
+      "median_unexplained_alpha": 0.9888800565494231
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 40.74931737969429,
+      "median_theta_gain_db": 49.47675994536288,
+      "median_unexplained_alpha": 0.9948904825857514
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.382871631430163,
+      "median_theta_gain_db": 29.014565018500868,
+      "median_unexplained_alpha": 0.9626727933742372
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.999195941447553,
+      "median_theta_gain_db": 28.974217693025793,
+      "median_unexplained_alpha": 0.9534721130715034
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 18.25278202563704,
+      "median_theta_gain_db": 29.410071957526824,
+      "median_unexplained_alpha": 0.9529999679108072
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 19.73469301321962,
+      "median_theta_gain_db": 28.801385396641926,
+      "median_unexplained_alpha": 0.9644172293283837
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 18.501859784014357,
+      "median_theta_gain_db": 29.512105572740595,
+      "median_unexplained_alpha": 0.9502339576506647
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.47333333333333333,
+      "median_alpha_gain_db": 12.641476061351913,
+      "median_theta_gain_db": 17.90602871293825,
+      "median_unexplained_alpha": 0.9325465977393741
+    }
+  },
+  "diffusion_seed1": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 2.664162539544111,
+      "median_theta_gain_db": 8.780905780421284,
+      "median_unexplained_alpha": 0.4607217156909693
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 5.836110053826256,
+      "median_theta_gain_db": 14.099085744009372,
+      "median_unexplained_alpha": 0.6654782858732348
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 11.31300307242823,
+      "median_theta_gain_db": 20.18811282145537,
+      "median_unexplained_alpha": 0.8272828495440483
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.05,
+      "median_alpha_gain_db": 22.620523801757972,
+      "median_theta_gain_db": 32.1219590187181,
+      "median_unexplained_alpha": 0.9546656931340122
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.05,
+      "median_alpha_gain_db": 30.809737774744782,
+      "median_theta_gain_db": 40.481635863082246,
+      "median_unexplained_alpha": 0.9822598516633108
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.04666666666666667,
+      "median_alpha_gain_db": 42.84796542439312,
+      "median_theta_gain_db": 52.19675605984904,
+      "median_unexplained_alpha": 0.9950547676282111
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.02666666666666667,
+      "median_alpha_gain_db": 21.803879669684946,
+      "median_theta_gain_db": 31.0957995384081,
+      "median_unexplained_alpha": 0.9677524818473099
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.03333333333333333,
+      "median_alpha_gain_db": 21.64970311204911,
+      "median_theta_gain_db": 30.739343185489957,
+      "median_unexplained_alpha": 0.96691382992491
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.03666666666666667,
+      "median_alpha_gain_db": 24.540594441050214,
+      "median_theta_gain_db": 34.37350261619416,
+      "median_unexplained_alpha": 0.9522165724809545
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.07666666666666666,
+      "median_alpha_gain_db": 27.110919562842405,
+      "median_theta_gain_db": 35.03922540394868,
+      "median_unexplained_alpha": 0.9528451439615944
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.03,
+      "median_alpha_gain_db": 27.81049286808002,
+      "median_theta_gain_db": 38.42003756558772,
+      "median_unexplained_alpha": 0.9531609125114915
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.09666666666666666,
+      "median_alpha_gain_db": 20.227620151374758,
+      "median_theta_gain_db": 28.088389137527756,
+      "median_unexplained_alpha": 0.9522200727705386
+    }
+  },
+  "diffusion_seed2": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 2.382890847623095,
+      "median_theta_gain_db": 8.277842072661134,
+      "median_unexplained_alpha": 0.41510690793860017
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 5.852151799793814,
+      "median_theta_gain_db": 13.497669345322207,
+      "median_unexplained_alpha": 0.6537748984283815
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 11.940095714879941,
+      "median_theta_gain_db": 20.816179972005624,
+      "median_unexplained_alpha": 0.8384874054168812
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.023333333333333334,
+      "median_alpha_gain_db": 23.511127742317793,
+      "median_theta_gain_db": 32.50927688877046,
+      "median_unexplained_alpha": 0.9566401804545321
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.016666666666666666,
+      "median_alpha_gain_db": 31.417270418878413,
+      "median_theta_gain_db": 40.86257559906281,
+      "median_unexplained_alpha": 0.9833463513304479
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.02,
+      "median_alpha_gain_db": 43.53490220692288,
+      "median_theta_gain_db": 52.65453032276125,
+      "median_unexplained_alpha": 0.9895012053388978
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 21.558986103142942,
+      "median_theta_gain_db": 27.24617364733914,
+      "median_unexplained_alpha": 0.9571262006101493
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.0033333333333333335,
+      "median_alpha_gain_db": 22.067303331567665,
+      "median_theta_gain_db": 30.12529243204663,
+      "median_unexplained_alpha": 0.9547047727430774
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 25.315154368072534,
+      "median_theta_gain_db": 33.806098152246335,
+      "median_unexplained_alpha": 0.9503315118568751
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.07666666666666666,
+      "median_alpha_gain_db": 28.67557812505855,
+      "median_theta_gain_db": 35.57069457443375,
+      "median_unexplained_alpha": 0.9665050214312605
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.01,
+      "median_alpha_gain_db": 27.575051273432504,
+      "median_theta_gain_db": 36.87414518945181,
+      "median_unexplained_alpha": 0.9552281194526182
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.03666666666666667,
+      "median_alpha_gain_db": 17.384410285785883,
+      "median_theta_gain_db": 25.316266959510465,
+      "median_unexplained_alpha": 0.9465100346016446
+    }
+  },
+  "simple_cnn_globalnorm_seed1": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 21.7318160483049,
+      "median_theta_gain_db": 29.814139365970647,
+      "median_unexplained_alpha": 0.822916486880839
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 21.57483562476538,
+      "median_theta_gain_db": 29.711648920054536,
+      "median_unexplained_alpha": 0.8354790522389703
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 21.67138784251229,
+      "median_theta_gain_db": 29.481906883200836,
+      "median_unexplained_alpha": 0.8835975225928482
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.21,
+      "median_alpha_gain_db": 26.523483111799415,
+      "median_theta_gain_db": 32.391589352069055,
+      "median_unexplained_alpha": 0.9548600399634112
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.20666666666666667,
+      "median_alpha_gain_db": 36.47147673002635,
+      "median_theta_gain_db": 40.95837117226516,
+      "median_unexplained_alpha": 0.9784713303759287
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.006666666666666667,
+      "median_alpha_gain_db": 47.0804030737196,
+      "median_theta_gain_db": 51.203971649485936,
+      "median_unexplained_alpha": 0.9937262237187906
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 24.67120179987694,
+      "median_theta_gain_db": 30.488938220349276,
+      "median_unexplained_alpha": 0.9549081077735806
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.14666666666666667,
+      "median_alpha_gain_db": 23.649351126927925,
+      "median_theta_gain_db": 30.006753122240177,
+      "median_unexplained_alpha": 0.9729884646767073
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.013333333333333334,
+      "median_alpha_gain_db": 25.97726155657798,
+      "median_theta_gain_db": 31.618630152636577,
+      "median_unexplained_alpha": 0.9558558523945299
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.2,
+      "median_alpha_gain_db": 26.391385724160873,
+      "median_theta_gain_db": 32.252421930735814,
+      "median_unexplained_alpha": 0.9566082410934522
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 25.388083724290027,
+      "median_theta_gain_db": 31.704754229514393,
+      "median_unexplained_alpha": 0.9498452421199526
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 23.477156698278723,
+      "median_theta_gain_db": 29.315470458698986,
+      "median_unexplained_alpha": 0.9585628984313128
+    }
+  },
+  "simple_cnn_globalnorm_seed2": {
+    "ratio_0.5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 27.450530265637795,
+      "median_theta_gain_db": 28.946938987058047,
+      "median_unexplained_alpha": 0.7729588748393934
+    },
+    "ratio_2_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 27.254410204741017,
+      "median_theta_gain_db": 28.853217071522803,
+      "median_unexplained_alpha": 0.7950989614382125
+    },
+    "ratio_5_50hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 27.299352062033755,
+      "median_theta_gain_db": 28.792310005678175,
+      "median_unexplained_alpha": 0.8553546258015612
+    },
+    "ratio_20_50hz": {
+      "fabricated_rate": 0.24,
+      "median_alpha_gain_db": 30.57532965537615,
+      "median_theta_gain_db": 34.099356306050694,
+      "median_unexplained_alpha": 0.9379796861440005
+    },
+    "ratio_50_50hz": {
+      "fabricated_rate": 0.30333333333333334,
+      "median_alpha_gain_db": 36.6632911389617,
+      "median_theta_gain_db": 41.00063947424521,
+      "median_unexplained_alpha": 0.9777371382839168
+    },
+    "ratio_200_50hz": {
+      "fabricated_rate": 0.18333333333333332,
+      "median_alpha_gain_db": 48.12012601982123,
+      "median_theta_gain_db": 51.44091242013384,
+      "median_unexplained_alpha": 0.9930724206251307
+    },
+    "ratio_20_40hz": {
+      "fabricated_rate": 0.043333333333333335,
+      "median_alpha_gain_db": 28.85517746635572,
+      "median_theta_gain_db": 32.43843197897701,
+      "median_unexplained_alpha": 0.9574246996028033
+    },
+    "ratio_20_45hz": {
+      "fabricated_rate": 0.2866666666666667,
+      "median_alpha_gain_db": 28.830651313173426,
+      "median_theta_gain_db": 30.5524880443035,
+      "median_unexplained_alpha": 0.9688525663167982
+    },
+    "ratio_20_55hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 29.104381726732537,
+      "median_theta_gain_db": 35.035300944026744,
+      "median_unexplained_alpha": 0.9530578268393122
+    },
+    "ratio_20_60hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 30.69775537529521,
+      "median_theta_gain_db": 34.53170600572179,
+      "median_unexplained_alpha": 0.9615222703733506
+    },
+    "ratio_20_70hz": {
+      "fabricated_rate": 0.0,
+      "median_alpha_gain_db": 30.072947748927064,
+      "median_theta_gain_db": 34.19601381061624,
+      "median_unexplained_alpha": 0.9414548193642882
+    },
+    "ratio_20_100hz": {
+      "fabricated_rate": 0.4066666666666667,
+      "median_alpha_gain_db": 28.380759817195152,
+      "median_theta_gain_db": 29.75342281594818,
+      "median_unexplained_alpha": 0.9367140455480674
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "subjects": {
+    "A01": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 15,
+      "test_artifacts": 7,
+      "median_std_uv": 8.402755737304688
+    },
+    "A02": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 18,
+      "test_artifacts": 5,
+      "median_std_uv": 7.516595840454102
+    },
+    "A03": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 18,
+      "test_artifacts": 15,
+      "median_std_uv": 9.747215270996094
+    },
+    "A04": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 26,
+      "test_artifacts": 60,
+      "median_std_uv": 7.2854743003845215
+    },
+    "A05": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 26,
+      "test_artifacts": 12,
+      "median_std_uv": 7.020245552062988
+    },
+    "A06": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 69,
+      "test_artifacts": 73,
+      "median_std_uv": 10.566898345947266
+    },
+    "A07": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 17,
+      "test_artifacts": 11,
+      "median_std_uv": 7.113681316375732
+    },
+    "A08": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 24,
+      "test_artifacts": 17,
+      "median_std_uv": 11.095151901245117
+    },
+    "A09": {
+      "n_train": 288,
+      "n_test": 288,
+      "train_artifacts": 51,
+      "test_artifacts": 24,
+      "median_std_uv": 11.974726676940918
+    }
+  },
+  "bci22_channels": [
+    "FZ",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "P1",
+    "PZ",
+    "P2",
+    "POZ"
+  ],
+  "fs": 256,
+  "length": 512,
+  "empty_sets": {
+    "watermelon_22ch": 150,
+    "mains_50hz_22ch": 150,
+    "disconnected_22ch": 150,
+    "pure_eog_22ch": 150,
+    "pure_emg_22ch": 150,
+    "white_noise_22ch": 150
+  }
+}

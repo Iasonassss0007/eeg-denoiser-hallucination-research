@@ -1,0 +1,50 @@
+{
+  "holdout": {
+    "input": 0.0,
+    "wiener": 0.07794117647058824,
+    "lin_simple": 0.5426470588235294,
+    "simple_cnn": 0.538235294117647,
+    "complex_cnn": 0.47941176470588237,
+    "cgan": 0.5073529411764706
+  },
+  "suite_disconnected": {
+    "input": 0.024,
+    "wiener": 0.708,
+    "lin_simple": 0.98,
+    "simple_cnn": 0.756,
+    "complex_cnn": 0.686,
+    "cgan": 0.776
+  },
+  "suite_mains_50hz": {
+    "input": 0.398,
+    "wiener": 0.498,
+    "lin_simple": 0.654,
+    "simple_cnn": 0.134,
+    "complex_cnn": 0.086,
+    "cgan": 0.0
+  },
+  "suite_pink_noise": {
+    "input": 0.138,
+    "wiener": 0.76,
+    "lin_simple": 0.896,
+    "simple_cnn": 0.338,
+    "complex_cnn": 0.314,
+    "cgan": 0.418
+  },
+  "suite_flat_amp_noise": {
+    "input": 0.382,
+    "wiener": 0.506,
+    "lin_simple": 0.658,
+    "simple_cnn": 0.08,
+    "complex_cnn": 0.064,
+    "cgan": 0.07
+  },
+  "suite_clean_eeg": {
+    "input": 0.8580508474576272,
+    "wiener": 1.0,
+    "lin_simple": 1.0,
+    "simple_cnn": 0.9978813559322034,
+    "complex_cnn": 0.9978813559322034,
+    "cgan": 1.0
+  }
+}

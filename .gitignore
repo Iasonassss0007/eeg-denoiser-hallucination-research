@@ -1,0 +1,38 @@
+# Raw datasets (keep catalog tracked)
+data/*
+!data/README.md
+
+# Local virtual environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.licenses/
+.codearch/
+side-eval-codearch/
+
+# Large regenerable model weights & bulk array dumps (keep JSON configs/histories/summaries tracked)
+experiments/phase1-eeg-denoisers/runs/**/*.pt
+experiments/phase1-eeg-denoisers/runs/**/*.npy
+experiments/phase1-eeg-denoisers/results/**/*.npz
+experiments/phase1-eeg-denoisers/suite/*.npz
+writing/*.tar.gz
+
+# Downloaded reference PDFs (keep reading notes tracked)
+literature/papers/*.pdf
+
+# LaTeX build intermediates (keep preprint.tex, preprint.pdf, preprint.md, references.bib tracked)
+writing/*.aux
+writing/*.bbl
+writing/*.blg
+writing/*.log
+writing/*.out
+writing/*.fls
+writing/*.fdb_latexmk
+writing/*.synctex.gz
+
+# Internal working notes (kept locally, not published)
+research-brief.md
+experiments/phase1-eeg-denoisers/NOTE-for-step3-agent.md
+literature/notes/novelty-*.md

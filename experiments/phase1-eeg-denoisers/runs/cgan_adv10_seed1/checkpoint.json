@@ -1,0 +1,1 @@
+{"model": "cgan_adv10_seed1", "seed": 1, "epoch": 50, "val_mse": 0.11257774382829666, "lambda_adv": 10.0, "selection": "final_epoch"}

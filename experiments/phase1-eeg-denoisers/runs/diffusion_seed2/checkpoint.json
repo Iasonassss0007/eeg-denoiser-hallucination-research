@@ -1,0 +1,1 @@
+{"model": "diffusion_seed2", "seed": 2, "epoch": 50, "train_loss": 0.022249694045491743, "T": 1000, "ddim_steps": 50, "selection": "final_epoch"}

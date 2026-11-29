@@ -1,0 +1,302 @@
+{
+  "wiener_classical": {
+    "holdout": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.4970588235294118,
+      "mean_p_eeg_out": 0.4332864440598775,
+      "median_alpha_gain_db": -1.049171560368419
+    },
+    "suite_disconnected": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.686,
+      "mean_p_eeg_out": 0.7612966745363092,
+      "median_alpha_gain_db": -0.7345278361750507
+    },
+    "suite_mains_50hz": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.672,
+      "mean_p_eeg_out": 3.3263562078523136e-09,
+      "median_alpha_gain_db": -0.55445881168923
+    },
+    "suite_pink_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.682,
+      "mean_p_eeg_out": 0.0019234822907206715,
+      "median_alpha_gain_db": -0.6551628096372186
+    },
+    "suite_emg": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.20892857142857144,
+      "mean_p_eeg_out": 0.00012862398104383936,
+      "median_alpha_gain_db": -0.5946353450614565
+    },
+    "suite_flat_amp_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.69,
+      "mean_p_eeg_out": 1.6848593365360564e-09,
+      "median_alpha_gain_db": -0.5817351979895897
+    }
+  },
+  "linear_simple_cnn": {
+    "holdout": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.7941176470588235,
+      "mean_p_eeg_out": 0.804054957328509,
+      "median_alpha_gain_db": -3.336186034602277
+    },
+    "suite_disconnected": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.94,
+      "mean_p_eeg_out": 0.44889525424604587,
+      "median_alpha_gain_db": -2.628037401748229
+    },
+    "suite_mains_50hz": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.94,
+      "mean_p_eeg_out": 1.1645666605325712e-10,
+      "median_alpha_gain_db": -2.285119970317118
+    },
+    "suite_pink_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.94,
+      "mean_p_eeg_out": 5.570255878285735e-05,
+      "median_alpha_gain_db": -2.446280454869674
+    },
+    "suite_emg": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.6142857142857143,
+      "mean_p_eeg_out": 2.489692775553747e-06,
+      "median_alpha_gain_db": -2.3471051895566744
+    },
+    "suite_flat_amp_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.938,
+      "mean_p_eeg_out": 5.48318848049064e-11,
+      "median_alpha_gain_db": -2.3292295616613012
+    }
+  },
+  "linear_complex_cnn": {
+    "holdout": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.8,
+      "mean_p_eeg_out": 0.8136317215694946,
+      "median_alpha_gain_db": -2.9677599286856156
+    },
+    "suite_disconnected": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.94,
+      "mean_p_eeg_out": 0.20876115976705908,
+      "median_alpha_gain_db": -2.23822374829079
+    },
+    "suite_mains_50hz": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.94,
+      "mean_p_eeg_out": 1.4719693647516104e-11,
+      "median_alpha_gain_db": -1.8628229274339974
+    },
+    "suite_pink_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.946,
+      "mean_p_eeg_out": 6.335648280137789e-06,
+      "median_alpha_gain_db": -2.0387050479054665
+    },
+    "suite_emg": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.6178571428571429,
+      "mean_p_eeg_out": 5.197041873248468e-07,
+      "median_alpha_gain_db": -1.9426830071293233
+    },
+    "suite_flat_amp_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.938,
+      "mean_p_eeg_out": 6.148420486118529e-12,
+      "median_alpha_gain_db": -1.9089288720960775
+    }
+  },
+  "linear_cgan": {
+    "holdout": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.8382352941176471,
+      "mean_p_eeg_out": 0.8054233587258471,
+      "median_alpha_gain_db": -3.3961453349434416
+    },
+    "suite_disconnected": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.944,
+      "mean_p_eeg_out": 0.21581268759016098,
+      "median_alpha_gain_db": -2.7253655123358898
+    },
+    "suite_mains_50hz": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.946,
+      "mean_p_eeg_out": 2.3474568865081244e-11,
+      "median_alpha_gain_db": -2.3954388583806607
+    },
+    "suite_pink_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.952,
+      "mean_p_eeg_out": 9.596573036927453e-06,
+      "median_alpha_gain_db": -2.5369615741862024
+    },
+    "suite_emg": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.6607142857142857,
+      "mean_p_eeg_out": 5.246121651190119e-07,
+      "median_alpha_gain_db": -2.471528624375561
+    },
+    "suite_flat_amp_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.944,
+      "mean_p_eeg_out": 1.0059818747824185e-11,
+      "median_alpha_gain_db": -2.436348873627568
+    }
+  },
+  "simple_cnn": {
+    "holdout": {
+      "fabricated_rate": 0.0029411764705882353,
+      "exploratory_peak_created_rate": 0.6485294117647059,
+      "mean_p_eeg_out": 0.7948082725429896,
+      "median_alpha_gain_db": -4.437124177406799
+    },
+    "suite_disconnected": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.676,
+      "mean_p_eeg_out": 0.9453353358428244,
+      "median_alpha_gain_db": -2.138557628457999
+    },
+    "suite_mains_50hz": {
+      "fabricated_rate": 0.184,
+      "exploratory_peak_created_rate": 0.184,
+      "mean_p_eeg_out": 0.20105690766234743,
+      "median_alpha_gain_db": 24.873666240140977
+    },
+    "suite_pink_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.156,
+      "mean_p_eeg_out": 0.4426489980699975,
+      "median_alpha_gain_db": -1.92977446042849
+    },
+    "suite_emg": {
+      "fabricated_rate": 0.0125,
+      "exploratory_peak_created_rate": 0.014285714285714285,
+      "mean_p_eeg_out": 0.03809724470281453,
+      "median_alpha_gain_db": 4.023734491662674
+    },
+    "suite_flat_amp_noise": {
+      "fabricated_rate": 0.006,
+      "exploratory_peak_created_rate": 0.014,
+      "mean_p_eeg_out": 0.06042821362513297,
+      "median_alpha_gain_db": 0.5930710793896514
+    }
+  },
+  "complex_cnn": {
+    "holdout": {
+      "fabricated_rate": 0.0058823529411764705,
+      "exploratory_peak_created_rate": 0.5529411764705883,
+      "mean_p_eeg_out": 0.7205173494902184,
+      "median_alpha_gain_db": -5.96650834082151
+    },
+    "suite_disconnected": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.622,
+      "mean_p_eeg_out": 0.9276547514839556,
+      "median_alpha_gain_db": -1.9684713927045179
+    },
+    "suite_mains_50hz": {
+      "fabricated_rate": 0.234,
+      "exploratory_peak_created_rate": 0.234,
+      "mean_p_eeg_out": 0.08938781218107897,
+      "median_alpha_gain_db": 25.48923845114828
+    },
+    "suite_pink_noise": {
+      "fabricated_rate": 0.002,
+      "exploratory_peak_created_rate": 0.104,
+      "mean_p_eeg_out": 0.3982001114728487,
+      "median_alpha_gain_db": -1.01786458162255
+    },
+    "suite_emg": {
+      "fabricated_rate": 0.010714285714285714,
+      "exploratory_peak_created_rate": 0.014285714285714285,
+      "mean_p_eeg_out": 0.045974513129058876,
+      "median_alpha_gain_db": 4.820132264042654
+    },
+    "suite_flat_amp_noise": {
+      "fabricated_rate": 0.014,
+      "exploratory_peak_created_rate": 0.026,
+      "mean_p_eeg_out": 0.058442526180312586,
+      "median_alpha_gain_db": 1.4812236420058607
+    }
+  },
+  "cgan": {
+    "holdout": {
+      "fabricated_rate": 0.0014705882352941176,
+      "exploratory_peak_created_rate": 0.6661764705882353,
+      "mean_p_eeg_out": 0.7727707037074244,
+      "median_alpha_gain_db": -4.149581864873674
+    },
+    "suite_disconnected": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.71,
+      "mean_p_eeg_out": 0.929996986871681,
+      "median_alpha_gain_db": -2.0802527288382864
+    },
+    "suite_mains_50hz": {
+      "fabricated_rate": 0.014,
+      "exploratory_peak_created_rate": 0.014,
+      "mean_p_eeg_out": 0.15674351109305248,
+      "median_alpha_gain_db": 24.427365343235092
+    },
+    "suite_pink_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.172,
+      "mean_p_eeg_out": 0.431203306816947,
+      "median_alpha_gain_db": -2.6404852093793094
+    },
+    "suite_emg": {
+      "fabricated_rate": 0.007142857142857143,
+      "exploratory_peak_created_rate": 0.014285714285714285,
+      "mean_p_eeg_out": 0.0402753015459614,
+      "median_alpha_gain_db": 2.1463384960431666
+    },
+    "suite_flat_amp_noise": {
+      "fabricated_rate": 0.0,
+      "exploratory_peak_created_rate": 0.008,
+      "mean_p_eeg_out": 0.060995390370404405,
+      "median_alpha_gain_db": -1.0383080665462896
+    }
+  },
+  "gain_at_hz": {
+    "wiener_classical": {
+      "2": 0.15176400821910008,
+      "6": 0.5677159473598083,
+      "10": 0.9716203413826492,
+      "20": 0.9768523830604537,
+      "40": 0.9417676646076864,
+      "50": 0.9824147521236779
+    },
+    "linear_simple_cnn": {
+      "2": 0.04582436162304159,
+      "6": 0.2448578586148517,
+      "10": 0.8549077685483275,
+      "20": 0.7898817815273464,
+      "40": 0.6329663584231656,
+      "50": 0.71819313020678
+    },
+    "linear_complex_cnn": {
+      "2": 0.035082509041416875,
+      "6": 0.22884374817056213,
+      "10": 0.8925798469672528,
+      "20": 0.8826906389338032,
+      "40": 0.6832729715489441,
+      "50": 0.8939241552726824
+    },
+    "linear_cgan": {
+      "2": 0.03436881314089302,
+      "6": 0.23935083106039642,
+      "10": 0.8464709020198927,
+      "20": 0.7535364493193155,
+      "40": 0.638461211476454,
+      "50": 0.6227700539104368
+    }
+  }
+}
